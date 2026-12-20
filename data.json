@@ -1,0 +1,413 @@
+{
+  "schema": 1,
+  "meta": {
+    "updated": "2026-12-20",
+    "checkedBy": "Claude (ตรวจครั้งแรก)",
+    "note": "ข้อมูลนี้สรุปจากเว็บทางการ ใช้เพื่อวางแผนเท่านั้น ก่อนตัดสินใจเรื่องวีซ่าหรือเงิน ให้กดลิงก์ทางการเช็กอีกครั้งทุกครั้ง",
+    "changelog": [
+      {
+        "date": "2026-12-20",
+        "items": [
+          "สร้างข้อมูลชุดแรก: ใบเซอร์ตามงาน, กฎนับวันต่อวีซ่า 462, รหัสไปรษณีย์ที่นับวันได้, ค่าแรงขั้นต่ำ, ภาษี, super",
+          "ใส่กฎใหม่ของวีซ่าปี 2/3: ลงทะเบียนรอคำเชิญ (เปิด 1 ธ.ค. 2026) และ 120 วันตั้งแต่ 1 มี.ค. 2027"
+        ]
+      }
+    ]
+  },
+
+  "alerts": [
+    {
+      "id": "whm-invite-2026",
+      "level": "important",
+      "title": "วีซ่าปี 2/3 ต้องลงทะเบียนรับคำเชิญก่อน",
+      "body": "ตั้งแต่ 1 ธ.ค. 2026 เปิดให้ลงทะเบียน (ทำได้ทั้งในและนอกออสเตรเลีย และลงทะเบียนก่อนทำงานครบได้) สุ่มเชิญเดือนละรอบ รอบแรกกลาง ม.ค. 2027 ถ้าทำงานครบ 88 วันและยื่นวีซ่าภายใน 28 ก.พ. 2027 ยังยื่นตรงได้โดยไม่ต้องรอเชิญ ตั้งแต่ 1 มี.ค. 2027 ต้องได้รับเชิญก่อนและวีซ่าปี 2 ต้องทำ 120 วัน (งานที่ทำก่อนหน้านั้นนับรวมได้) การลงทะเบียนไม่ได้ต่ออายุวีซ่าที่ถืออยู่",
+      "link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462"
+    },
+    {
+      "id": "462-no-mining",
+      "level": "info",
+      "title": "งานเหมืองตรงๆ ไม่นับวันสำหรับวีซ่า 462",
+      "body": "รายการงานที่นับวันของวีซ่า 462 ไม่มีงานเหมือง (ต่างจาก 417) แต่งาน hospitality ในแคมป์เหมือง (ที่พัก ครัว/catering ทำความสะอาดห้องพัก) ในเขต Northern Australia หรือ Remote อาจนับเป็น tourism & hospitality ได้ ต้องดูรหัสไปรษณีย์ของที่ทำงานจริงและเก็บ payslip ไว้",
+      "link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/specified-462-work"
+    }
+  ],
+
+  "money": {
+    "audThb": 23.3,
+    "audThbDate": "2026-12-20",
+    "audThbSource": "อัตรากลางตลาด (Wise)",
+    "minWage": {
+      "hourly": 26.44,
+      "weekly": 1004.9,
+      "casualLoading": 0.25,
+      "casualHourly": 33.05,
+      "from": "2026-07-01",
+      "note": "เป็นค่าแรงขั้นต่ำระดับประเทศ (สำหรับคนอายุ 21 ขึ้นไปที่ไม่มี award) งานส่วนใหญ่มี award ของสายงานซึ่งอาจสูงกว่า และมีค่าแรงพิเศษวันหยุด/กะดึก ให้เช็กเรตจริงด้วย Pay Calculator ของ Fair Work",
+      "link": "https://www.fairwork.gov.au/pay-and-wages/minimum-wages"
+    },
+    "tax": {
+      "whmRate": 0.15,
+      "whmUpTo": 45000,
+      "year": "2026-27",
+      "note": "นายจ้างที่ลงทะเบียนรับ WHM หักภาษี 15% ตั้งแต่ดอลลาร์แรกจนถึง $45,000 ต่อปีภาษี (1 ก.ค.–30 มิ.ย.) ถ้านายจ้างไม่ได้ลงทะเบียน จะหักแพงกว่า ต้องให้เลข TFN กับนายจ้าง",
+      "link": "https://www.ato.gov.au/tax-rates-and-codes/tax-rates-working-holiday-makers"
+    },
+    "super": {
+      "rate": 0.12,
+      "note": "นายจ้างต้องจ่าย super 12% ของค่าแรงปกติ ตั้งแต่ 1 ก.ค. 2026 ต้องจ่ายทุกรอบเงินเดือน (Payday Super) เข้ากองทุนภายใน 7 วันทำการ เช็กในแอพกองทุนได้ว่าเงินเข้าครบไหม",
+      "link": "https://www.ato.gov.au/businesses-and-organisations/super-for-employers/about-payday-super"
+    },
+    "dasp": {
+      "whmRate": 0.65,
+      "note": "ถอน super คืนได้หลังออกจากออสเตรเลียและวีซ่าสิ้นสุดแล้ว (DASP) ส่วนที่สะสมตอนถือวีซ่า WHM โดนหักภาษี 65% ของส่วนที่ต้องเสียภาษี ได้คืนไม่มากแต่ก็ไม่ควรทิ้งไว้",
+      "link": "https://www.ato.gov.au/individuals/super/temporary-residents-and-superannuation/departing-australia-superannuation-payment-dasp"
+    }
+  },
+
+  "visa": {
+    "subclass": "462",
+    "second": {
+      "daysTransitional": 88,
+      "transitionalLodgeBy": "2027-02-28",
+      "daysNew": 120,
+      "newFrom": "2027-03-01",
+      "note": "ทำงาน specified work ระหว่างถือวีซ่าใบแรก นับเป็นวันตามปฏิทินที่มีสิทธิ์ (ไม่ใช่จำนวนกะ) งานพาร์ทไทม์จึงใช้เวลานานกว่า"
+    },
+    "third": {
+      "days": 179,
+      "note": "ทำงาน specified work 6 เดือนระหว่างถือวีซ่าใบที่สอง"
+    },
+    "invite": {
+      "registrationOpened": "2026-12-01",
+      "rounds": "สุ่มเชิญเดือนละรอบ รอบสุดท้ายของปีโครงการคือ มิ.ย. ถ้าไม่ได้ต้องลงทะเบียนใหม่ตั้งแต่ 1 ก.ค.",
+      "validity": "คำเชิญ (Next Year Regional Work Guarantee) มีอายุ 12 เดือน ต้องยื่นวีซ่าภายในเวลานั้น",
+      "places": "ปีโครงการ 2026–27 มีโควตาวีซ่าปี 2 ประมาณ 45,000 ที่ และปี 3 ประมาณ 25,000 ที่",
+      "sameLocation": "ตอนยื่นและตอนวีซ่าออกต้องอยู่ที่เดียวกัน (ในหรือนอกออสเตรเลีย)"
+    },
+    "employerLimit": {
+      "months": 6,
+      "note": "เงื่อนไข 8547: ทำงานกับนายจ้างคนเดียวได้ไม่เกิน 6 เดือน ยกเว้นย้ายไปทำต่างสถานที่ (แต่ละที่ไม่เกิน 6 เดือน), งาน plant & animal cultivation ทุกที่ หรือบางสายงานใน Northern Australia หรือขออนุญาตทำต่อ",
+      "link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/6-month-work-limitation"
+    },
+    "studyMonths": 4,
+    "links": [
+      { "label": "Work and Holiday visa 462 (หน้าหลัก)", "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462" },
+      { "label": "Specified work สำหรับ 462", "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/specified-462-work" },
+      { "label": "กฎใหม่: ลงทะเบียนและคำเชิญ", "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462" },
+      { "label": "เช็กสถานะวีซ่า (VEVO)", "url": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online" }
+    ]
+  },
+
+  "areas": {
+    "source": "Migration (Specified work and areas for subclass 462 visas) Instrument (LIN 22/013) 2022, Compilation No. 3 (5 เม.ย. 2025)",
+    "sourceUrl": "https://www.legislation.gov.au/F2022L00272/latest/text",
+    "northern": {
+      "label": "Northern Australia",
+      "QLD": "4472, 4478, 4481, 4482, 4680, 4694, 4695, 4697, 4699-4707, 4709-4714, 4717, 4720-4728, 4730-4733, 4735-4746, 4750, 4751, 4753, 4754, 4756, 4757, 4798-4812, 4814-4825, 4828-4830, 4849, 4850, 4852, 4854-4856, 4858-4861, 4865, 4868-4888, 4890-4892, 4895",
+      "WA": "0872, 6537, 6642, 6646, 6701, 6705, 6707, 6710-6714, 6716, 6718, 6720-6722, 6725, 6726, 6728, 6740, 6743, 6751, 6753, 6754, 6758, 6760, 6762, 6765, 6770",
+      "NT": "all"
+    },
+    "regional": {
+      "label": "Regional Australia",
+      "NSW": "2311-2312, 2328-2411, 2420-2490, 2536-2551, 2575-2594, 2618-2739, 2787-2898",
+      "VIC": "3139, 3211-3334, 3340-3424, 3430-3649, 3658-3749, 3753, 3756, 3758, 3762, 3764, 3778-3781, 3783, 3797, 3799, 3810-3909, 3921-3925, 3945-3974, 3979, 3981-3996",
+      "QLD": "4124-4125, 4133, 4211, 4270-4272, 4275, 4280, 4285, 4287, 4307-4499, 4510, 4512, 4515-4519, 4522-4899",
+      "SA": "all",
+      "TAS": "all",
+      "WA": "6041-6044, 6055-6056, 6069, 6076, 6083-6084, 6111, 6121-6126, 6200-6799",
+      "NT": "all",
+      "NF": "all"
+    },
+    "remote": {
+      "label": "Remote and Very Remote Australia",
+      "NSW": "2356, 2386, 2387, 2396, 2405, 2406, 2672, 2675, 2825, 2826, 2829, 2832-2836, 2838-2840, 2873, 2878, 2879, 2898, 2899",
+      "QLD": "4025, 4183, 4417-4420, 4422, 4423, 4426-4428, 4454, 4461, 4462, 4465, 4467, 4468, 4470, 4474, 4475, 4477-4482, 4486-4494, 4496, 4497, 4680, 4694, 4695, 4697, 4699-4707, 4709-4714, 4717, 4720-4728, 4730-4733, 4735-4746, 4750, 4751, 4753, 4754, 4756, 4757, 4798-4812, 4814-4825, 4828-4830, 4849, 4850, 4852, 4854-4856, 4858-4861, 4865, 4868-4888, 4890-4892, 4895",
+      "VIC": "3424, 3506, 3509, 3512, 3889-3892",
+      "SA": "5220-5223, 5302-5304, 5440, 5576, 5577, 5582, 5583, 5602-5607, 5611, 5630-5633, 5640-5642, 5650-5655, 5660, 5661, 5670, 5671, 5680, 5690, 5713, 5715, 5717, 5719, 5720, 5722-5725, 5730-5734",
+      "TAS": "7139, 7255-7257, 7466-7470",
+      "WA": "6161, 6335-6338, 6341, 6343, 6346, 6348, 6350-6353, 6355-6359, 6361, 6363, 6365, 6367-6369, 6373, 6375, 6385, 6386, 6418-6429, 6431, 6434, 6436-6438, 6440, 6443, 6445-6448, 6450, 6452, 6466-6468, 6470, 6472, 6473, 6475-6477, 6479, 6480, 6484, 6487-6490, 6515, 6517-6519, 6536, 6605, 6606, 6608, 6609, 6612-6614, 6616, 6620, 6623, 6625, 6627, 6628, 6630-6632, 6635, 6638-6640, 6731, 6733, 6798, 6799",
+      "NT": "all"
+    },
+    "hospitalityExtra": "4406, 4416, 4498, 7215",
+    "notes": "NSW Remote ช่วง 2832-2836: ในกฎหมายพิมพ์ไว้ว่า \"2832 to 283\" (น่าจะพิมพ์ตกหล่น) ถ้าทำงานแถวนี้ให้เช็กกับ Home Affairs ก่อน / ยังมีเขตฟื้นฟูไฟป่าและน้ำท่วมที่นับได้เฉพาะงานฟื้นฟู ดูในหน้าทางการ"
+  },
+
+  "workTypes": [
+    { "id": "hospitality", "name": "Tourism & hospitality", "th": "ที่พัก ร้านอาหาร คาเฟ่ บาร์ catering ทำความสะอาดห้องพัก ทัวร์", "areas": ["northern", "remote", "hospitalityExtra"] },
+    { "id": "cultivation", "name": "Plant & animal cultivation", "th": "ฟาร์ม เก็บ/แพ็คผักผลไม้ ตัดแต่งต้น เลี้ยงสัตว์ โรงแพ็ค/โรงงานแปรรูปขั้นต้น", "areas": ["northern", "regional"] },
+    { "id": "construction", "name": "Construction", "th": "ก่อสร้าง งานโยธา เตรียมพื้นที่ ติดตั้ง/ตกแต่งอาคาร", "areas": ["northern", "regional"] },
+    { "id": "fishing", "name": "Fishing & pearling", "th": "ประมง เลี้ยงไข่มุก", "areas": ["northern"] },
+    { "id": "trees", "name": "Tree farming & felling", "th": "ปลูก/ตัดต้นไม้ในสวนป่า ขนส่งไม้", "areas": ["northern"] },
+    { "id": "other", "name": "อื่นๆ (ไม่นับวัน)", "th": "เช่น งานในเมือง ค้าปลีก งานเหมืองโดยตรง (462 ไม่นับ)", "areas": [] }
+  ],
+
+  "cities": [
+    { "id": "sydney", "name": "ซิดนีย์ (NSW)", "postcode": "2000", "count2nd": "ไม่นับ", "summary": "งานเยอะ ค่าแรงดี แต่ค่าห้องแพงที่สุด งานในเมืองไม่นับวันต่อวีซ่า ต้องออกไป regional NSW (เช่น Griffith, Orange, Coffs Harbour) และทำงานฟาร์มหรือก่อสร้าง", "certNote": "เสิร์ฟแอลกอฮอล์ใน NSW ต้องใช้ RSA แบบ NSW (หรือ RSA ระดับชาติ + คอร์สเชื่อม NSW ถ้าย้ายมาอยู่ถาวร) และ NSW เข้มเรื่อง RCG ถ้าทำงานที่มีเครื่องเล่นการพนัน" },
+    { "id": "perth", "name": "เพิร์ธ (WA)", "postcode": "6000", "count2nd": "ไม่นับ (ยกเว้นบางรหัสชานเมืองสำหรับฟาร์ม/ก่อสร้าง)", "summary": "ฐานบินงาน FIFO ส่วนใหญ่ ค่าห้องถูกกว่าซิดนีย์ งาน hospitality ในเพิร์ธไม่นับวัน แต่ชานเมืองบางรหัส (เช่น 6041-6044 แถว Wanneroo, 6076, 6111, 6121-6126) เป็น Regional ใช้ได้สำหรับงานฟาร์ม/ก่อสร้าง", "certNote": "อยู่ WA แล้วเรียน White Card ออนไลน์ได้ RSA แบบ WA ไม่มีวันหมดอายุ" },
+    { "id": "pilbara", "name": "Pilbara: Karratha / Port Hedland / Newman (WA)", "postcode": "6714, 6721, 6753", "count2nd": "นับ: hospitality, ฟาร์ม, ก่อสร้าง, ประมง (Northern Australia)", "summary": "เขตเหมืองใหญ่ งาน hospitality ในโรงแรม/แคมป์เหมืองนับวันได้ ค่าแรงสูงแต่ค่าครองชีพสูงมาก งาน FIFO มักบินจากเพิร์ธ" },
+    { "id": "broome", "name": "Broome / Kununurra (WA)", "postcode": "6725, 6743", "count2nd": "นับ: hospitality, ฟาร์ม, ก่อสร้าง, ประมง/ไข่มุก", "summary": "เมืองท่องเที่ยวทางเหนือ งานโรงแรม/คาเฟ่ช่วงหน้าแล้ง (ประมาณ พ.ค.–ต.ค.) นับวันได้ Kununurra มีงานฟาร์ม" },
+    { "id": "darwin", "name": "ดาร์วิน / ทั้ง NT", "postcode": "0800", "count2nd": "นับ: ทุกรหัสใน NT สำหรับทุกสายงานที่กำหนด", "summary": "ทั้งรัฐนับวันได้ รวมงานคาเฟ่และโรงแรมในตัวเมืองดาร์วิน เป็นตัวเลือกที่ง่ายที่สุดสำหรับสาย hospitality ช่วงหน้าแล้งงานเยอะ" },
+    { "id": "cairns", "name": "Cairns / Townsville / Airlie Beach (QLD)", "postcode": "4870, 4810, 4802", "count2nd": "นับ: hospitality, ฟาร์ม, ก่อสร้าง (Northern Australia)", "summary": "เมืองท่องเที่ยวทางเหนือ งานโรงแรม ทัวร์ คาเฟ่ นับวันได้ บรรยากาศ backpacker เยอะ" },
+    { "id": "griffith", "name": "Griffith / Orange / Coffs Harbour (NSW)", "postcode": "2680, 2800, 2450", "count2nd": "นับ: ฟาร์ม, ก่อสร้าง (hospitality ไม่นับ)", "summary": "ทางเลือกถ้าอยากอยู่ NSW ต่อ งานฟาร์ม/โรงแพ็คตามฤดู" },
+    { "id": "tasmania", "name": "แทสเมเนีย", "postcode": "7000", "count2nd": "นับ: ฟาร์ม, ก่อสร้าง ทั้งรัฐ / hospitality เฉพาะรหัส Remote และ 7215", "summary": "ทั้งรัฐเป็น Regional งานเก็บผลไม้ช่วงหน้าร้อน (ธ.ค.–เม.ย.)" }
+  ],
+
+  "certs": {
+    "rsa": {
+      "name": "RSA (Responsible Service of Alcohol)",
+      "th": "ใบอนุญาตเสิร์ฟแอลกอฮอล์",
+      "where": "th",
+      "whereNote": "เรียนออนไลน์ได้ (มีสอบพูด/อัดเสียงด้วย) แต่ต้องเลือกให้ตรงรัฐ: RSA ระดับชาติใช้ได้ใน QLD, WA, SA, NT, ACT, TAS ส่วน NSW มีของตัวเอง",
+      "cost": "ประมาณ $25–70",
+      "validity": "WA, QLD, SA, TAS ไม่หมดอายุ / ACT, NT ต่อทุก 3 ปี / NSW ทุก 5 ปี",
+      "usi": true,
+      "tip": "ถ้ายังไม่รู้จะไปรัฐไหน ทำแบบระดับชาติไว้ก่อน แล้วค่อยทำ NSW เพิ่มถ้าไปทำงานที่ NSW",
+      "link": "https://www.wa.gov.au/organisation/racing-gaming-and-liquor/registered-training-organisations"
+    },
+    "rsa_nsw": {
+      "name": "NSW RSA",
+      "th": "RSA สำหรับรัฐ NSW (ซิดนีย์)",
+      "where": "th",
+      "whereNote": "มีสถาบันที่ได้รับอนุมัติให้สอนออนไลน์ ต้องเลือกสถาบันที่ Liquor & Gaming NSW อนุมัติ",
+      "cost": "ประมาณ $40–150",
+      "validity": "5 ปี",
+      "usi": true,
+      "link": "https://www.nsw.gov.au/business-and-economy/liquor-and-gaming/training"
+    },
+    "white_card": {
+      "name": "White Card (CPCWHS1001)",
+      "th": "อบรมความปลอดภัยงานก่อสร้าง",
+      "where": "au",
+      "whereNote": "ต้องทำที่ออสเตรเลีย: เรียนออนไลน์แบบเรียนเองได้เฉพาะคนที่อาศัยใน WA หรือ TAS รัฐอื่นต้องเข้าเรียนตัวต่อตัว (บางรัฐเรียนผ่าน Zoom แบบสดได้) ใบที่ได้ใช้ได้ทุกรัฐ",
+      "cost": "ประมาณ $60–250",
+      "validity": "ไม่หมดอายุ (แต่ถ้าไม่ได้ทำงานก่อสร้าง 2 ปีติดกัน บางรัฐถือว่าใช้ไม่ได้)",
+      "usi": true,
+      "tip": "งาน FIFO หลายที่บังคับ ถ้าตั้งใจไปเพิร์ธ ทำหลังย้ายเข้าที่พักใน WA แล้ว",
+      "link": "https://www.safeworkaustralia.gov.au/safety-topic/industry-and-business/construction/general-construction-induction-training"
+    },
+    "food_safety": {
+      "name": "Food Safety Handler (SITXFSA005)",
+      "th": "อบรมสุขอนามัยการจับอาหาร",
+      "where": "th",
+      "whereNote": "เรียนออนไลน์ได้ งาน FIFO บางที่ขอ Food Allergen training เพิ่ม (มักเป็นคอร์สฟรีหรือราคาถูก)",
+      "cost": "ประมาณ $30–90",
+      "validity": "ไม่หมดอายุ (นายจ้างบางที่อยากได้ใบที่ไม่เกิน 3–5 ปี)",
+      "usi": true,
+      "link": "https://www.foodstandards.gov.au/business/food-safety/food-handler-basics"
+    },
+    "first_aid": {
+      "name": "First Aid (HLTAID011) + CPR",
+      "th": "ปฐมพยาบาลเบื้องต้น",
+      "where": "au",
+      "whereNote": "มีส่วนเรียนออนไลน์ แต่ต้องไปสอบปฏิบัติ CPR ที่ศูนย์ในออสเตรเลีย",
+      "cost": "ประมาณ $90–150",
+      "validity": "CPR ต่อทุก 1 ปี / First Aid ทุก 3 ปี",
+      "usi": true,
+      "link": "https://training.gov.au/Training/Details/HLTAID011"
+    },
+    "driver": {
+      "name": "ใบขับขี่",
+      "th": "ใบขับขี่ (Class C = รถยนต์)",
+      "where": "both",
+      "whereNote": "ใช้ใบขับขี่ไทยที่ยังไม่หมดอายุได้ช่วงแรก (NSW และ VIC ได้ 6 เดือน, NT 3 เดือน, รัฐอื่นได้ตลอดถ้าเป็นผู้มาเยือน) ถ้าไม่ใช่ภาษาอังกฤษต้องพกคำแปลหรือใบขับขี่สากล งาน FIFO หลายที่ขอใบขับขี่ออสเตรเลียหรือ WA และชอบเกียร์ธรรมดา ซึ่งต้องไปสอบที่นั่น",
+      "cost": "ใบขับขี่สากลจากกรมขนส่งไทยราคาไม่แพง / สอบในออสหลายร้อยดอลลาร์",
+      "validity": "ตามใบ",
+      "tip": "ทำใบขับขี่สากลที่ไทยก่อนบิน และฝึกขับเลนซ้ายให้คล่อง",
+      "link": "https://austroads.gov.au/drivers-and-vehicles/overseas-drivers/visiting-drivers"
+    },
+    "police": {
+      "name": "National Police Check",
+      "th": "ใบตรวจประวัติอาชญากรรม (ออสเตรเลีย)",
+      "where": "au",
+      "whereNote": "สมัครออนไลน์กับ AFP หรือผู้ให้บริการที่ได้รับอนุญาต ใช้เวลาไม่กี่วัน นายจ้างบางที่ขอใบรับรองความประพฤติจากไทยด้วย (ขอที่ สตช. ก่อนบินจะสะดวกกว่า)",
+      "cost": "ประมาณ $50–115",
+      "validity": "นายจ้างส่วนใหญ่ต้องการใบที่ออกไม่เกิน 3–6 เดือน",
+      "link": "https://www.afp.gov.au/our-services/national-police-checks"
+    },
+    "medical": {
+      "name": "Pre-employment medical + Drug & alcohol test",
+      "th": "ตรวจสุขภาพก่อนเริ่มงาน + ตรวจสารเสพติด",
+      "where": "au",
+      "whereNote": "บริษัทนัดให้ตอนได้งาน ส่วนใหญ่บริษัทจ่าย",
+      "cost": "ส่วนใหญ่บริษัทจ่าย",
+      "validity": "ต่อบริษัท",
+      "tip": "งดยาที่อาจทำให้ผลตรวจผิดพลาดก่อนตรวจ และแจ้งยาที่ทานประจำให้ผู้ตรวจทราบ",
+      "link": ""
+    },
+    "barista": {
+      "name": "คอร์สบาริสต้า",
+      "th": "คอร์สชงกาแฟ",
+      "where": "th",
+      "whereNote": "ไม่มีกฎหมายบังคับ เรียนที่ไทยได้ถูกกว่า สิ่งที่ร้านดูจริงคือ trial shift: ชงคล่อง เร็ว สตีมนมเนียน ทำ latte art ได้",
+      "cost": "แล้วแต่สถาบันในไทย",
+      "validity": "-",
+      "tip": "ฝึกเมนูยอดฮิตของออส: flat white, long black, magic (เมลเบิร์น), piccolo และนมทางเลือก (oat, almond, soy)",
+      "link": ""
+    },
+    "usi": {
+      "name": "USI (Unique Student Identifier)",
+      "th": "เลขผู้เรียน ต้องใช้รับใบเซอร์ระดับชาติ",
+      "where": "au",
+      "whereNote": "สร้างได้หลังเดินทางถึงออสเตรเลียแล้วเท่านั้น (ใช้พาสปอร์ต+วีซ่า ฟรี 5 นาที) ลงเรียนออนไลน์จากไทยได้ แต่ใบเซอร์อาจออกให้หลังมี USI แล้ว ถามสถาบันก่อนจ่ายเงิน",
+      "cost": "ฟรี",
+      "validity": "ตลอดชีวิต",
+      "link": "https://www.usi.gov.au/students/international"
+    },
+    "tfn": {
+      "name": "TFN (Tax File Number)",
+      "th": "เลขภาษี ต้องให้นายจ้าง",
+      "where": "au",
+      "whereNote": "สมัครออนไลน์ฟรีหลังถึงออสเตรเลีย ถ้าไม่ให้นายจ้าง จะโดนหักภาษีสูงมาก",
+      "cost": "ฟรี",
+      "validity": "ตลอดชีวิต",
+      "link": "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn"
+    }
+  },
+
+  "jobs": [
+    {
+      "id": "fifo_hosp",
+      "name": "FIFO hospitality (แคมป์เหมือง)",
+      "icon": "⛏️",
+      "summary": "ทำงานในหมู่บ้านพักคนงานเหมือง เช่น housekeeping, kitchen hand, dining, bar บินไป-กลับเป็นรอบ (เช่น 14 วันทำ 7 วันพัก) วันละ 10–12 ชม. ที่พักอาหารฟรี",
+      "required": ["rsa", "white_card", "driver", "police", "medical"],
+      "recommended": ["food_safety", "first_aid"],
+      "count2nd": "งาน hospitality ในแคมป์ที่ตั้งอยู่ใน Northern Australia (เช่น Pilbara) หรือเขต Remote อาจนับวันได้ ดูรหัสไปรษณีย์ของไซต์ ไม่ใช่ที่บินออก",
+      "watch": [
+        "ประกาศจริงมักเขียนว่าต้องมี full working rights หรือสิทธิทำงาน 12 เดือน คนถือ WHV ต้องถามก่อนว่ารับไหม",
+        "ติดเงื่อนไขนายจ้างคนเดียวไม่เกิน 6 เดือน (ยกเว้นย้ายไซต์)",
+        "ส่วนใหญ่ต้องบินออกจากเพิร์ธ จึงควรมีที่พักใน WA",
+        "ประสบการณ์ hospitality ในออสช่วยมาก หลายคนทำงานในเมืองก่อน 1–2 เดือน"
+      ],
+      "searchTips": "ค้นคำว่า FIFO utility, FIFO hospitality all-rounder, mine site housekeeper บริษัทใหญ่ เช่น Compass (ESS), Sodexo, Civeo"
+    },
+    {
+      "id": "barista",
+      "name": "บาริสต้า",
+      "icon": "☕",
+      "summary": "งานคาเฟ่ มีทุกเมือง แข่งกันเยอะในเมืองใหญ่ ร้านส่วนใหญ่ให้ทำ trial shift ก่อนรับ",
+      "required": [],
+      "recommended": ["barista", "food_safety", "rsa"],
+      "count2nd": "นับวันได้ถ้าคาเฟ่อยู่ใน Northern Australia หรือ Remote (เช่น ดาร์วิน, Cairns, Broome) คาเฟ่ในซิดนีย์/เพิร์ธไม่นับ",
+      "watch": [
+        "เตรียมเรซูเม่หน้าเดียวแบบออสซี่ เดินแจกตอนร้านไม่ยุ่ง (หลัง 10 โมงหรือบ่ายสอง)",
+        "RSA ช่วยถ้าร้านขายไวน์/เบียร์ด้วย",
+        "เช็กค่าแรงตาม Hospitality Award ไม่ควรรับเงินสดต่ำกว่าเรต"
+      ],
+      "searchTips": "Seek, Indeed, กลุ่ม Facebook คนไทยในออส และเดินแจกเรซูเม่"
+    },
+    {
+      "id": "hosp_city",
+      "name": "Waitstaff / Bar / Kitchen hand",
+      "icon": "🍽️",
+      "summary": "งานร้านอาหาร บาร์ ผับ โรงแรม ได้ทักษะภาษาและประสบการณ์ที่ใช้ต่อยอดไป FIFO ได้",
+      "required": ["rsa"],
+      "recommended": ["food_safety"],
+      "count2nd": "นับวันได้เฉพาะใน Northern Australia, Remote หรือรหัส 4406, 4416, 4498, 7215",
+      "watch": ["ร้านที่มีเครื่องเล่นการพนันใน NSW/QLD ขอ RCG/RSG เพิ่ม"],
+      "searchTips": "Seek, Indeed, Backpacker Job Board"
+    },
+    {
+      "id": "housekeeping",
+      "name": "Housekeeping (โรงแรม/รีสอร์ท)",
+      "icon": "🛏️",
+      "summary": "ทำความสะอาดห้องพัก ภาษาไม่ต้องเก่งมาก งานเยอะในเมืองท่องเที่ยว",
+      "required": [],
+      "recommended": ["food_safety"],
+      "count2nd": "นับวันได้ในเขต Northern Australia หรือ Remote (นับเป็น commercial housekeeping)",
+      "watch": ["บางที่จ่ายเป็นห้อง (per room) ต้องคำนวณว่าเฉลี่ยแล้วไม่ต่ำกว่าค่าแรงขั้นต่ำ"],
+      "searchTips": "เมืองท่องเที่ยวทางเหนือ: Cairns, Airlie Beach, Broome, ดาร์วิน, Uluru"
+    },
+    {
+      "id": "farm",
+      "name": "งานฟาร์ม / โรงแพ็ค",
+      "icon": "🍓",
+      "summary": "เก็บผลไม้ แพ็คผัก ตัดแต่งต้น ทางที่คนส่วนใหญ่ใช้เก็บวันต่อวีซ่า",
+      "required": [],
+      "recommended": ["first_aid", "driver"],
+      "count2nd": "นับวันได้ใน Regional และ Northern Australia",
+      "watch": [
+        "ระวังงาน piece rate (จ่ายตามชิ้น) ต้องได้อย่างน้อยเท่าค่าแรงขั้นต่ำตาม award",
+        "ขอ payslip ทุกครั้ง และเช็กว่านายจ้างมี ABN จริง",
+        "ระวังที่พักที่นายจ้างหักค่าห้องแพงเกินจริง"
+      ],
+      "searchTips": "Harvest Trail (Workforce Australia), กลุ่ม Facebook, hostel ในเมืองฟาร์ม"
+    },
+    {
+      "id": "construction",
+      "name": "แรงงานก่อสร้าง",
+      "icon": "🏗️",
+      "summary": "ผู้ช่วยช่าง เก็บกวาดไซต์ ค่าแรงดี ต้องมี White Card",
+      "required": ["white_card"],
+      "recommended": ["first_aid", "driver"],
+      "count2nd": "นับวันได้ใน Regional และ Northern Australia",
+      "watch": ["ต้องมีรองเท้าเซฟตี้และ PPE ของตัวเอง", "ระวังงานที่จ่ายแบบผู้รับเหมา (ABN) แทนลูกจ้าง จะไม่ได้ super"],
+      "searchTips": "Seek, agency งานก่อสร้าง, เพื่อนคนไทยในสายงาน"
+    }
+  ],
+
+  "phases": [
+    {
+      "id": "before",
+      "name": "ก่อนบิน",
+      "items": [
+        { "id": "b1", "t": "เช็กวีซ่าใน VEVO และบันทึกวันเข้าประเทศครั้งแรกที่ต้องเข้าให้ทัน" },
+        { "id": "b2", "t": "ประกันสุขภาพตลอดช่วงที่อยู่ (ไม่มี Medicare)" },
+        { "id": "b3", "t": "ทำใบขับขี่สากลที่กรมขนส่ง" },
+        { "id": "b4", "t": "ขอใบรับรองความประพฤติ (สตช.) ไว้เผื่อนายจ้างขอ" },
+        { "id": "b5", "t": "เรียนบาริสต้า/คอร์สที่ทำในไทยได้ ตามงานเป้าหมาย" },
+        { "id": "b6", "t": "เตรียมเงินสำรองช่วงหางาน (ค่าห้อง+อาหาร 1–2 เดือน)" },
+        { "id": "b7", "t": "จองที่พักช่วงแรก 1–2 สัปดาห์" },
+        { "id": "b8", "t": "เรซูเม่ภาษาอังกฤษแบบออสซี่ (ไม่ใส่รูป ไม่ใส่อายุ)" },
+        { "id": "b9", "t": "สแกนพาสปอร์ต วีซ่า ใบเซอร์ ไว้ในคลาวด์" },
+        { "id": "b10", "t": "เช็กของต้องห้ามนำเข้า (อาหาร เมล็ดพืช ต้องสำแดง)" }
+      ]
+    },
+    {
+      "id": "arrive",
+      "name": "2 สัปดาห์แรก",
+      "items": [
+        { "id": "a1", "t": "ซิมการ์ดออส" },
+        { "id": "a2", "t": "เปิดบัญชีธนาคาร (ทำแอพได้ตั้งแต่อยู่ไทย บางธนาคาร)" },
+        { "id": "a3", "t": "สมัคร TFN" },
+        { "id": "a4", "t": "สร้าง USI" },
+        { "id": "a5", "t": "เลือกกองทุน super (หรือใช้ของนายจ้าง)" },
+        { "id": "a6", "t": "หาที่พักระยะยาว ระวังโอนมัดจำก่อนดูห้องจริง" },
+        { "id": "a7", "t": "ทำใบเซอร์ที่ต้องทำในออส (White Card, First Aid ฯลฯ)" },
+        { "id": "a8", "t": "เริ่มสมัครงาน + เดินแจกเรซูเม่" }
+      ]
+    },
+    {
+      "id": "working",
+      "name": "ระหว่างทำงาน",
+      "items": [
+        { "id": "w1", "t": "เก็บ payslip ทุกใบ (หลักฐานต่อวีซ่า)" },
+        { "id": "w2", "t": "เช็กว่า super เข้ากองทุนทุกรอบจ่าย" },
+        { "id": "w3", "t": "ลงทะเบียนรับคำเชิญวีซ่าปี 2 (ถ้าจะอยู่ต่อ)" },
+        { "id": "w4", "t": "จดวันเริ่มงานกับนายจ้างแต่ละคน (ไม่เกิน 6 เดือน)" },
+        { "id": "w5", "t": "เช็กค่าแรงกับ Fair Work Pay Calculator" }
+      ]
+    },
+    {
+      "id": "leave",
+      "name": "ก่อนกลับไทย",
+      "items": [
+        { "id": "l1", "t": "ยื่นภาษี (tax return) หลังจบปีภาษี 30 มิ.ย. หรือก่อนออกถ้ามีสิทธิ์" },
+        { "id": "l2", "t": "ขอคืนมัดจำห้อง (bond)" },
+        { "id": "l3", "t": "ยกเลิกสัญญาโทรศัพท์/บริการรายเดือน" },
+        { "id": "l4", "t": "เก็บข้อมูลกองทุน super และเลขสมาชิก" },
+        { "id": "l5", "t": "หลังวีซ่าสิ้นสุดแล้ว ยื่น DASP ขอ super คืน" },
+        { "id": "l6", "t": "ปิดบัญชีธนาคารหลังเงิน DASP/ภาษีคืนเข้าแล้ว" }
+      ]
+    }
+  ],
+
+  "links": [
+    { "label": "Fair Work: Pay Calculator", "url": "https://calculate.fairwork.gov.au/" },
+    { "label": "Fair Work: สิทธิแรงงานสำหรับ WHM", "url": "https://www.fairwork.gov.au/find-help-for/visa-holders-and-migrants" },
+    { "label": "ATO: ภาษีสำหรับ WHM", "url": "https://www.ato.gov.au/individuals-and-families/coming-to-australia-or-going-overseas/coming-to-australia/working-holiday-makers" },
+    { "label": "Harvest Trail (งานฟาร์ม)", "url": "https://www.workforceaustralia.gov.au/individuals/jobs/harvest" },
+    { "label": "สถานเอกอัครราชทูตไทย แคนเบอร์รา", "url": "https://canberra.thaiembassy.org/" },
+    { "label": "ฉุกเฉิน: โทร 000", "url": "tel:000" }
+  ]
+}
