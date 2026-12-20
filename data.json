@@ -9,12 +9,12 @@
         "date": "2026-12-20",
         "items": [
           "สร้างข้อมูลชุดแรก: ใบเซอร์ตามงาน, กฎนับวันต่อวีซ่า 462, รหัสไปรษณีย์ที่นับวันได้, ค่าแรงขั้นต่ำ, ภาษี, super",
-          "ใส่กฎใหม่ของวีซ่าปี 2/3: ลงทะเบียนรอคำเชิญ (เปิด 1 ธ.ค. 2026) และ 120 วันตั้งแต่ 1 มี.ค. 2027"
+          "ใส่กฎใหม่ของวีซ่าปี 2/3: ลงทะเบียนรอคำเชิญ (เปิด 1 ธ.ค. 2026) และ 120 วันตั้งแต่ 1 มี.ค. 2027",
+          "ขยายเช็กลิสต์: ก่อนบิน (เอกสาร เงิน สุขภาพ ของที่ต้องเตรียม), วันเดินทาง, 2 สัปดาห์แรก, ระหว่างทำงาน, ใช้ชีวิตคนเดียว, ก่อนกลับ พร้อมคำอธิบายและลิงก์ทางการ"
         ]
       }
     ]
   },
-
   "alerts": [
     {
       "id": "whm-invite-2026",
@@ -31,7 +31,6 @@
       "link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/specified-462-work"
     }
   ],
-
   "money": {
     "audThb": 23.3,
     "audThbDate": "2026-12-20",
@@ -63,7 +62,6 @@
       "link": "https://www.ato.gov.au/individuals/super/temporary-residents-and-superannuation/departing-australia-superannuation-payment-dasp"
     }
   },
-
   "visa": {
     "subclass": "462",
     "second": {
@@ -91,13 +89,24 @@
     },
     "studyMonths": 4,
     "links": [
-      { "label": "Work and Holiday visa 462 (หน้าหลัก)", "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462" },
-      { "label": "Specified work สำหรับ 462", "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/specified-462-work" },
-      { "label": "กฎใหม่: ลงทะเบียนและคำเชิญ", "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462" },
-      { "label": "เช็กสถานะวีซ่า (VEVO)", "url": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online" }
+      {
+        "label": "Work and Holiday visa 462 (หน้าหลัก)",
+        "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462"
+      },
+      {
+        "label": "Specified work สำหรับ 462",
+        "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/specified-462-work"
+      },
+      {
+        "label": "กฎใหม่: ลงทะเบียนและคำเชิญ",
+        "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462"
+      },
+      {
+        "label": "เช็กสถานะวีซ่า (VEVO)",
+        "url": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online"
+      }
     ]
   },
-
   "areas": {
     "source": "Migration (Specified work and areas for subclass 462 visas) Instrument (LIN 22/013) 2022, Compilation No. 3 (5 เม.ย. 2025)",
     "sourceUrl": "https://www.legislation.gov.au/F2022L00272/latest/text",
@@ -131,27 +140,118 @@
     "hospitalityExtra": "4406, 4416, 4498, 7215",
     "notes": "NSW Remote ช่วง 2832-2836: ในกฎหมายพิมพ์ไว้ว่า \"2832 to 283\" (น่าจะพิมพ์ตกหล่น) ถ้าทำงานแถวนี้ให้เช็กกับ Home Affairs ก่อน / ยังมีเขตฟื้นฟูไฟป่าและน้ำท่วมที่นับได้เฉพาะงานฟื้นฟู ดูในหน้าทางการ"
   },
-
   "workTypes": [
-    { "id": "hospitality", "name": "Tourism & hospitality", "th": "ที่พัก ร้านอาหาร คาเฟ่ บาร์ catering ทำความสะอาดห้องพัก ทัวร์", "areas": ["northern", "remote", "hospitalityExtra"] },
-    { "id": "cultivation", "name": "Plant & animal cultivation", "th": "ฟาร์ม เก็บ/แพ็คผักผลไม้ ตัดแต่งต้น เลี้ยงสัตว์ โรงแพ็ค/โรงงานแปรรูปขั้นต้น", "areas": ["northern", "regional"] },
-    { "id": "construction", "name": "Construction", "th": "ก่อสร้าง งานโยธา เตรียมพื้นที่ ติดตั้ง/ตกแต่งอาคาร", "areas": ["northern", "regional"] },
-    { "id": "fishing", "name": "Fishing & pearling", "th": "ประมง เลี้ยงไข่มุก", "areas": ["northern"] },
-    { "id": "trees", "name": "Tree farming & felling", "th": "ปลูก/ตัดต้นไม้ในสวนป่า ขนส่งไม้", "areas": ["northern"] },
-    { "id": "other", "name": "อื่นๆ (ไม่นับวัน)", "th": "เช่น งานในเมือง ค้าปลีก งานเหมืองโดยตรง (462 ไม่นับ)", "areas": [] }
+    {
+      "id": "hospitality",
+      "name": "Tourism & hospitality",
+      "th": "ที่พัก ร้านอาหาร คาเฟ่ บาร์ catering ทำความสะอาดห้องพัก ทัวร์",
+      "areas": [
+        "northern",
+        "remote",
+        "hospitalityExtra"
+      ]
+    },
+    {
+      "id": "cultivation",
+      "name": "Plant & animal cultivation",
+      "th": "ฟาร์ม เก็บ/แพ็คผักผลไม้ ตัดแต่งต้น เลี้ยงสัตว์ โรงแพ็ค/โรงงานแปรรูปขั้นต้น",
+      "areas": [
+        "northern",
+        "regional"
+      ]
+    },
+    {
+      "id": "construction",
+      "name": "Construction",
+      "th": "ก่อสร้าง งานโยธา เตรียมพื้นที่ ติดตั้ง/ตกแต่งอาคาร",
+      "areas": [
+        "northern",
+        "regional"
+      ]
+    },
+    {
+      "id": "fishing",
+      "name": "Fishing & pearling",
+      "th": "ประมง เลี้ยงไข่มุก",
+      "areas": [
+        "northern"
+      ]
+    },
+    {
+      "id": "trees",
+      "name": "Tree farming & felling",
+      "th": "ปลูก/ตัดต้นไม้ในสวนป่า ขนส่งไม้",
+      "areas": [
+        "northern"
+      ]
+    },
+    {
+      "id": "other",
+      "name": "อื่นๆ (ไม่นับวัน)",
+      "th": "เช่น งานในเมือง ค้าปลีก งานเหมืองโดยตรง (462 ไม่นับ)",
+      "areas": []
+    }
   ],
-
   "cities": [
-    { "id": "sydney", "name": "ซิดนีย์ (NSW)", "postcode": "2000", "count2nd": "ไม่นับ", "summary": "งานเยอะ ค่าแรงดี แต่ค่าห้องแพงที่สุด งานในเมืองไม่นับวันต่อวีซ่า ต้องออกไป regional NSW (เช่น Griffith, Orange, Coffs Harbour) และทำงานฟาร์มหรือก่อสร้าง", "certNote": "เสิร์ฟแอลกอฮอล์ใน NSW ต้องใช้ RSA แบบ NSW (หรือ RSA ระดับชาติ + คอร์สเชื่อม NSW ถ้าย้ายมาอยู่ถาวร) และ NSW เข้มเรื่อง RCG ถ้าทำงานที่มีเครื่องเล่นการพนัน" },
-    { "id": "perth", "name": "เพิร์ธ (WA)", "postcode": "6000", "count2nd": "ไม่นับ (ยกเว้นบางรหัสชานเมืองสำหรับฟาร์ม/ก่อสร้าง)", "summary": "ฐานบินงาน FIFO ส่วนใหญ่ ค่าห้องถูกกว่าซิดนีย์ งาน hospitality ในเพิร์ธไม่นับวัน แต่ชานเมืองบางรหัส (เช่น 6041-6044 แถว Wanneroo, 6076, 6111, 6121-6126) เป็น Regional ใช้ได้สำหรับงานฟาร์ม/ก่อสร้าง", "certNote": "อยู่ WA แล้วเรียน White Card ออนไลน์ได้ RSA แบบ WA ไม่มีวันหมดอายุ" },
-    { "id": "pilbara", "name": "Pilbara: Karratha / Port Hedland / Newman (WA)", "postcode": "6714, 6721, 6753", "count2nd": "นับ: hospitality, ฟาร์ม, ก่อสร้าง, ประมง (Northern Australia)", "summary": "เขตเหมืองใหญ่ งาน hospitality ในโรงแรม/แคมป์เหมืองนับวันได้ ค่าแรงสูงแต่ค่าครองชีพสูงมาก งาน FIFO มักบินจากเพิร์ธ" },
-    { "id": "broome", "name": "Broome / Kununurra (WA)", "postcode": "6725, 6743", "count2nd": "นับ: hospitality, ฟาร์ม, ก่อสร้าง, ประมง/ไข่มุก", "summary": "เมืองท่องเที่ยวทางเหนือ งานโรงแรม/คาเฟ่ช่วงหน้าแล้ง (ประมาณ พ.ค.–ต.ค.) นับวันได้ Kununurra มีงานฟาร์ม" },
-    { "id": "darwin", "name": "ดาร์วิน / ทั้ง NT", "postcode": "0800", "count2nd": "นับ: ทุกรหัสใน NT สำหรับทุกสายงานที่กำหนด", "summary": "ทั้งรัฐนับวันได้ รวมงานคาเฟ่และโรงแรมในตัวเมืองดาร์วิน เป็นตัวเลือกที่ง่ายที่สุดสำหรับสาย hospitality ช่วงหน้าแล้งงานเยอะ" },
-    { "id": "cairns", "name": "Cairns / Townsville / Airlie Beach (QLD)", "postcode": "4870, 4810, 4802", "count2nd": "นับ: hospitality, ฟาร์ม, ก่อสร้าง (Northern Australia)", "summary": "เมืองท่องเที่ยวทางเหนือ งานโรงแรม ทัวร์ คาเฟ่ นับวันได้ บรรยากาศ backpacker เยอะ" },
-    { "id": "griffith", "name": "Griffith / Orange / Coffs Harbour (NSW)", "postcode": "2680, 2800, 2450", "count2nd": "นับ: ฟาร์ม, ก่อสร้าง (hospitality ไม่นับ)", "summary": "ทางเลือกถ้าอยากอยู่ NSW ต่อ งานฟาร์ม/โรงแพ็คตามฤดู" },
-    { "id": "tasmania", "name": "แทสเมเนีย", "postcode": "7000", "count2nd": "นับ: ฟาร์ม, ก่อสร้าง ทั้งรัฐ / hospitality เฉพาะรหัส Remote และ 7215", "summary": "ทั้งรัฐเป็น Regional งานเก็บผลไม้ช่วงหน้าร้อน (ธ.ค.–เม.ย.)" }
+    {
+      "id": "sydney",
+      "name": "ซิดนีย์ (NSW)",
+      "postcode": "2000",
+      "count2nd": "ไม่นับ",
+      "summary": "งานเยอะ ค่าแรงดี แต่ค่าห้องแพงที่สุด งานในเมืองไม่นับวันต่อวีซ่า ต้องออกไป regional NSW (เช่น Griffith, Orange, Coffs Harbour) และทำงานฟาร์มหรือก่อสร้าง",
+      "certNote": "เสิร์ฟแอลกอฮอล์ใน NSW ต้องใช้ RSA แบบ NSW (หรือ RSA ระดับชาติ + คอร์สเชื่อม NSW ถ้าย้ายมาอยู่ถาวร) และ NSW เข้มเรื่อง RCG ถ้าทำงานที่มีเครื่องเล่นการพนัน"
+    },
+    {
+      "id": "perth",
+      "name": "เพิร์ธ (WA)",
+      "postcode": "6000",
+      "count2nd": "ไม่นับ (ยกเว้นบางรหัสชานเมืองสำหรับฟาร์ม/ก่อสร้าง)",
+      "summary": "ฐานบินงาน FIFO ส่วนใหญ่ ค่าห้องถูกกว่าซิดนีย์ งาน hospitality ในเพิร์ธไม่นับวัน แต่ชานเมืองบางรหัส (เช่น 6041-6044 แถว Wanneroo, 6076, 6111, 6121-6126) เป็น Regional ใช้ได้สำหรับงานฟาร์ม/ก่อสร้าง",
+      "certNote": "อยู่ WA แล้วเรียน White Card ออนไลน์ได้ RSA แบบ WA ไม่มีวันหมดอายุ"
+    },
+    {
+      "id": "pilbara",
+      "name": "Pilbara: Karratha / Port Hedland / Newman (WA)",
+      "postcode": "6714, 6721, 6753",
+      "count2nd": "นับ: hospitality, ฟาร์ม, ก่อสร้าง, ประมง (Northern Australia)",
+      "summary": "เขตเหมืองใหญ่ งาน hospitality ในโรงแรม/แคมป์เหมืองนับวันได้ ค่าแรงสูงแต่ค่าครองชีพสูงมาก งาน FIFO มักบินจากเพิร์ธ"
+    },
+    {
+      "id": "broome",
+      "name": "Broome / Kununurra (WA)",
+      "postcode": "6725, 6743",
+      "count2nd": "นับ: hospitality, ฟาร์ม, ก่อสร้าง, ประมง/ไข่มุก",
+      "summary": "เมืองท่องเที่ยวทางเหนือ งานโรงแรม/คาเฟ่ช่วงหน้าแล้ง (ประมาณ พ.ค.–ต.ค.) นับวันได้ Kununurra มีงานฟาร์ม"
+    },
+    {
+      "id": "darwin",
+      "name": "ดาร์วิน / ทั้ง NT",
+      "postcode": "0800",
+      "count2nd": "นับ: ทุกรหัสใน NT สำหรับทุกสายงานที่กำหนด",
+      "summary": "ทั้งรัฐนับวันได้ รวมงานคาเฟ่และโรงแรมในตัวเมืองดาร์วิน เป็นตัวเลือกที่ง่ายที่สุดสำหรับสาย hospitality ช่วงหน้าแล้งงานเยอะ"
+    },
+    {
+      "id": "cairns",
+      "name": "Cairns / Townsville / Airlie Beach (QLD)",
+      "postcode": "4870, 4810, 4802",
+      "count2nd": "นับ: hospitality, ฟาร์ม, ก่อสร้าง (Northern Australia)",
+      "summary": "เมืองท่องเที่ยวทางเหนือ งานโรงแรม ทัวร์ คาเฟ่ นับวันได้ บรรยากาศ backpacker เยอะ"
+    },
+    {
+      "id": "griffith",
+      "name": "Griffith / Orange / Coffs Harbour (NSW)",
+      "postcode": "2680, 2800, 2450",
+      "count2nd": "นับ: ฟาร์ม, ก่อสร้าง (hospitality ไม่นับ)",
+      "summary": "ทางเลือกถ้าอยากอยู่ NSW ต่อ งานฟาร์ม/โรงแพ็คตามฤดู"
+    },
+    {
+      "id": "tasmania",
+      "name": "แทสเมเนีย",
+      "postcode": "7000",
+      "count2nd": "นับ: ฟาร์ม, ก่อสร้าง ทั้งรัฐ / hospitality เฉพาะรหัส Remote และ 7215",
+      "summary": "ทั้งรัฐเป็น Regional งานเก็บผลไม้ช่วงหน้าร้อน (ธ.ค.–เม.ย.)"
+    }
   ],
-
   "certs": {
     "rsa": {
       "name": "RSA (Responsible Service of Alcohol)",
@@ -263,15 +363,23 @@
       "link": "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn"
     }
   },
-
   "jobs": [
     {
       "id": "fifo_hosp",
       "name": "FIFO hospitality (แคมป์เหมือง)",
       "icon": "⛏️",
       "summary": "ทำงานในหมู่บ้านพักคนงานเหมือง เช่น housekeeping, kitchen hand, dining, bar บินไป-กลับเป็นรอบ (เช่น 14 วันทำ 7 วันพัก) วันละ 10–12 ชม. ที่พักอาหารฟรี",
-      "required": ["rsa", "white_card", "driver", "police", "medical"],
-      "recommended": ["food_safety", "first_aid"],
+      "required": [
+        "rsa",
+        "white_card",
+        "driver",
+        "police",
+        "medical"
+      ],
+      "recommended": [
+        "food_safety",
+        "first_aid"
+      ],
       "count2nd": "งาน hospitality ในแคมป์ที่ตั้งอยู่ใน Northern Australia (เช่น Pilbara) หรือเขต Remote อาจนับวันได้ ดูรหัสไปรษณีย์ของไซต์ ไม่ใช่ที่บินออก",
       "watch": [
         "ประกาศจริงมักเขียนว่าต้องมี full working rights หรือสิทธิทำงาน 12 เดือน คนถือ WHV ต้องถามก่อนว่ารับไหม",
@@ -287,7 +395,11 @@
       "icon": "☕",
       "summary": "งานคาเฟ่ มีทุกเมือง แข่งกันเยอะในเมืองใหญ่ ร้านส่วนใหญ่ให้ทำ trial shift ก่อนรับ",
       "required": [],
-      "recommended": ["barista", "food_safety", "rsa"],
+      "recommended": [
+        "barista",
+        "food_safety",
+        "rsa"
+      ],
       "count2nd": "นับวันได้ถ้าคาเฟ่อยู่ใน Northern Australia หรือ Remote (เช่น ดาร์วิน, Cairns, Broome) คาเฟ่ในซิดนีย์/เพิร์ธไม่นับ",
       "watch": [
         "เตรียมเรซูเม่หน้าเดียวแบบออสซี่ เดินแจกตอนร้านไม่ยุ่ง (หลัง 10 โมงหรือบ่ายสอง)",
@@ -301,10 +413,16 @@
       "name": "Waitstaff / Bar / Kitchen hand",
       "icon": "🍽️",
       "summary": "งานร้านอาหาร บาร์ ผับ โรงแรม ได้ทักษะภาษาและประสบการณ์ที่ใช้ต่อยอดไป FIFO ได้",
-      "required": ["rsa"],
-      "recommended": ["food_safety"],
+      "required": [
+        "rsa"
+      ],
+      "recommended": [
+        "food_safety"
+      ],
       "count2nd": "นับวันได้เฉพาะใน Northern Australia, Remote หรือรหัส 4406, 4416, 4498, 7215",
-      "watch": ["ร้านที่มีเครื่องเล่นการพนันใน NSW/QLD ขอ RCG/RSG เพิ่ม"],
+      "watch": [
+        "ร้านที่มีเครื่องเล่นการพนันใน NSW/QLD ขอ RCG/RSG เพิ่ม"
+      ],
       "searchTips": "Seek, Indeed, Backpacker Job Board"
     },
     {
@@ -313,9 +431,13 @@
       "icon": "🛏️",
       "summary": "ทำความสะอาดห้องพัก ภาษาไม่ต้องเก่งมาก งานเยอะในเมืองท่องเที่ยว",
       "required": [],
-      "recommended": ["food_safety"],
+      "recommended": [
+        "food_safety"
+      ],
       "count2nd": "นับวันได้ในเขต Northern Australia หรือ Remote (นับเป็น commercial housekeeping)",
-      "watch": ["บางที่จ่ายเป็นห้อง (per room) ต้องคำนวณว่าเฉลี่ยแล้วไม่ต่ำกว่าค่าแรงขั้นต่ำ"],
+      "watch": [
+        "บางที่จ่ายเป็นห้อง (per room) ต้องคำนวณว่าเฉลี่ยแล้วไม่ต่ำกว่าค่าแรงขั้นต่ำ"
+      ],
       "searchTips": "เมืองท่องเที่ยวทางเหนือ: Cairns, Airlie Beach, Broome, ดาร์วิน, Uluru"
     },
     {
@@ -324,7 +446,10 @@
       "icon": "🍓",
       "summary": "เก็บผลไม้ แพ็คผัก ตัดแต่งต้น ทางที่คนส่วนใหญ่ใช้เก็บวันต่อวีซ่า",
       "required": [],
-      "recommended": ["first_aid", "driver"],
+      "recommended": [
+        "first_aid",
+        "driver"
+      ],
       "count2nd": "นับวันได้ใน Regional และ Northern Australia",
       "watch": [
         "ระวังงาน piece rate (จ่ายตามชิ้น) ต้องได้อย่างน้อยเท่าค่าแรงขั้นต่ำตาม award",
@@ -338,76 +463,479 @@
       "name": "แรงงานก่อสร้าง",
       "icon": "🏗️",
       "summary": "ผู้ช่วยช่าง เก็บกวาดไซต์ ค่าแรงดี ต้องมี White Card",
-      "required": ["white_card"],
-      "recommended": ["first_aid", "driver"],
+      "required": [
+        "white_card"
+      ],
+      "recommended": [
+        "first_aid",
+        "driver"
+      ],
       "count2nd": "นับวันได้ใน Regional และ Northern Australia",
-      "watch": ["ต้องมีรองเท้าเซฟตี้และ PPE ของตัวเอง", "ระวังงานที่จ่ายแบบผู้รับเหมา (ABN) แทนลูกจ้าง จะไม่ได้ super"],
+      "watch": [
+        "ต้องมีรองเท้าเซฟตี้และ PPE ของตัวเอง",
+        "ระวังงานที่จ่ายแบบผู้รับเหมา (ABN) แทนลูกจ้าง จะไม่ได้ super"
+      ],
       "searchTips": "Seek, agency งานก่อสร้าง, เพื่อนคนไทยในสายงาน"
     }
   ],
-
   "phases": [
     {
       "id": "before",
-      "name": "ก่อนบิน",
+      "name": "ก่อนบิน (อยู่ไทย)",
+      "icon": "🇹🇭",
       "items": [
-        { "id": "b1", "t": "เช็กวีซ่าใน VEVO และบันทึกวันเข้าประเทศครั้งแรกที่ต้องเข้าให้ทัน" },
-        { "id": "b2", "t": "ประกันสุขภาพตลอดช่วงที่อยู่ (ไม่มี Medicare)" },
-        { "id": "b3", "t": "ทำใบขับขี่สากลที่กรมขนส่ง" },
-        { "id": "b4", "t": "ขอใบรับรองความประพฤติ (สตช.) ไว้เผื่อนายจ้างขอ" },
-        { "id": "b5", "t": "เรียนบาริสต้า/คอร์สที่ทำในไทยได้ ตามงานเป้าหมาย" },
-        { "id": "b6", "t": "เตรียมเงินสำรองช่วงหางาน (ค่าห้อง+อาหาร 1–2 เดือน)" },
-        { "id": "b7", "t": "จองที่พักช่วงแรก 1–2 สัปดาห์" },
-        { "id": "b8", "t": "เรซูเม่ภาษาอังกฤษแบบออสซี่ (ไม่ใส่รูป ไม่ใส่อายุ)" },
-        { "id": "b9", "t": "สแกนพาสปอร์ต วีซ่า ใบเซอร์ ไว้ในคลาวด์" },
-        { "id": "b10", "t": "เช็กของต้องห้ามนำเข้า (อาหาร เมล็ดพืช ต้องสำแดง)" }
+        {
+          "id": "b1",
+          "t": "เช็กวีซ่าใน VEVO และจดวันที่ต้องเข้าออสให้ทัน",
+          "d": "ดูเงื่อนไขวีซ่าทั้งหมด (เช่น 8501 ประกันสุขภาพ, 8547 นายจ้าง 6 เดือน) แล้วใส่วัน Grant ในตั้งค่าแอพ",
+          "link": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online",
+          "g": "เอกสาร"
+        },
+        {
+          "id": "b11",
+          "t": "พาสปอร์ตอายุเหลือครอบคลุมทั้งช่วงที่จะอยู่",
+          "d": "วีซ่าผูกกับเลขพาสปอร์ต ถ้าต้องทำเล่มใหม่ระหว่างอยู่ออส ต้องแจ้งเลขเล่มใหม่กับ Home Affairs ไม่งั้นเข้าออกประเทศมีปัญหา",
+          "link": "https://immi.homeaffairs.gov.au/change-in-situation/passport-details",
+          "g": "เอกสาร"
+        },
+        {
+          "id": "b12",
+          "t": "เซฟจดหมาย Grant (Visa grant notice) ไว้ในมือถือและคลาวด์",
+          "d": "ด่านตรวจไม่บังคับให้พกกระดาษ แต่ควรเปิดให้ดูได้ทันทีถ้าถูกถาม และนายจ้างอาจขอดู",
+          "g": "เอกสาร"
+        },
+        {
+          "id": "b9",
+          "t": "สแกนเอกสารสำคัญเก็บไว้ในคลาวด์",
+          "d": "พาสปอร์ต, Grant letter, บัตรประชาชน, ใบขับขี่, วุฒิการศึกษา/ทรานสคริปต์, ผลภาษา, ใบเซอร์, กรมธรรม์ประกัน",
+          "g": "เอกสาร"
+        },
+        {
+          "id": "b3",
+          "t": "ทำใบขับขี่สากล (IDP) ที่กรมขนส่ง",
+          "d": "ใช้คู่กับใบขับขี่ไทยตัวจริง อายุ 1 ปี ช่วยตอนเช่ารถหรือถูกตำรวจเรียก",
+          "g": "เอกสาร"
+        },
+        {
+          "id": "b4",
+          "t": "ขอใบรับรองความประพฤติ (สตช.)",
+          "d": "นายจ้างบางที่ขอประวัติจากประเทศที่เคยอยู่ ทำที่ไทยง่ายกว่าตอนอยู่ออส",
+          "g": "เอกสาร"
+        },
+        {
+          "id": "b13",
+          "t": "ขอจดหมายรับรองการทำงาน/reference ภาษาอังกฤษจากที่ทำงานเก่า",
+          "d": "ใส่ชื่อ ตำแหน่ง ช่วงเวลาทำงาน และเบอร์/อีเมลผู้รับรอง ช่วยตอนสมัครงาน hospitality",
+          "g": "เอกสาร"
+        },
+        {
+          "id": "b8",
+          "t": "เรซูเม่ภาษาอังกฤษแบบออสซี่",
+          "d": "1–2 หน้า ไม่ใส่รูป อายุ หรือสถานะ ใส่ทักษะ ประสบการณ์ ใบเซอร์ และ referee 2 คน",
+          "g": "เอกสาร"
+        },
+        {
+          "id": "b6",
+          "t": "เตรียมเงินสำรองช่วงหางาน",
+          "d": "เผื่อค่าเช่าล่วงหน้า + ค่ามัดจำ (bond มักเท่าค่าเช่า 4 สัปดาห์) + ค่ากินอยู่ 1–2 เดือน + ค่าใบเซอร์",
+          "g": "เงิน"
+        },
+        {
+          "id": "b14",
+          "t": "เปิดบัญชีธนาคารออสออนไลน์ล่วงหน้า",
+          "d": "บางธนาคารเปิดได้ก่อนถึง เช่น CommBank เปิดได้ 14 วันก่อนถึง แล้วต้องไปยืนยันตัวตนที่สาขาภายใน 20 วันหลังเปิดบัญชี (พกพาสปอร์ตตัวจริง) ไม่งั้นบัญชีจะถูกปิด",
+          "link": "https://www.commbank.com.au/moving-to-australia/banking.html",
+          "g": "เงิน"
+        },
+        {
+          "id": "b15",
+          "t": "บัตรใช้จ่ายต่างประเทศ + เงินสดดอลลาร์เล็กน้อย",
+          "d": "เช่น บัตรเดบิตสำหรับเดินทางของธนาคารไทย ใช้ช่วงก่อนบัญชีออสใช้งานได้ แลกเงินสดไว้พอค่าเดินทางวันแรก",
+          "g": "เงิน"
+        },
+        {
+          "id": "b16",
+          "t": "เก็บเบอร์ไทยไว้รับ OTP ธนาคาร",
+          "d": "แอพธนาคารไทยใช้ SMS OTP ถ้าเบอร์ถูกปิดจะโอนเงินไม่ได้ เลือกแพ็กรักษาเบอร์หรือโรมมิ่งรับ SMS และตั้งวงเงินโอนในแอพให้พอ",
+          "g": "เงิน"
+        },
+        {
+          "id": "b17",
+          "t": "จัดการภาระที่ไทย",
+          "d": "บัตรเครดิต ผ่อนรายเดือน ประกัน ประกันสังคม (ถ้าอยากส่งต่อ มาตรา 39) ตั้งหักบัญชีอัตโนมัติ หรือมอบอำนาจให้ครอบครัวช่วยดู",
+          "g": "เงิน"
+        },
+        {
+          "id": "b2",
+          "t": "ประกันสุขภาพตลอดช่วงที่อยู่",
+          "d": "ดูในจดหมาย Grant ว่ามีเงื่อนไข 8501 ไหม ถ้ามีต้องมีประกันที่เข้าเกณฑ์ตลอดเวลาที่อยู่ในออส ไทยไม่มีข้อตกลงใช้ Medicare ป่วยหรือเกิดอุบัติเหตุต้องจ่ายเองเต็มจำนวน",
+          "link": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/adequate-health-insurance",
+          "g": "สุขภาพ"
+        },
+        {
+          "id": "b18",
+          "t": "ทำฟัน ตรวจสุขภาพ ตัดแว่นก่อนบิน",
+          "d": "หาหมอฟันและตัดแว่นที่ออสแพงมาก และประกันส่วนใหญ่ไม่ครอบคลุม",
+          "g": "สุขภาพ"
+        },
+        {
+          "id": "b19",
+          "t": "ยาประจำตัว: ไม่เกิน 3 เดือน อยู่ในกล่องเดิม มีใบสั่งยา/จดหมายแพทย์",
+          "d": "ยกเว้นยาที่ควบคุมพิเศษ ยาบางตัว (เช่น ยากลุ่มควบคุม/ยานอนหลับบางชนิด) ต้องขออนุญาต เช็กชื่อยาก่อน",
+          "link": "https://www.tga.gov.au/products/travelling-medicines-and-medical-devices/entering-australia",
+          "g": "สุขภาพ"
+        },
+        {
+          "id": "b20",
+          "t": "ยาสามัญติดตัวในกล่องเดิม",
+          "d": "พาราเซตามอล ยาแก้แพ้ ยาแก้ท้องเสีย ผงเกลือแร่ พลาสเตอร์ ไม่ต้องขนเยอะ ซื้อที่ร้านยาออสได้",
+          "g": "สุขภาพ"
+        },
+        {
+          "id": "b5",
+          "t": "เรียนคอร์สที่ทำในไทยได้ตามงานเป้าหมาย",
+          "d": "ดูแท็บเป้าหมาย: รายการที่มีป้าย 🇹🇭",
+          "g": "เตรียมตัว"
+        },
+        {
+          "id": "b21",
+          "t": "ฝึกภาษาอังกฤษสำหรับสัมภาษณ์งานและโทรศัพท์",
+          "d": "ซ้อมแนะนำตัว 30 วินาที, ตอบเรื่องประสบการณ์, ถามเรื่องกะ/ค่าแรง, ฟังสำเนียงออสซี่",
+          "g": "เตรียมตัว"
+        },
+        {
+          "id": "b7",
+          "t": "จองที่พักช่วงแรก 1–2 สัปดาห์",
+          "d": "hostel หรือห้องระยะสั้นใกล้ขนส่งสาธารณะ ไว้เป็นที่อยู่ตอนเปิดบัญชีและหาห้องจริง",
+          "g": "เตรียมตัว"
+        },
+        {
+          "id": "b22",
+          "t": "ของที่ควรเอาไป",
+          "d": "รองเท้าหุ้มส้นกันลื่น (งานครัว/FIFO), เสื้อดำ-ขาวสำหรับทำงาน, ปลั๊กแปลงขาแบน Type I, เสื้อกันหนาว (หน้าหนาว มิ.ย.–ส.ค.), แว่นกันแดด",
+          "g": "เตรียมตัว"
+        },
+        {
+          "id": "b10",
+          "t": "เช็กของต้องห้าม/ต้องสำแดง",
+          "d": "อาหาร เนื้อสัตว์ ไข่ เมล็ดพืช ผลไม้ สมุนไพร ของจากไม้ ต้องสำแดง ถ้าไม่แน่ใจให้สำแดงไว้ก่อน ไม่สำแดงอาจโดนปรับหรือยกเลิกวีซ่า",
+          "link": "https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in",
+          "g": "เตรียมตัว"
+        },
+        {
+          "id": "b23",
+          "t": "ส่งข้อมูลให้ครอบครัว",
+          "d": "สำเนาเอกสาร เที่ยวบิน ที่พักแรก และเบอร์ติดต่อ",
+          "g": "เตรียมตัว"
+        },
+        {
+          "id": "b24",
+          "t": "ลงทะเบียนรับคำเชิญวีซ่าปี 2 (ถ้าคิดว่าจะอยู่ต่อ)",
+          "d": "ลงทะเบียนได้ตั้งแต่อยู่ไทยและก่อนทำงานครบ ดูรายละเอียดในหน้ากฎวีซ่า",
+          "link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
+          "g": "เตรียมตัว"
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "name": "วันเดินทาง",
+      "icon": "✈️",
+      "items": [
+        {
+          "id": "t1",
+          "t": "กระเป๋าถือขึ้นเครื่อง",
+          "d": "พาสปอร์ต, Grant letter (ในมือถือ), กรมธรรม์ประกัน, ยา+ใบสั่งยา, บัตร/เงินสด, ที่อยู่ที่พักแรก, ปากกา, สายชาร์จ"
+        },
+        {
+          "id": "t2",
+          "t": "บัตรขาเข้า (Incoming Passenger Card)",
+          "d": "บนเครื่องจะแจกบัตรกระดาษให้กรอก (ต้องกรอกเป็นภาษาอังกฤษ ดูตัวอย่างฉบับภาษาไทยได้จากลิงก์) ถ้าบิน Qantas และเป็นสมาชิก กรอก Australia Travel Declaration ในแอพได้ล่วงหน้า 72 ชม. ปี 2027 จะเริ่มมีแบบฟอร์มออนไลน์ทุกสนามบิน",
+          "link": "https://www.abf.gov.au/entering-leaving-australia/files/ipc-sample-thai.pdf"
+        },
+        {
+          "id": "t3",
+          "t": "สำแดงอาหาร ยา ของจากพืช/สัตว์ตามจริง",
+          "d": "ตอบ Yes ถ้าไม่แน่ใจ เจ้าหน้าที่จะตรวจแล้วคืนของที่นำเข้าได้"
+        },
+        {
+          "id": "t4",
+          "t": "พกเงินสดรวมตั้งแต่ AUD 10,000 (หรือเทียบเท่า) ต้องแจ้ง",
+          "d": "เงินสดและเช็คเดินทางรวมกันตั้งแต่ AUD 10,000 (รวมเงินบาท) ต้องแจ้งก่อน กรอกฟอร์มออนไลน์ได้ ไม่แจ้งอาจโดนปรับ โอนผ่านธนาคารไม่ต้องแจ้ง",
+          "link": "https://www.austrac.gov.au/individuals/moving-money-across-international-borders"
+        },
+        {
+          "id": "t5",
+          "t": "เตรียมทางจากสนามบินไปที่พัก",
+          "d": "เซฟแผนที่ออฟไลน์ ดูรถไฟ/บัส/แท็กซี่จากสนามบิน และเวลาที่ไปถึง"
+        },
+        {
+          "id": "t6",
+          "t": "ซิมการ์ดหรือ eSIM ออส",
+          "d": "ซื้อที่สนามบินหรือ eSIM ล่วงหน้า ต้องใช้เบอร์ออสสมัครงาน ธนาคาร และ TFN"
+        },
+        {
+          "id": "t7",
+          "t": "แจ้งครอบครัวว่าถึงแล้ว"
+        },
+        {
+          "id": "t8",
+          "t": "ในแอพ: ตั้งค่า → ถึงออสแล้ว → ใส่วันที่ถึง",
+          "d": "แอพจะเริ่มนับ 12 เดือนของวีซ่าและวันต่อวีซ่าให้"
+        }
       ]
     },
     {
       "id": "arrive",
       "name": "2 สัปดาห์แรก",
+      "icon": "🏁",
       "items": [
-        { "id": "a1", "t": "ซิมการ์ดออส" },
-        { "id": "a2", "t": "เปิดบัญชีธนาคาร (ทำแอพได้ตั้งแต่อยู่ไทย บางธนาคาร)" },
-        { "id": "a3", "t": "สมัคร TFN" },
-        { "id": "a4", "t": "สร้าง USI" },
-        { "id": "a5", "t": "เลือกกองทุน super (หรือใช้ของนายจ้าง)" },
-        { "id": "a6", "t": "หาที่พักระยะยาว ระวังโอนมัดจำก่อนดูห้องจริง" },
-        { "id": "a7", "t": "ทำใบเซอร์ที่ต้องทำในออส (White Card, First Aid ฯลฯ)" },
-        { "id": "a8", "t": "เริ่มสมัครงาน + เดินแจกเรซูเม่" }
+        {
+          "id": "a1",
+          "t": "ซิมการ์ดออส (ถ้ายังไม่มี)",
+          "g": "เรื่องด่วน"
+        },
+        {
+          "id": "a10",
+          "t": "ยืนยันตัวตนที่สาขาธนาคาร / เปิดบัญชี",
+          "d": "พกพาสปอร์ตและที่อยู่ในออส ถ้าเปิดล่วงหน้ากับ CommBank ต้องไปสาขาภายใน 20 วัน",
+          "link": "https://www.commbank.com.au/moving-to-australia/banking.html",
+          "g": "เรื่องด่วน"
+        },
+        {
+          "id": "a3",
+          "t": "สมัคร TFN (ฟรี ออนไลน์)",
+          "d": "สมัครออนไลน์ฟรีได้เมื่ออยู่ในออสแล้ว ใช้เวลาประมาณ 20 นาที ATO จะส่งเลขทางไปรษณีย์ไปที่อยู่ในออสที่ใส่ไว้ อาจใช้เวลาถึง 28 วัน (ใส่ที่อยู่ที่จะยังรับจดหมายได้) เริ่มงานได้ก่อนได้เลข ระวังเว็บที่เก็บเงินค่าสมัคร",
+          "link": "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application",
+          "g": "เรื่องด่วน"
+        },
+        {
+          "id": "a4",
+          "t": "สร้าง USI (ฟรี 5 นาที)",
+          "d": "ต้องใช้รับใบเซอร์ RSA, White Card ฯลฯ",
+          "link": "https://www.usi.gov.au/students/international",
+          "g": "เรื่องด่วน"
+        },
+        {
+          "id": "a12",
+          "t": "เช็ก VEVO อีกครั้ง แล้วใส่วันหมดอายุจริงในแอพ",
+          "link": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online",
+          "g": "เรื่องด่วน"
+        },
+        {
+          "id": "a9",
+          "t": "บัตรเดินทางสาธารณะ",
+          "d": "ซิดนีย์: Opal หรือแตะบัตรเดบิต contactless / เพิร์ธ: SmartRider หรือแตะบัตร",
+          "g": "ตั้งตัว"
+        },
+        {
+          "id": "a6",
+          "t": "หาที่พักระยะยาว",
+          "d": "ดูห้องจริงหรือวิดีโอคอลก่อนโอนเงินเสมอ อ่านสัญญา ถามว่ารวมค่าน้ำไฟเน็ตไหม",
+          "g": "ตั้งตัว"
+        },
+        {
+          "id": "a13",
+          "t": "ซื้อของใช้จำเป็น",
+          "d": "เครื่องนอน ของครัว ร้านราคาประหยัดอย่าง Kmart / Big W",
+          "g": "ตั้งตัว"
+        },
+        {
+          "id": "a5",
+          "t": "เลือกกองทุน super",
+          "d": "ถ้าไม่เลือก นายจ้างจะใช้กองทุนเดิมที่ผูกกับเลข TFN หรือกองทุนของนายจ้าง ใช้กองทุนเดียวจะง่ายตอนขอคืน",
+          "g": "ตั้งตัว"
+        },
+        {
+          "id": "a14",
+          "t": "สร้างบัญชี myGov และเชื่อม ATO",
+          "d": "ใช้ดูรายได้ ภาษีที่ถูกหัก super และยื่นภาษีคืนเอง",
+          "link": "https://my.gov.au/",
+          "g": "ตั้งตัว"
+        },
+        {
+          "id": "a7",
+          "t": "ทำใบเซอร์ที่ต้องทำในออส",
+          "d": "White Card, First Aid, ใบขับขี่ ตามงานเป้าหมาย",
+          "g": "หางาน"
+        },
+        {
+          "id": "a8",
+          "t": "เริ่มสมัครงาน + เดินแจกเรซูเม่",
+          "d": "Seek, Indeed, กลุ่ม Facebook คนไทย และเดินเข้าไปถามที่ร้าน",
+          "g": "หางาน"
+        },
+        {
+          "id": "a2",
+          "t": "บันทึกเบอร์ฉุกเฉิน",
+          "d": "000 = ตำรวจ/รถพยาบาล/ดับเพลิง, healthdirect 1800 022 222 (ปรึกษาพยาบาลฟรี 24 ชม.), สถานทูตไทยแคนเบอร์รา",
+          "link": "https://www.healthdirect.gov.au/",
+          "g": "ความปลอดภัย"
+        }
       ]
     },
     {
       "id": "working",
       "name": "ระหว่างทำงาน",
+      "icon": "💼",
       "items": [
-        { "id": "w1", "t": "เก็บ payslip ทุกใบ (หลักฐานต่อวีซ่า)" },
-        { "id": "w2", "t": "เช็กว่า super เข้ากองทุนทุกรอบจ่าย" },
-        { "id": "w3", "t": "ลงทะเบียนรับคำเชิญวีซ่าปี 2 (ถ้าจะอยู่ต่อ)" },
-        { "id": "w4", "t": "จดวันเริ่มงานกับนายจ้างแต่ละคน (ไม่เกิน 6 เดือน)" },
-        { "id": "w5", "t": "เช็กค่าแรงกับ Fair Work Pay Calculator" }
+        {
+          "id": "w6",
+          "t": "เริ่มงานใหม่: กรอก TFN declaration + ข้อมูลกองทุน super",
+          "d": "บอกนายจ้างว่าถือวีซ่า Working Holiday จะได้หักภาษี 15%"
+        },
+        {
+          "id": "w1",
+          "t": "เก็บ payslip ทุกใบ",
+          "d": "ต้องได้ภายใน 1 วันทำการหลังวันจ่ายเงิน ดูให้มีชั่วโมง เรต ภาษี super และ ABN นายจ้าง ใช้เป็นหลักฐานต่อวีซ่า",
+          "link": "https://www.fairwork.gov.au/pay-and-wages/paying-wages/pay-slips"
+        },
+        {
+          "id": "w5",
+          "t": "เช็กค่าแรงกับ Fair Work Pay Calculator",
+          "d": "รวมค่าแรงพิเศษเสาร์อาทิตย์ วันหยุด กะดึก",
+          "link": "https://calculate.fairwork.gov.au/"
+        },
+        {
+          "id": "w2",
+          "t": "เช็กว่า super เข้ากองทุนทุกรอบจ่าย"
+        },
+        {
+          "id": "w4",
+          "t": "จดวันเริ่มงานกับนายจ้างแต่ละคน",
+          "d": "แอพนับให้จากกะที่บันทึก (ไม่เกิน 6 เดือนต่อนายจ้าง)"
+        },
+        {
+          "id": "w8",
+          "t": "ปฏิเสธงานเงินสดใต้โต๊ะ",
+          "d": "ไม่มี payslip = นับวันต่อวีซ่าไม่ได้ ไม่ได้ super และไม่มีประกันอุบัติเหตุจากงาน"
+        },
+        {
+          "id": "w3",
+          "t": "ลงทะเบียนรับคำเชิญวีซ่าปี 2 (ถ้าจะอยู่ต่อ)",
+          "link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462"
+        }
+      ]
+    },
+    {
+      "id": "living",
+      "name": "ใช้ชีวิตคนเดียวให้ปลอดภัย",
+      "icon": "🏡",
+      "items": [
+        {
+          "id": "v1",
+          "t": "เช่าห้อง: ขอใบยืนยันว่าฝาก bond กับหน่วยงานรัฐ และถ่ายรูปห้องวันเข้า",
+          "d": "ใน NSW และ WA เจ้าของต้องนำ bond ไปฝากกับหน่วยงานรัฐ ถ่ายรูป/วิดีโอทุกมุมไว้ใช้ตอนขอ bond คืน"
+        },
+        {
+          "id": "v2",
+          "t": "รู้ทันสแกม",
+          "d": "ห้องเช่าที่ให้โอนก่อนดู, งานที่ให้จ่ายค่าสมัคร, SMS/อีเมลปลอมจาก ATO หรือธนาคาร, คนอ้างเป็นเจ้าหน้าที่ตม.",
+          "link": "https://www.scamwatch.gov.au/"
+        },
+        {
+          "id": "v3",
+          "t": "ป่วยไม่ฉุกเฉิน: ไป GP (คลินิกทั่วไป) เก็บใบเสร็จเคลมประกัน",
+          "d": "ฉุกเฉินจริงโทร 000 หรือไปแผนกฉุกเฉินโรงพยาบาล ถ้าไม่แน่ใจโทร healthdirect",
+          "link": "https://www.healthdirect.gov.au/australian-health-services"
+        },
+        {
+          "id": "v4",
+          "t": "ทะเลและแดด",
+          "d": "ว่ายน้ำในเขตระหว่างธงแดง-เหลืองที่มีไลฟ์การ์ด แดดแรงมาก ทาครีมกันแดดทุกวัน ทางเหนือระวังจระเข้และแมงกะพรุน"
+        },
+        {
+          "id": "v5",
+          "t": "ขับรถ",
+          "d": "ชิดซ้าย ขับในชนบทระวังจิงโจ้ช่วงเช้ามืดและพลบค่ำ ซื้อรถต้องเช็กทะเบียนและทำประกัน"
+        },
+        {
+          "id": "v6",
+          "t": "บอกเพื่อน/ครอบครัวทุกครั้งที่ไปพื้นที่ห่างไกล",
+          "d": "งาน FIFO หรือเดินทางไกล ให้แจ้งที่อยู่ไซต์และวันกลับ"
+        },
+        {
+          "id": "v7",
+          "t": "สำรองข้อมูลแอพนี้ทุกเดือน",
+          "d": "ตั้งค่า → ส่งออก"
+        }
       ]
     },
     {
       "id": "leave",
       "name": "ก่อนกลับไทย",
+      "icon": "🏠",
       "items": [
-        { "id": "l1", "t": "ยื่นภาษี (tax return) หลังจบปีภาษี 30 มิ.ย. หรือก่อนออกถ้ามีสิทธิ์" },
-        { "id": "l2", "t": "ขอคืนมัดจำห้อง (bond)" },
-        { "id": "l3", "t": "ยกเลิกสัญญาโทรศัพท์/บริการรายเดือน" },
-        { "id": "l4", "t": "เก็บข้อมูลกองทุน super และเลขสมาชิก" },
-        { "id": "l5", "t": "หลังวีซ่าสิ้นสุดแล้ว ยื่น DASP ขอ super คืน" },
-        { "id": "l6", "t": "ปิดบัญชีธนาคารหลังเงิน DASP/ภาษีคืนเข้าแล้ว" }
+        {
+          "id": "l7",
+          "t": "แจ้งนายจ้างล่วงหน้า และขอ payslip สุดท้าย"
+        },
+        {
+          "id": "l9",
+          "t": "ถ้าจะต่อวีซ่าปี 2/3: ยื่นก่อนวีซ่าหมด",
+          "d": "ตอนยื่นและตอนวีซ่าออกต้องอยู่ที่เดียวกัน (ในหรือนอกออส) การลงทะเบียนรับเชิญไม่ได้ต่ออายุวีซ่าเดิม",
+          "link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462"
+        },
+        {
+          "id": "l2",
+          "t": "ขอคืนมัดจำห้อง (bond)",
+          "d": "ทำความสะอาดห้อง เทียบกับรูปวันเข้า"
+        },
+        {
+          "id": "l3",
+          "t": "ยกเลิกสัญญาโทรศัพท์/บริการรายเดือน"
+        },
+        {
+          "id": "l1",
+          "t": "ยื่นภาษี (tax return)",
+          "d": "ปีภาษีจบ 30 มิ.ย. ถ้ากลับก่อนนั้นอาจยื่นก่อนได้ ดูใน myGov",
+          "link": "https://www.ato.gov.au/individuals-and-families/coming-to-australia-or-going-overseas/coming-to-australia/working-holiday-makers"
+        },
+        {
+          "id": "l4",
+          "t": "จดเลขสมาชิกกองทุน super ทุกกองทุน"
+        },
+        {
+          "id": "l8",
+          "t": "โอนเงินกลับไทย",
+          "d": "เทียบค่าธรรมเนียมและเรตของธนาคารกับบริการโอนเงินต่างประเทศ"
+        },
+        {
+          "id": "l5",
+          "t": "หลังวีซ่าสิ้นสุดแล้ว: ยื่น DASP ขอ super คืน",
+          "link": "https://www.ato.gov.au/individuals/super/temporary-residents-and-superannuation/departing-australia-superannuation-payment-dasp"
+        },
+        {
+          "id": "l6",
+          "t": "ปิดบัญชีธนาคารออสหลังเงินภาษีคืนและ DASP เข้าแล้ว"
+        }
       ]
     }
   ],
-
   "links": [
-    { "label": "Fair Work: Pay Calculator", "url": "https://calculate.fairwork.gov.au/" },
-    { "label": "Fair Work: สิทธิแรงงานสำหรับ WHM", "url": "https://www.fairwork.gov.au/find-help-for/visa-holders-and-migrants" },
-    { "label": "ATO: ภาษีสำหรับ WHM", "url": "https://www.ato.gov.au/individuals-and-families/coming-to-australia-or-going-overseas/coming-to-australia/working-holiday-makers" },
-    { "label": "Harvest Trail (งานฟาร์ม)", "url": "https://www.workforceaustralia.gov.au/individuals/jobs/harvest" },
-    { "label": "สถานเอกอัครราชทูตไทย แคนเบอร์รา", "url": "https://canberra.thaiembassy.org/" },
-    { "label": "ฉุกเฉิน: โทร 000", "url": "tel:000" }
+    {
+      "label": "Fair Work: Pay Calculator",
+      "url": "https://calculate.fairwork.gov.au/"
+    },
+    {
+      "label": "Fair Work: สิทธิแรงงานสำหรับ WHM",
+      "url": "https://www.fairwork.gov.au/find-help-for/visa-holders-and-migrants"
+    },
+    {
+      "label": "ATO: ภาษีสำหรับ WHM",
+      "url": "https://www.ato.gov.au/individuals-and-families/coming-to-australia-or-going-overseas/coming-to-australia/working-holiday-makers"
+    },
+    {
+      "label": "Harvest Trail (งานฟาร์ม)",
+      "url": "https://www.workforceaustralia.gov.au/individuals/jobs/harvest"
+    },
+    {
+      "label": "สถานเอกอัครราชทูตไทย แคนเบอร์รา",
+      "url": "https://canberra.thaiembassy.org/"
+    },
+    {
+      "label": "ฉุกเฉิน: โทร 000",
+      "url": "tel:000"
+    }
   ]
 }
