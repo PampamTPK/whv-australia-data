@@ -1,0 +1,45 @@
+# Job listings run (for Claude)
+
+Goal: keep `jobs.json` filled with **real, currently open** job ads that match the owner's goals, so her Android app (WHV Australia) can show them.
+She is a Thai woman on a first Work and Holiday (subclass 462) visa (still in Thailand until she flies; she may arrive any time before Dec 2027).
+Her goals and cities are in `jobs.json → search` (goal ids match `data.json → jobs[].id`). Default: `fifo_hosp` (FIFO hospitality at mine villages, mostly flying out of Perth) and `barista` (Perth, Sydney, and places where hospitality counts for the 2nd visa such as Darwin / northern WA / Cairns).
+
+## Steps
+1. `git pull`. Read `jobs.json`, `data.json` (jobs, certs, areas) and this guide.
+2. Remove listings that are closed: for existing items older than ~7 days, re-open the URL if practical; if the page says closed/expired/no longer available or 404s, delete the item.
+3. Search for new ads (WebSearch, then open each ad with WebFetch or the cloud browser to confirm it is live and read the details). Good sources:
+   - Seek (seek.com.au), Indeed (au.indeed.com), Jora, Workforce Australia, Backpacker Job Board, Employment Hero jobs
+   - FIFO camp operators' own career sites: Compass Group / ESS (careers.compass-group.com.au), Sodexo, Civeo, Aurenne, ISS, Spotless/Downer, Morris Group
+   Search terms: "FIFO utility", "FIFO hospitality all-rounder", "mine site housekeeper", "village attendant", "kitchen hand FIFO", "barista" + city, "barista working holiday".
+   Do not log in anywhere, do not submit applications, and open only a modest number of pages per run (be polite to sites).
+4. Add each matching, live ad as an item (aim for 5–15 new ones per run, quality over quantity). Skip ads that require Australian citizenship / permanent residency / "unrestricted" or "full" working rights with no WHV option, sponsorship, or a trade qualification she doesn't have (e.g. Cert III cook) — do not add those at all.
+5. `node jobs.mjs --prune` (removes listings older than `maxAgeDays` = 21 days by `posted`, or by `firstSeen` if no posted date), then it validates. Set `updated` to today. Commit `jobs.json` only: `git commit -m "jobs: YYYY-MM-DD"` and push to `main`.
+6. Finish with a short Thai summary: how many added/removed, and 2–3 standout ads (title, company, city, why it fits) with links.
+
+## Item format
+```json
+{
+  "id": "seek-12345678",            // source + the ad's own id, or source + short slug; unique
+  "goal": "fifo_hosp",              // one of data.json jobs ids
+  "title": "FIFO Utility All-rounder",
+  "company": "Compass Group (ESS)",
+  "location": "Pilbara WA (fly out Perth)",
+  "state": "WA",
+  "postcode": "6753",               // work site postcode if the ad shows it, else omit
+  "url": "https://...",             // the ad itself, https
+  "source": "Compass careers",
+  "posted": "2026-12-18",           // from the ad ("3d ago" -> convert); omit if unknown
+  "firstSeen": "2026-12-20",        // the day you first added it; KEEP the original value on later runs
+  "pay": "$42/hr casual",           // as written in the ad, optional
+  "roster": "14/7",                 // optional
+  "whv": "unknown",                 // "yes" = ad says WHV/backpackers welcome; "unknown" = not stated
+  "count2nd": null,                 // true/false from: node jobs.mjs --eligible <postcode> hospitality ; null if no postcode
+  "needs": ["rsa", "white_card", "driver", "police", "medical"],   // cert ids from data.json the ad asks for
+  "note": "ภาษาไทยสั้นๆ: จุดเด่น/ข้อควรระวัง เช่น ต้องมีใบขับขี่ WA"
+}
+```
+
+## Rules
+- Never invent or guess an ad, a URL, a date, pay or requirements. Only what the opened ad shows.
+- Edit only `jobs.json` in this run (not data.json, not app code).
+- No personal data about the owner goes in this repo.

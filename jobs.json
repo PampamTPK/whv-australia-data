@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "updated": "2026-12-20",
+  "maxAgeDays": 21,
+  "search": {
+    "note": "เป้าหมายและเมืองที่ใช้ค้นงาน แก้ได้โดยบอก Claude",
+    "goals": [
+      "fifo_hosp",
+      "barista"
+    ],
+    "cities": [
+      "Perth WA",
+      "Sydney NSW",
+      "Pilbara WA",
+      "Darwin NT"
+    ]
+  },
+  "items": []
+}
