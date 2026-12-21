@@ -34,7 +34,8 @@ Her goals and cities are in `jobs.json → search` (goal ids match `data.json �
   "company": "Compass Group (ESS)",
   "location": "Pilbara WA (fly out Perth)",
   "state": "WA",
-  "postcode": "6753",               // work site postcode if the ad shows it, else omit
+  "postcode": "6753",               // postcode of the WORK SITE (mine village/cafe), not the fly-out city. If the ad names the site or town (e.g. Newman, Roy Hill, Karratha), look up that town's postcode. Omit only if the ad gives no location beyond the fly-out city.
+  "workType": "hospitality",        // optional: data.json workTypes id if different from the goal's usual type
   "url": "https://...",             // the ad itself, https
   "source": "Compass careers",
   "posted": "2026-12-18",           // from the ad ("3d ago" -> convert); omit if unknown
@@ -47,6 +48,9 @@ Her goals and cities are in `jobs.json → search` (goal ids match `data.json �
   "note": "ภาษาไทยสั้นๆ: จุดเด่น/ข้อควรระวัง เช่น ต้องมีใบขับขี่ WA"
 }
 ```
+
+## 2nd-year visa days
+The app works out "counts for 2nd-year visa" itself from `postcode` + type of work, so getting the work-site postcode right matters most. Also set `count2nd` with `node jobs.mjs --eligible <postcode> <workType>`. If the ad only says "various WA sites" leave postcode out and count2nd null (the app shows "ยังไม่รู้").
 
 ## Rules
 - Never invent or guess an ad, a URL, a date, pay or requirements. Only what the opened ad shows.
