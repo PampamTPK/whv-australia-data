@@ -43,7 +43,13 @@
       ],
       "careers": "https://au.sodexo.com/careers/fifo-opportunities-with-sodexo.html",
       "hiring": "often",
-      "lastChecked": "2026-12-21"
+      "lastChecked": "2026-12-21",
+      "sites": [
+        {
+          "name": "Gove (Nhulunbuy) NT",
+          "postcode": "0880"
+        }
+      ]
     },
     {
       "id": "compass_ess",
@@ -70,7 +76,18 @@
       ],
       "careers": "https://careers.compass-group.com.au/",
       "hiring": "often",
-      "lastChecked": "2026-12-21"
+      "lastChecked": "2026-12-21",
+      "sites": [
+        {
+          "name": "แคมป์เหมืองใน NT (บินจากดาร์วิน)",
+          "postcode": "0800",
+          "note": "ทั้งรัฐ NT นับวันได้"
+        },
+        {
+          "name": "หมู่บ้านพักแถว Karratha WA",
+          "postcode": "6714"
+        }
+      ]
     },
     {
       "id": "civeo",
@@ -94,7 +111,27 @@
       ],
       "careers": "https://au.seek.com/civeo-jobs",
       "hiring": "often",
-      "lastChecked": "2026-12-21"
+      "lastChecked": "2026-12-21",
+      "sites": [
+        {
+          "name": "Karratha WA",
+          "postcode": "6714"
+        },
+        {
+          "name": "Moranbah QLD (Bowen Basin)",
+          "postcode": "4744"
+        },
+        {
+          "name": "Coppabella QLD (Bowen Basin)",
+          "postcode": "4741"
+        },
+        {
+          "name": "แคมป์ใน NSW",
+          "postcode": null,
+          "count": false,
+          "note": "Civeo ระบุเองในประกาศว่าแคมป์ NSW ไม่นับวันต่อวีซ่า"
+        }
+      ]
     },
     {
       "id": "cater_care",
@@ -116,7 +153,8 @@
       ],
       "careers": "https://au.seek.com/cater-care-jobs",
       "hiring": "often",
-      "lastChecked": "2026-12-21"
+      "lastChecked": "2026-12-21",
+      "sites": []
     }
   ]
 }
