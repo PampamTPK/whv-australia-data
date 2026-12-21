@@ -1,10 +1,18 @@
 {
   "schema": 1,
   "meta": {
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "checkedBy": "Claude (ตรวจครั้งแรก)",
     "note": "ข้อมูลนี้สรุปจากเว็บทางการ ใช้เพื่อวางแผนเท่านั้น ก่อนตัดสินใจเรื่องวีซ่าหรือเงิน ให้กดลิงก์ทางการเช็กอีกครั้งทุกครั้ง",
     "changelog": [
+      {
+        "date": "2026-12-21",
+        "items": [
+          "เพิ่มงานเป้าหมาย 13 แบบ: แคมป์ DIDO/BIBO, Cook/Chef, Reception, ไกด์/ทัวร์, โรงงานเนื้อ, ประมง/ไข่มุก, ปลูกป่า, Traffic controller, โกดัง/Forklift, Cleaner, ดูแลผู้สูงอายุ/ผู้พิการ, พี่เลี้ยงเด็ก, ร้านค้า",
+          "เพิ่มใบเซอร์: Forklift, Traffic controller, Working With Children Check, NDIS Worker Screening, วัคซีน Q fever",
+          "แก้กฎนายจ้าง 6 เดือน: งาน hospitality, ฟาร์ม/แปรรูปอาหาร, สุขภาพ, ดูแลผู้สูงอายุ/ผู้พิการ และดูแลเด็ก ทำกับนายจ้างเดิมเกิน 6 เดือนได้ทุกที่"
+        ]
+      },
       {
         "date": "2026-12-20",
         "items": [
@@ -30,6 +38,13 @@
       "title": "งานเหมืองตรงๆ ไม่นับวันสำหรับวีซ่า 462",
       "body": "รายการงานที่นับวันของวีซ่า 462 ไม่มีงานเหมือง (ต่างจาก 417) แต่งาน hospitality ในแคมป์เหมือง (ที่พัก ครัว/catering ทำความสะอาดห้องพัก) ในเขต Northern Australia หรือ Remote อาจนับเป็น tourism & hospitality ได้ ต้องดูรหัสไปรษณีย์ของที่ทำงานจริงและเก็บ payslip ไว้",
       "link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/specified-462-work"
+    },
+    {
+      "id": "six-month-exempt",
+      "level": "info",
+      "title": "งาน hospitality และฟาร์ม ทำกับนายจ้างเดิมเกิน 6 เดือนได้",
+      "body": "เงื่อนไขนายจ้างคนเดียวไม่เกิน 6 เดือน ไม่ใช้กับงาน tourism & hospitality, เกษตร/แปรรูปอาหาร, สุขภาพ, ดูแลผู้สูงอายุ/ผู้พิการ และดูแลเด็ก ทุกที่ในออส ส่วนก่อสร้าง ประมง ตัดไม้ และเหมือง ได้รับยกเว้นเฉพาะใน Northern Australia",
+      "link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/6-month-work-limitation"
     }
   ],
   "money": {
@@ -85,7 +100,7 @@
     },
     "employerLimit": {
       "months": 6,
-      "note": "เงื่อนไข 8547: ทำงานกับนายจ้างคนเดียวได้ไม่เกิน 6 เดือน ยกเว้นย้ายไปทำต่างสถานที่ (แต่ละที่ไม่เกิน 6 เดือน), งาน plant & animal cultivation ทุกที่ หรือบางสายงานใน Northern Australia หรือขออนุญาตทำต่อ",
+      "note": "เงื่อนไข 8547: ทำงานกับนายจ้างคนเดียวได้ไม่เกิน 6 เดือน ยกเว้น (1) งานที่ได้รับยกเว้นทั่วออสเตรเลีย: tourism & hospitality, เกษตร/แปรรูปอาหาร, สุขภาพ, ดูแลผู้สูงอายุ/ผู้พิการ, ดูแลเด็ก (2) ใน Northern Australia: ประมง/ไข่มุก, ปลูก/ตัดไม้, ก่อสร้าง, เหมือง (3) ทำหลายสถานที่ แต่ละที่ไม่เกิน 6 เดือน (4) ขออนุญาตทำต่อ",
       "link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/6-month-work-limitation"
     },
     "studyMonths": 4,
@@ -150,16 +165,18 @@
         "northern",
         "remote",
         "hospitalityExtra"
-      ]
+      ],
+      "exempt6m": "anywhere"
     },
     {
       "id": "cultivation",
       "name": "Plant & animal cultivation",
-      "th": "ฟาร์ม เก็บ/แพ็คผักผลไม้ ตัดแต่งต้น เลี้ยงสัตว์ โรงแพ็ค/โรงงานแปรรูปขั้นต้น",
+      "th": "ฟาร์ม เก็บ/แพ็คผักผลไม้ ตัดแต่งต้น เลี้ยงสัตว์ โรงแพ็ค โรงงานเนื้อ (ชำแหละ/แพ็ค)",
       "areas": [
         "northern",
         "regional"
-      ]
+      ],
+      "exempt6m": "anywhere"
     },
     {
       "id": "construction",
@@ -168,7 +185,8 @@
       "areas": [
         "northern",
         "regional"
-      ]
+      ],
+      "exempt6m": "northern"
     },
     {
       "id": "fishing",
@@ -176,7 +194,8 @@
       "th": "ประมง เลี้ยงไข่มุก",
       "areas": [
         "northern"
-      ]
+      ],
+      "exempt6m": "northern"
     },
     {
       "id": "trees",
@@ -184,12 +203,27 @@
       "th": "ปลูก/ตัดต้นไม้ในสวนป่า ขนส่งไม้",
       "areas": [
         "northern"
-      ]
+      ],
+      "exempt6m": "northern"
+    },
+    {
+      "id": "care",
+      "name": "Care & health",
+      "th": "ดูแลผู้สูงอายุ ผู้พิการ เด็ก โรงพยาบาล (ไม่นับวัน แต่ทำกับนายจ้างเดิมเกิน 6 เดือนได้)",
+      "areas": [],
+      "exempt6m": "anywhere"
+    },
+    {
+      "id": "mining",
+      "name": "Mining (direct)",
+      "th": "งานเหมืองโดยตรง (462 ไม่นับวัน)",
+      "areas": [],
+      "exempt6m": "northern"
     },
     {
       "id": "other",
       "name": "อื่นๆ (ไม่นับวัน)",
-      "th": "เช่น งานในเมือง ค้าปลีก งานเหมืองโดยตรง (462 ไม่นับ)",
+      "th": "เช่น โกดัง ค้าปลีก ทำความสะอาดทั่วไป งานในเมือง",
       "areas": []
     }
   ],
@@ -548,6 +582,124 @@
           "link": "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application"
         }
       ]
+    },
+    "forklift": {
+      "name": "Forklift licence (LF · TLILIC0003)",
+      "th": "ใบขับรถโฟล์คลิฟท์",
+      "where": "au",
+      "whereNote": "ต้องอบรมและสอบที่ออสเตรเลียกับสถาบัน (RTO) แล้วยื่นขอใบ High Risk Work Licence กับหน่วยงานของรัฐ ใบที่ได้ใช้ได้ทุกรัฐ",
+      "cost": "ค่าเรียนประมาณ $300–700 + ค่าใบจากรัฐอีกราว $60–100",
+      "validity": "5 ปี",
+      "usi": true,
+      "tip": "งานโกดังและโรงแพ็คจ่ายดีกว่าถ้ามีใบนี้ คอร์สปกติ 1–3 วัน ทำได้ทันทีที่ถึงออส",
+      "link": "https://www.safeworkaustralia.gov.au/safety-topic/managing-health-and-safety/licences-and-registration/high-risk-work-licences",
+      "official": {
+        "label": "Safe Work Australia: High risk work licences",
+        "url": "https://www.safeworkaustralia.gov.au/safety-topic/managing-health-and-safety/licences-and-registration/high-risk-work-licences"
+      },
+      "how": [
+        {
+          "mode": "onsite",
+          "where": "au",
+          "text": "เรียนภาคทฤษฎีและฝึกขับจริงกับ TAFE หรือสถาบันฝึกอบรม 1–3 วัน สอบกับผู้ประเมินที่รัฐรับรอง แล้วยื่นขอใบภายใน 60 วัน (VIC ผ่าน WorkSafe, SA ที่ Service SA/ไปรษณีย์)",
+          "link": "https://www.worksafe.vic.gov.au/high-risk-work-licence"
+        }
+      ]
+    },
+    "traffic": {
+      "name": "Traffic controller ticket",
+      "th": "บัตรควบคุมจราจร (stop/slow)",
+      "where": "au",
+      "whereNote": "ต้องเรียนที่ออสกับสถาบันที่รัฐอนุมัติ แต่ละรัฐมีบัตรของตัวเอง (NSW: TCWT card, QLD: accreditation จาก TMR) ใบจากรัฐอื่นใช้ใน QLD ไม่ได้ทันที",
+      "cost": "หลักร้อยดอลลาร์ (ต่างกันตามรัฐและสถาบัน)",
+      "validity": "ตามรัฐ (ต้องอบรมทวนเมื่อหมดอายุ)",
+      "usi": true,
+      "tip": "ส่วนใหญ่ต้องมี White Card และใบขับขี่/รถ เพราะไซต์งานเปลี่ยนทุกวันและเริ่มเช้ามาก",
+      "link": "https://www.safework.nsw.gov.au/licences-and-registrations/licences/traffic-controller-training/traffic-control-training-course-overview",
+      "official": {
+        "label": "QLD: Traffic controller accreditation (TMR)",
+        "url": "https://www.tmr.qld.gov.au/business-industry/accreditations/traffic-controller-accreditation-scheme"
+      },
+      "how": [
+        {
+          "mode": "onsite",
+          "where": "au",
+          "text": "NSW: เรียนกับสถาบันที่ SafeWork NSW อนุมัติเพื่อได้บัตร TCWT",
+          "link": "https://www.safework.nsw.gov.au/licences-and-registrations/licences/traffic-controller-training/traffic-control-training-course-overview"
+        },
+        {
+          "mode": "onsite",
+          "where": "au",
+          "text": "QLD: เรียนคอร์สที่ TMR อนุมัติ + เก็บชั่วโมงฝึกงานในสมุด (logbook) 20 ชม. แล้วขอ accreditation",
+          "link": "https://www.tmr.qld.gov.au/business-industry/accreditations/traffic-controller-accreditation-scheme"
+        }
+      ]
+    },
+    "wwcc": {
+      "name": "Working With Children Check",
+      "th": "ใบตรวจประวัติทำงานกับเด็ก",
+      "where": "au",
+      "whereNote": "สมัครกับรัฐที่จะทำงาน หลังถึงออส (เช่น NSW ต้องยืนยันตัวตนที่ Service NSW) ใช้ได้แค่ในรัฐนั้น ชื่อเรียกต่างกัน: QLD = Blue Card, NT = Ochre Card",
+      "cost": "งานที่ได้เงิน ประมาณ $87–145 (NSW $112, VIC $139.20, QLD $108.30 ปี 2026-27)",
+      "validity": "2–5 ปี ตามรัฐ",
+      "tip": "งานพี่เลี้ยงเด็ก, au pair, childcare ต้องมีก่อนเริ่มงาน ตรวจหลายสัปดาห์ สมัครทันทีที่รู้ว่าจะทำงานรัฐไหน",
+      "link": "https://raisingchildren.net.au/grown-ups/work-child-care/types-of-child-care/wwc-checks",
+      "official": {
+        "label": "NSW Working with Children Check",
+        "url": "https://ocg.nsw.gov.au/working-children-check"
+      },
+      "how": [
+        {
+          "mode": "online",
+          "where": "au",
+          "text": "กรอกใบสมัครออนไลน์กับเว็บรัฐ แล้วยืนยันตัวตนตามที่รัฐกำหนด (บางรัฐต้องไปที่สำนักงาน เช่น Service NSW)",
+          "link": "https://www.qld.gov.au/jobs/blue-card"
+        }
+      ]
+    },
+    "ndis": {
+      "name": "NDIS Worker Screening Check",
+      "th": "ตรวจประวัติงานดูแลผู้พิการ (NDIS)",
+      "where": "au",
+      "whereNote": "สมัครกับหน่วยงานของรัฐที่อาศัยอยู่ (ทำที่ไหนก็ใช้ได้ทั้งประเทศ) ต้องมีนายจ้างที่จะจ้างงานด้าน NDIS ใส่ชื่อในใบสมัคร",
+      "cost": "ประมาณ $112–165 ตามรัฐ (QLD $161.30 ปี 2026-27)",
+      "validity": "5 ปี ใช้ได้ทั่วออสเตรเลีย",
+      "tip": "งานดูแลผู้พิการ/ผู้สูงอายุ ทำกับนายจ้างเดิมเกิน 6 เดือนได้ แต่ไม่นับวันต่อวีซ่า 462",
+      "link": "https://www.ndiscommission.gov.au/workers/worker-screening",
+      "official": {
+        "label": "NDIS Commission: Worker screening",
+        "url": "https://www.ndiscommission.gov.au/workers/worker-screening"
+      },
+      "how": [
+        {
+          "mode": "online",
+          "where": "au",
+          "text": "สมัครออนไลน์กับหน่วยตรวจของรัฐ (Worker Screening Unit) ใช้เวลาราว 20 นาที รอผลตามรัฐ",
+          "link": "https://www.ndiscommission.gov.au/workers/worker-screening"
+        }
+      ]
+    },
+    "qfever": {
+      "name": "Q fever screening + vaccine",
+      "th": "ตรวจ + ฉีดวัคซีน Q fever",
+      "where": "au",
+      "whereNote": "ทำกับหมอในออสที่ให้บริการวัคซีน Q fever ต้องไปอย่างน้อย 2 ครั้ง (ตรวจเลือด/ผิวหนังก่อน แล้วค่อยฉีด) ภูมิขึ้นราว 15 วันหลังฉีด",
+      "cost": "ต่างกันตามคลินิก หลายโรงงานเนื้อจ่ายให้หรือพาไปฉีด",
+      "validity": "ฉีดครั้งเดียว (ห้ามฉีดซ้ำ)",
+      "tip": "โรงงานเนื้อ/โรงชำแหละส่วนใหญ่บังคับ ถามโรงงานก่อนว่าจัดการให้ไหม ก่อนจ่ายเอง",
+      "link": "https://www.health.nsw.gov.au/Infectious/factsheets/Pages/q-fever-vaccine.aspx",
+      "official": {
+        "label": "Australian Q Fever Register",
+        "url": "https://www.qfever.org"
+      },
+      "how": [
+        {
+          "mode": "onsite",
+          "where": "au",
+          "text": "จองหมอ (GP) ที่ให้บริการ Q fever: ครั้งแรกตรวจคัดกรอง รอผลราว 1 สัปดาห์ ครั้งที่สองฉีดวัคซีน",
+          "link": "https://www.qfever.org"
+        }
+      ]
     }
   },
   "jobs": [
@@ -574,7 +726,9 @@
         "ส่วนใหญ่ต้องบินออกจากเพิร์ธ จึงควรมีที่พักใน WA",
         "ประสบการณ์ hospitality ในออสช่วยมาก หลายคนทำงานในเมืองก่อน 1–2 เดือน"
       ],
-      "searchTips": "ค้นคำว่า FIFO utility, FIFO hospitality all-rounder, mine site housekeeper บริษัทใหญ่ เช่น Compass (ESS), Sodexo, Civeo"
+      "searchTips": "ค้นคำว่า FIFO utility, FIFO hospitality all-rounder, mine site housekeeper บริษัทใหญ่ เช่น Compass (ESS), Sodexo, Civeo",
+      "workType": "hospitality",
+      "tags": "fifo fly in fly out แคมป์ เหมือง mining camp utility all-rounder"
     },
     {
       "id": "barista",
@@ -593,7 +747,9 @@
         "RSA ช่วยถ้าร้านขายไวน์/เบียร์ด้วย",
         "เช็กค่าแรงตาม Hospitality Award ไม่ควรรับเงินสดต่ำกว่าเรต"
       ],
-      "searchTips": "Seek, Indeed, กลุ่ม Facebook คนไทยในออส และเดินแจกเรซูเม่"
+      "searchTips": "Seek, Indeed, กลุ่ม Facebook คนไทยในออส และเดินแจกเรซูเม่",
+      "workType": "hospitality",
+      "tags": "barista บาริสต้า กาแฟ coffee cafe คาเฟ่"
     },
     {
       "id": "hosp_city",
@@ -610,7 +766,9 @@
       "watch": [
         "ร้านที่มีเครื่องเล่นการพนันใน NSW/QLD ขอ RCG/RSG เพิ่ม"
       ],
-      "searchTips": "Seek, Indeed, Backpacker Job Board"
+      "searchTips": "Seek, Indeed, Backpacker Job Board",
+      "workType": "hospitality",
+      "tags": "waitstaff waiter waitress bar bartender kitchen hand เสิร์ฟ บาร์ ร้านอาหาร ร้านอาหารไทย restaurant pub"
     },
     {
       "id": "housekeeping",
@@ -625,7 +783,9 @@
       "watch": [
         "บางที่จ่ายเป็นห้อง (per room) ต้องคำนวณว่าเฉลี่ยแล้วไม่ต่ำกว่าค่าแรงขั้นต่ำ"
       ],
-      "searchTips": "เมืองท่องเที่ยวทางเหนือ: Cairns, Airlie Beach, Broome, ดาร์วิน, Uluru"
+      "searchTips": "เมืองท่องเที่ยวทางเหนือ: Cairns, Airlie Beach, Broome, ดาร์วิน, Uluru",
+      "workType": "hospitality",
+      "tags": "housekeeping housekeeper แม่บ้าน โรงแรม room attendant"
     },
     {
       "id": "farm",
@@ -643,7 +803,9 @@
         "ขอ payslip ทุกครั้ง และเช็กว่านายจ้างมี ABN จริง",
         "ระวังที่พักที่นายจ้างหักค่าห้องแพงเกินจริง"
       ],
-      "searchTips": "Harvest Trail (Workforce Australia), กลุ่ม Facebook, hostel ในเมืองฟาร์ม"
+      "searchTips": "Harvest Trail (Workforce Australia), กลุ่ม Facebook, hostel ในเมืองฟาร์ม",
+      "workType": "cultivation",
+      "tags": "farm ฟาร์ม picking เก็บผลไม้ packing โรงแพ็ค pruning harvest"
     },
     {
       "id": "construction",
@@ -662,7 +824,266 @@
         "ต้องมีรองเท้าเซฟตี้และ PPE ของตัวเอง",
         "ระวังงานที่จ่ายแบบผู้รับเหมา (ABN) แทนลูกจ้าง จะไม่ได้ super"
       ],
-      "searchTips": "Seek, agency งานก่อสร้าง, เพื่อนคนไทยในสายงาน"
+      "searchTips": "Seek, agency งานก่อสร้าง, เพื่อนคนไทยในสายงาน",
+      "workType": "construction",
+      "tags": "construction ก่อสร้าง labourer เด็กช่าง scaffolding"
+    },
+    {
+      "id": "dido_bibo",
+      "name": "แคมป์ DIDO / BIBO",
+      "icon": "🚌",
+      "workType": "hospitality",
+      "tags": "dido bibo drive in drive out bus in bus out แคมป์ เหมือง mining camp village bowen basin moranbah utility",
+      "summary": "เหมือน FIFO แต่ขับรถ (DIDO) หรือนั่งบัส (BIBO) จากเมืองใกล้แคมป์ เช่น Mackay → Moranbah งาน housekeeping, kitchen, utility ในหมู่บ้านคนงานเหมือง เป็นรอบ เช่น 14:7",
+      "required": [
+        "white_card",
+        "police",
+        "medical"
+      ],
+      "recommended": [
+        "driver",
+        "rsa",
+        "food_safety",
+        "first_aid"
+      ],
+      "count2nd": "งาน hospitality ในแคมป์ที่อยู่ใน Northern Australia หรือ Remote นับวันได้ เช่น Moranbah (4744) ดูรหัสไปรษณีย์ของแคมป์",
+      "watch": [
+        "ต้องพักในเมืองที่บริษัทรับส่ง (เช่น Mackay) เอง ไม่มีตั๋วเครื่องบินให้",
+        "DIDO มักต้องมีรถและใบขับขี่ที่ใช้ได้",
+        "ถามว่ารับ WHV ไหม และติดเงื่อนไขอยู่ได้กี่เดือน"
+      ],
+      "searchTips": "ค้นคำว่า DIDO utility, BIBO housekeeper, Bowen Basin village บริษัท เช่น Compass (ESS), Civeo, Sodexo, ISS"
+    },
+    {
+      "id": "cook",
+      "name": "Cook / Chef / ผู้ช่วยครัว",
+      "icon": "👨‍🍳",
+      "workType": "hospitality",
+      "tags": "cook chef commis kitchen ครัว พ่อครัว แม่ครัว ทำอาหาร ร้านอาหารไทย thai restaurant",
+      "summary": "ทำอาหารในร้านอาหาร คาเฟ่ โรงแรม catering ร้านอาหารไทยมีงานเยอะ มีประสบการณ์ครัวจะได้ค่าแรงสูงกว่า kitchen hand",
+      "required": [],
+      "recommended": [
+        "food_safety",
+        "first_aid"
+      ],
+      "count2nd": "นับวันได้ถ้าร้านอยู่ใน Northern Australia, Remote หรือรหัส 4406, 4416, 4498, 7215 (เช่น \"chef in a restaurant\" เป็นตัวอย่างจากเว็บทางการ)",
+      "watch": [
+        "ร้านอาหารไทยบางร้านจ่ายต่ำกว่าค่าแรงขั้นต่ำหรือจ่ายเงินสด ขอ payslip ทุกครั้ง",
+        "trial shift ต้องได้ค่าแรงถ้าเกินการทดลองสั้นๆ"
+      ],
+      "searchTips": "Seek, Indeed, Facebook กลุ่มคนไทยในออส ค้นคำว่า cook, commis chef, kitchen hand"
+    },
+    {
+      "id": "reception",
+      "name": "Reception / Front desk โรงแรม",
+      "icon": "🛎️",
+      "workType": "hospitality",
+      "tags": "reception receptionist front desk guest service โรงแรม hotel resort hostel ต้อนรับ",
+      "summary": "ต้อนรับแขกในโรงแรม รีสอร์ต hostel caravan park ต้องสื่อสารภาษาอังกฤษได้ดี บางที่ให้ทำหลายตำแหน่ง (housekeeping + reception)",
+      "required": [],
+      "recommended": [
+        "rsa",
+        "first_aid",
+        "driver"
+      ],
+      "count2nd": "นับวันได้ใน Northern Australia, Remote หรือรหัส 4406, 4416, 4498, 7215 (\"guest service agent in a hotel\" เป็นตัวอย่างจากเว็บทางการ)",
+      "watch": [
+        "รีสอร์ตไกลๆ มักมีที่พักให้แต่หักค่าห้อง เช็กว่าหักเท่าไร"
+      ],
+      "searchTips": "ค้นคำว่า guest service agent, front office, resort jobs Cairns/Whitsundays/Broome"
+    },
+    {
+      "id": "tour",
+      "name": "ไกด์ / ทัวร์ / กิจกรรมท่องเที่ยว",
+      "icon": "🧭",
+      "workType": "hospitality",
+      "tags": "tour guide ทัวร์ ไกด์ dive instructor ดำน้ำ adventure กิจกรรม museum พิพิธภัณฑ์ travel agency tour bus",
+      "summary": "ทัวร์ ดำน้ำ กิจกรรมผจญภัย พิพิธภัณฑ์ บริษัททัวร์ คนขับรถทัวร์ งานตามแหล่งท่องเที่ยว",
+      "required": [],
+      "recommended": [
+        "first_aid",
+        "driver"
+      ],
+      "count2nd": "นับวันได้ใน Northern Australia, Remote หรือรหัส 4406, 4416, 4498, 7215 (ตัวอย่างทางการ: dive instructor, tour bus driver)",
+      "watch": [
+        "งานดำน้ำต้องมีใบดำน้ำ/ครูสอนดำน้ำของตัวเอง",
+        "ขับรถทัวร์ต้องมีใบขับขี่ประเภทที่ใช้กับรถโดยสาร"
+      ],
+      "searchTips": "แหล่งท่องเที่ยว เช่น Cairns, Airlie Beach, Darwin, Uluru, Broome"
+    },
+    {
+      "id": "meat",
+      "name": "โรงงานเนื้อ (Meatworks)",
+      "icon": "🥩",
+      "workType": "cultivation",
+      "tags": "meat meatworks abattoir โรงงานเนื้อ ชำแหละ boner slicer packer chicken ไก่ process worker",
+      "summary": "งานในโรงชำแหละและแพ็คเนื้อ ไก่ หมู งานสายพาน เป็นกะ มีงานต่อเนื่องทั้งปี หลายที่รับคนไม่มีประสบการณ์และสอนงานให้",
+      "required": [
+        "qfever"
+      ],
+      "recommended": [
+        "medical",
+        "first_aid"
+      ],
+      "count2nd": "นับวันได้ใน Regional และ Northern Australia (การแปรรูปขั้นต้น เช่น ชำแหละ แพ็ค) แต่งานทำไส้กรอก/แฮม (smallgoods) ไม่นับ",
+      "watch": [
+        "ส่วนใหญ่ต้องตรวจสุขภาพ ตรวจยา และฉีดวัคซีน Q fever ก่อนเริ่มงาน",
+        "งานหนัก ห้องเย็น ยืนทั้งกะ"
+      ],
+      "searchTips": "Backpacker Job Board, Seek ค้นคำว่า meat processing, process worker, entry level meat"
+    },
+    {
+      "id": "fishing",
+      "name": "ประมง / ฟาร์มไข่มุก",
+      "icon": "🎣",
+      "workType": "fishing",
+      "tags": "fishing ประมง เรือ pearl pearling ไข่มุก deckhand prawn trawler broome",
+      "summary": "ลูกเรือประมง เรือกุ้ง ฟาร์มไข่มุก (เช่น Broome, Darwin) อยู่บนเรือเป็นรอบ",
+      "required": [],
+      "recommended": [
+        "first_aid",
+        "medical"
+      ],
+      "count2nd": "นับวันได้เฉพาะใน Northern Australia",
+      "watch": [
+        "อยู่บนเรือหลายสัปดาห์ เมาเรือหนัก ไม่มีสัญญาณโทรศัพท์",
+        "เช็กสัญญาและค่าแรงก่อนลงเรือ"
+      ],
+      "searchTips": "ค้นคำว่า deckhand, pearling crew, prawn trawler Darwin/Broome/Karumba"
+    },
+    {
+      "id": "trees",
+      "name": "ปลูกป่า / ตัดไม้",
+      "icon": "🌲",
+      "workType": "trees",
+      "tags": "tree planting forestry ปลูกป่า ตัดไม้ plantation felling",
+      "summary": "ปลูกหรือดูแลต้นไม้ในสวนป่า ตัด และขนไม้ไปโรงเลื่อย",
+      "required": [],
+      "recommended": [
+        "first_aid",
+        "driver"
+      ],
+      "count2nd": "นับวันได้เฉพาะใน Northern Australia",
+      "watch": [
+        "งานกลางแจ้งหนัก อากาศร้อนมาก"
+      ],
+      "searchTips": "ค้นคำว่า tree planting, forestry labourer NT/QLD เหนือ"
+    },
+    {
+      "id": "traffic",
+      "name": "Traffic controller (ควบคุมจราจร)",
+      "icon": "🚦",
+      "workType": "construction",
+      "tags": "traffic control controller จราจร stop slow ถนน road works",
+      "summary": "ถือป้าย stop/slow ในงานถนนและไซต์ก่อสร้าง ค่าแรงสูงสำหรับงานที่ไม่ต้องมีทักษะ แต่ต้องมีบัตรของรัฐและเริ่มงานเช้ามาก",
+      "required": [
+        "traffic",
+        "white_card"
+      ],
+      "recommended": [
+        "driver",
+        "first_aid"
+      ],
+      "count2nd": "งานจราจรในงานก่อสร้าง/ถนนใน Regional หรือ Northern Australia มักนับเป็นงานก่อสร้าง (heavy & civil construction) ถามนายจ้างและเก็บ payslip ที่ระบุไซต์ งานจราจรในอีเวนต์ในเมืองไม่นับ",
+      "watch": [
+        "บัตรแต่ละรัฐใช้ข้ามรัฐไม่ได้ทั้งหมด ทำในรัฐที่จะทำงาน",
+        "ส่วนใหญ่ต้องมีรถไปไซต์เอง"
+      ],
+      "searchTips": "ค้นคำว่า traffic controller, TC ticket ในเมือง regional"
+    },
+    {
+      "id": "warehouse",
+      "name": "โกดัง / โรงงาน / Forklift",
+      "icon": "📦",
+      "workType": "other",
+      "tags": "warehouse โกดัง factory โรงงาน forklift picker packer labour hire storeperson",
+      "summary": "หยิบ แพ็ค ขนของในโกดังหรือโรงงาน มักผ่านบริษัท labour hire มีใบ forklift จะได้งานง่ายและค่าแรงสูงขึ้น",
+      "required": [],
+      "recommended": [
+        "forklift",
+        "first_aid"
+      ],
+      "count2nd": "ไม่นับวันต่อวีซ่า ยกเว้นโรงแพ็คผัก/ผลไม้ใน Regional (นับเป็นงานฟาร์ม)",
+      "watch": [
+        "labour hire บางเจ้าจ่ายต่ำกว่า award เช็กค่าแรงกับ Fair Work"
+      ],
+      "searchTips": "Seek, Indeed, labour hire agency ในเมือง"
+    },
+    {
+      "id": "cleaner",
+      "name": "ทำความสะอาด (Cleaner)",
+      "icon": "🧽",
+      "workType": "other",
+      "tags": "cleaner cleaning ทำความสะอาด แม่บ้าน office cleaning commercial",
+      "summary": "ทำความสะอาดออฟฟิศ บ้าน ร้าน โรงแรม งานกะเย็น/กลางคืนเยอะ เหมาะทำควบกับงานอื่น",
+      "required": [],
+      "recommended": [
+        "police",
+        "driver"
+      ],
+      "count2nd": "ทำความสะอาดทั่วไปไม่นับ แต่ทำความสะอาดในที่พัก/โรงแรม (hospitality) หรือไซต์ก่อสร้าง ในเขตที่นับวัน อาจนับได้ เลือกประเภทงานตอนบันทึกกะให้ตรง",
+      "watch": [
+        "ระวังงานจ้างเป็น ABN/contractor ที่ได้ค่าแรงต่อชิ้นงานต่ำ"
+      ],
+      "searchTips": "Seek, Gumtree, Facebook ค้นคำว่า cleaner, housekeeping"
+    },
+    {
+      "id": "care",
+      "name": "ดูแลผู้สูงอายุ / ผู้พิการ",
+      "icon": "🧓",
+      "workType": "care",
+      "tags": "aged care disability support worker ndis ดูแล ผู้สูงอายุ ผู้พิการ carer nursing home",
+      "summary": "ผู้ช่วยดูแลในบ้านพักคนชรา หรือดูแลผู้พิการ (NDIS) ขาดคนตลอด ทำกับนายจ้างเดิมเกิน 6 เดือนได้",
+      "required": [
+        "police"
+      ],
+      "recommended": [
+        "ndis",
+        "first_aid",
+        "driver"
+      ],
+      "count2nd": "ไม่นับวันต่อวีซ่า 462 (ไม่อยู่ในรายการงานที่นับ) แต่ได้รับยกเว้นเงื่อนไขนายจ้างเดิม 6 เดือน",
+      "watch": [
+        "หลายที่ขอวุฒิ Cert III Individual Support หรือประสบการณ์",
+        "งานดูแลผู้พิการต้องมี NDIS Worker Screening"
+      ],
+      "searchTips": "Seek ค้นคำว่า support worker, aged care assistant, personal care assistant"
+    },
+    {
+      "id": "nanny",
+      "name": "พี่เลี้ยงเด็ก / Au pair / Childcare",
+      "icon": "🧸",
+      "workType": "care",
+      "tags": "nanny au pair childcare เด็ก พี่เลี้ยง babysitter kindergarten",
+      "summary": "พี่เลี้ยงเด็กประจำบ้าน au pair (มีที่พัก + ค่าขนม) หรือผู้ช่วยในศูนย์เด็กเล็ก",
+      "required": [
+        "wwcc"
+      ],
+      "recommended": [
+        "first_aid",
+        "driver"
+      ],
+      "count2nd": "ไม่นับวันต่อวีซ่า 462 แต่ได้รับยกเว้นเงื่อนไขนายจ้างเดิม 6 เดือน",
+      "watch": [
+        "ต้องมี Working With Children Check ของรัฐนั้นก่อนเริ่มงาน",
+        "au pair ก็ต้องได้ค่าแรงขั้นต่ำตามชั่วโมงทำงาน"
+      ],
+      "searchTips": "Aupairworld, Find a Babysitter, Seek ค้นคำว่า nanny, au pair, childcare assistant"
+    },
+    {
+      "id": "retail",
+      "name": "ร้านค้า / ซูเปอร์มาร์เก็ต",
+      "icon": "🛍️",
+      "workType": "other",
+      "tags": "retail ร้านค้า shop sales supermarket ซูเปอร์มาร์เก็ต cashier แคชเชียร์",
+      "summary": "พนักงานขาย แคชเชียร์ จัดของในซูเปอร์มาร์เก็ต ช่วงคริสต์มาสรับคนเยอะ",
+      "required": [],
+      "recommended": [],
+      "count2nd": "ไม่นับวันต่อวีซ่า",
+      "watch": [
+        "ร้านเครือใหญ่มักต้องการคนอยู่ยาว WHV อาจได้แค่งานช่วงเทศกาล"
+      ],
+      "searchTips": "เว็บรับสมัครของร้าน (Coles, Woolworths, Kmart) Seek, Indeed"
     }
   ],
   "phases": [
