@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "maxAgeDays": 21,
   "search": {
     "note": "เป้าหมายและเมืองที่ใช้ค้นงาน แก้ได้โดยบอก Claude",
@@ -18,13 +18,166 @@
     ],
     "priority": "ให้ความสำคัญกับประกาศที่รับ WHV ใน QLD และ NT ก่อน (WA ส่วนใหญ่ต้องการสิทธิทำงานแบบไม่จำกัด)"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "compass-710790",
+      "goal": "fifo_hosp",
+      "employer": "compass_ess",
+      "title": "BMA Village - Kitchen Hands",
+      "company": "Compass Group (ESS)",
+      "location": "BMA Villages, Moranbah QLD (บัสจาก Mackay หรือขับรถเอง)",
+      "state": "QLD",
+      "postcode": "4744",
+      "url": "https://careers.compass-group.com.au/541/cw/en/job/710790/bma-village-kitchen-hands",
+      "source": "Compass careers",
+      "firstSeen": "2026-12-21",
+      "pay": "$70,111 - $75,671 Base Salary + Super",
+      "roster": "14x7 (10 ชม.) หรือ 4x3 (11 ชม.)",
+      "whv": "unknown",
+      "count2nd": true,
+      "needs": [
+        "driver",
+        "medical"
+      ],
+      "note": "ไม่ได้พูดถึงวีซ่า ไม่มี FIFO ต้องอยู่แถว Mackay (มีบัสให้) ประกาศไม่บอกวันที่ลง ควรถามเรื่อง WHV ก่อนสมัคร"
+    },
+    {
+      "id": "iss-540170",
+      "goal": "fifo_hosp",
+      "title": "DIDO Utility All-Rounder",
+      "company": "ISS",
+      "location": "หมู่บ้านพักเหมือง regional QLD (Bowen Basin, Emerald, Mackay, Rockhampton, Townsville, Gladstone)",
+      "state": "QLD",
+      "url": "https://careers.au.issworld.com/en/job/540170/index.html",
+      "source": "ISS careers",
+      "firstSeen": "2026-12-21",
+      "pay": "$80,000 - $100,000 + Super",
+      "roster": "14/7 (บางตำแหน่ง 5/2)",
+      "whv": "unknown",
+      "count2nd": null,
+      "needs": [
+        "driver",
+        "food_safety",
+        "police",
+        "medical"
+      ],
+      "note": "ไม่ได้พูดถึงวีซ่า ต้องเดินทางจากบ้านไปไซต์เองได้ (ต้องมีรถ) งานครัวต้องมีใบ Food Safety ประกาศไม่บอกวันที่ลง"
+    },
+    {
+      "id": "voyages-865953",
+      "goal": "hosp_city",
+      "employer": "voyages",
+      "title": "Outdoor Dining Attendant",
+      "company": "Voyages (Ayers Rock Resort)",
+      "location": "Ayers Rock Resort, Yulara NT",
+      "state": "NT",
+      "postcode": "0872",
+      "url": "https://www.voyages.com.au/careers/positions-available%20/outdoor-dining-attendant-865953",
+      "source": "Voyages careers",
+      "firstSeen": "2026-12-21",
+      "whv": "unknown",
+      "count2nd": true,
+      "needs": [
+        "rsa",
+        "police"
+      ],
+      "note": "อยู่ทำงานในรีสอร์ทที่อุลูรู มีที่พักราคาลด อาหารระหว่างกะ และค่าย้ายสูงสุด $700 ต้องมี RSA ประกาศไม่บอกค่าจ้าง/วันที่ลง NT นับวันต่อวีซ่าได้"
+    },
+    {
+      "id": "voyages-827445",
+      "goal": "hosp_city",
+      "employer": "voyages",
+      "title": "Fine Dining Attendant - Tali Wiru",
+      "company": "Voyages (Ayers Rock Resort)",
+      "location": "Ayers Rock Resort, Yulara NT",
+      "state": "NT",
+      "postcode": "0872",
+      "url": "https://www.voyages.com.au/careers/positions-available%20/fine-dining-attendant-tali-wiru-827445",
+      "source": "Voyages careers",
+      "firstSeen": "2026-12-21",
+      "whv": "unknown",
+      "count2nd": true,
+      "needs": [
+        "rsa",
+        "police"
+      ],
+      "note": "ร้านอาหารหรูกลางแจ้งบนเนินทราย มีที่พักราคาลด อาหาร และค่าย้ายสูงสุด $700 ต้องมี RSA ประกาศไม่บอกค่าจ้าง/วันที่ลง"
+    },
+    {
+      "id": "fifocareers-civeo-rockhampton-ac-jan2027",
+      "goal": "fifo_hosp",
+      "employer": "civeo",
+      "title": "Rockhampton Assessment Centre | January 2027 (General Assistants: Kitchen, Housekeeping, Bar/Retail)",
+      "company": "Civeo",
+      "location": "หมู่บ้านพัก Bowen Basin QLD (Coppabella, Dysart, Moranbah, Middlemount, Nebo) – วันคัดเลือกที่ Rockhampton 18 ม.ค. 2027",
+      "state": "QLD",
+      "url": "https://fifocareers.com.au/companies/civeo-corporation/jobs/rockhampton-assessment-centre-january-2027",
+      "source": "FIFO Careers",
+      "posted": "2026-12-17",
+      "firstSeen": "2026-12-21",
+      "pay": "Starting from $70,219.16 per annum; casual $40.18 plus 12% Super; retention bonus $7,000 per annum",
+      "roster": "14:7 หรือ 9:5 (DIDO/BIBO, ไม่มี FIFO)",
+      "whv": "unknown",
+      "count2nd": null,
+      "needs": [
+        "driver",
+        "medical"
+      ],
+      "note": "ปิดรับสมัคร 4 ม.ค. 2027 เที่ยง ประกาศเขียนว่าต้องมีสิทธิทำงานในออสอย่างน้อย 8 เดือน (ไม่ได้เขียนคำว่า WHV แต่ประกาศอื่นของ Civeo รับ WHV ที่เหลือ 8 เดือน) ใบขับขี่จำเป็นสำหรับงาน housekeeping, RSA เป็นข้อดี ไม่มี FIFO ต้องขับรถ/นั่งบัสเข้าแคมป์ หมู่บ้านทุกแห่งที่ระบุอยู่ใน Bowen Basin ซึ่งนับวันต่อวีซ่าได้"
+    },
+    {
+      "id": "fifocareers-civeo-mackay-nebo-ac-jan2027",
+      "goal": "fifo_hosp",
+      "employer": "civeo",
+      "title": "Mackay and Nebo Assessment Centre | January 2027 (General Assistants)",
+      "company": "Civeo",
+      "location": "หมู่บ้านพัก Bowen Basin QLD (Coppabella, Dysart, Moranbah, Middlemount, Blackwater, Nebo) – วันคัดเลือก Nebo 19 ม.ค. / Mackay 21 ม.ค. 2027",
+      "state": "QLD",
+      "postcode": "4741",
+      "url": "https://fifocareers.com.au/companies/civeo-corporation/jobs/mackay-and-nebo-assessment-centre-january-2027",
+      "source": "FIFO Careers",
+      "posted": "2026-12-16",
+      "firstSeen": "2026-12-21",
+      "pay": "Starting from $70,219.16 per annum; casual $40.18 plus 12% Super",
+      "roster": "14:7 หรือ 9:5 (DIDO/BIBO, มีบัสฟรีจาก Mackay บางหมู่บ้าน)",
+      "whv": "unknown",
+      "count2nd": true,
+      "needs": [
+        "driver",
+        "medical"
+      ],
+      "note": "ปิดรับ 4 ม.ค. 2027 เที่ยง ต้องมีสิทธิทำงานในออสอย่างน้อย 8 เดือน ไม่มี FIFO ถ้าบินมาจากไทยต้องไปพักแถว Mackay ก่อน postcode ใช้ Coppabella ตามที่ประกาศลงไว้"
+    },
+    {
+      "id": "fifocareers-civeo-general-assistant-kitchen",
+      "goal": "fifo_hosp",
+      "employer": "civeo",
+      "title": "General Assistant - Kitchen",
+      "company": "Civeo",
+      "location": "หมู่บ้านพัก Bowen Basin QLD (ลงประกาศที่ Mackay)",
+      "state": "QLD",
+      "url": "https://fifocareers.com.au/companies/civeo-corporation/jobs/general-assistant--kitchen",
+      "source": "FIFO Careers",
+      "posted": "2026-12-07",
+      "firstSeen": "2026-12-21",
+      "pay": "$77,219.17 + Super",
+      "roster": "14/7 DIDO",
+      "whv": "yes",
+      "count2nd": null,
+      "needs": [
+        "driver",
+        "police",
+        "medical"
+      ],
+      "note": "ประกาศเขียนชัดว่ารับ Working Holiday Visa ที่เหลืออายุอย่างน้อย 8 เดือน งานครัว/แม่บ้าน/อาหาร ไม่มี FIFO ต้องขับรถเข้าแคมป์ หมู่บ้านใน Bowen Basin นับวันต่อวีซ่าได้"
+    }
+  ],
   "employers": [
     {
       "id": "sodexo",
       "name": "Sodexo",
-      "whv": "yes",
-      "whvNote": "มีประกาศ FIFO Utility ที่ QLD ระบุว่ารับ Working Holiday Visa ถ้าวีซ่าเหลืออย่างน้อย 6 เดือน และมีเรื่องเล่าพนักงาน WHV ได้งานที่ Gove (NT)",
+      "whv": "sometimes",
+      "whvNote": "เคยมีประกาศ FIFO Utility ที่ QLD รับ WHV ถ้าวีซ่าเหลืออย่างน้อย 6 เดือน แต่ประกาศล่าสุด (ธ.ค. 2026: Townsville, Brisbane, Rockhampton) เขียนว่าต้องเป็นพลเมืองหรือมี \"Full Australian working rights\" ต้องอ่านแต่ละประกาศ",
       "bases": [
         "QLD: Cairns, Rockhampton, Brisbane",
         "NT: Gove",
@@ -60,7 +213,7 @@
       "id": "compass_ess",
       "name": "Compass Group (ESS)",
       "whv": "sometimes",
-      "whvNote": "ฝั่ง QLD/NT มีประกาศที่เปิดรับ Working Holiday (เช่น Mine Site Cleaner ที่ Townsville) แต่งานรอบเพิร์ธส่วนใหญ่ต้องเป็นคนที่อยู่ใน WA มีใบขับขี่ WA และสิทธิทำงานแบบไม่จำกัด",
+      "whvNote": "ฝั่ง QLD/NT เคยมีประกาศรับ Working Holiday (เช่น Mine Site Cleaner ที่ Townsville) แต่ประกาศ FIFO Utility จากดาร์วิน (ธ.ค. 2026) ต้องมี unrestricted work rights งานรอบเพิร์ธส่วนใหญ่ต้องอยู่ WA มีใบขับขี่ WA และสิทธิทำงานไม่จำกัด หมู่บ้าน BMA ที่ Moranbah ไม่ได้พูดถึงวีซ่า",
       "bases": [
         "QLD: Townsville, Cairns, Brisbane, Sunshine Coast",
         "NT: Darwin",
@@ -91,6 +244,10 @@
         {
           "name": "หมู่บ้านพักแถว Karratha WA",
           "postcode": "6714"
+        },
+        {
+          "name": "BMA Villages, Moranbah QLD",
+          "postcode": "4744"
         }
       ],
       "goals": [
@@ -102,8 +259,8 @@
     {
       "id": "civeo",
       "name": "Civeo",
-      "whv": "12m",
-      "whvNote": "ประกาศมักเขียนว่าต้องมีสิทธิทำงานในออสอีก 12 เดือน (ไม่สปอนเซอร์) จึงต้องสมัครช่วงที่วีซ่ายังเหลือเกือบเต็มปี แคมป์ใน NSW ไม่นับวันต่อวีซ่า",
+      "whv": "yes",
+      "whvNote": "ประกาศ Civeo ฝั่ง QLD (ธ.ค. 2026) รับ Working Holiday Visa ถ้าวีซ่าเหลืออย่างน้อย 8 เดือน (ประกาศเก่าบางอันเขียน 6 เดือน, บางอันเขียน 12 เดือน) แคมป์ QLD เป็น DIDO/BIBO เท่านั้น ไม่มี FIFO แคมป์ใน NSW ไม่นับวันต่อวีซ่า",
       "bases": [
         "WA: Perth, Karratha",
         "QLD: Bowen Basin (Moranbah, Coppabella)",
@@ -117,7 +274,9 @@
       ],
       "prep": [
         "สมัครเร็วหลังถึงออส เพราะต้องการวีซ่าเหลือ 12 เดือน",
-        "แคมป์ Karratha (WA) อยู่ในเขตที่นับวันต่อวีซ่า"
+        "แคมป์ Karratha (WA) อยู่ในเขตที่นับวันต่อวีซ่า",
+        "มีวันคัดเลือก (Assessment Centre) ที่ Mackay/Nebo/Rockhampton เป็นรอบ ๆ ดูประกาศล่วงหน้า",
+        "ใบขับขี่จำเป็นสำหรับงาน housekeeping"
       ],
       "careers": "https://au.seek.com/civeo-jobs",
       "hiring": "often",
@@ -140,6 +299,22 @@
           "postcode": null,
           "count": false,
           "note": "Civeo ระบุเองในประกาศว่าแคมป์ NSW ไม่นับวันต่อวีซ่า"
+        },
+        {
+          "name": "Nebo QLD (Bowen Basin)",
+          "postcode": "4742"
+        },
+        {
+          "name": "Dysart QLD (Bowen Basin)",
+          "postcode": "4745"
+        },
+        {
+          "name": "Middlemount QLD (Bowen Basin)",
+          "postcode": "4746"
+        },
+        {
+          "name": "Blackwater QLD",
+          "postcode": "4717"
         }
       ],
       "goals": [
@@ -298,6 +473,43 @@
           "postcode": "7304"
         }
       ]
+    },
+    {
+      "id": "iss",
+      "name": "ISS Facility Services",
+      "whv": "unknown",
+      "whvNote": "ไม่เห็นประกาศไหนพูดถึง WHV หลายประกาศ (Townsville FIFO, DIDO Catering Central QLD, DIDO Utility casual) เขียนว่าต้องมี full/unrestricted work rights บางประกาศ (DIDO Utility All-Rounder) ไม่ได้ระบุ",
+      "bases": [
+        "QLD: Townsville, Brisbane, Mackay, Rockhampton, Emerald",
+        "WA: Perth"
+      ],
+      "roster": "14/7",
+      "roles": "Utility All-Rounder (ครัว แม่บ้าน ร้านค้า/บาร์), Catering & Kitchen Utility",
+      "needs": [
+        "driver",
+        "police",
+        "medical",
+        "food_safety"
+      ],
+      "prep": [
+        "งานครัวส่วนใหญ่ต้องมีใบ Food Safety",
+        "RSA ต้องใช้สำหรับงาน Tavern/Retail",
+        "บางประกาศขอประสบการณ์แคมป์เหมือง 1 ปี"
+      ],
+      "careers": "https://careers.au.issworld.com/",
+      "hiring": "often",
+      "lastChecked": "2026-12-21",
+      "sites": [
+        {
+          "name": "Dugald River (ใกล้ Cloncurry) QLD",
+          "postcode": "4824"
+        }
+      ],
+      "goals": [
+        "fifo_hosp",
+        "housekeeping"
+      ],
+      "workType": "hospitality"
     }
   ]
 }
