@@ -33,6 +33,7 @@ for (const [id, c] of Object.entries(d.certs || {})) {
   need(c.name && c.th && c.whereNote, `cert ${id}: name/th/whereNote required`);
   need(['th', 'au', 'both'].includes(c.where), `cert ${id}: where must be th|au|both`);
   if (c.link) need(/^https:\/\//.test(c.link), `cert ${id}: link must be https`);
+  (c.how || []).forEach((h, i) => { need(['online', 'onsite', 'virtual'].includes(h.mode), `cert ${id}: how[${i}].mode must be online|onsite|virtual`); need(['th', 'au'].includes(h.where), `cert ${id}: how[${i}].where must be th|au`); need(h.text, `cert ${id}: how[${i}].text required`); });
 }
 for (const j of d.jobs || []) {
   for (const c of [...(j.required || []), ...(j.recommended || [])]) need(d.certs?.[c], `job ${j.id}: unknown cert ${c}`);

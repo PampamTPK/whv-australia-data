@@ -10,7 +10,8 @@
         "items": [
           "สร้างข้อมูลชุดแรก: ใบเซอร์ตามงาน, กฎนับวันต่อวีซ่า 462, รหัสไปรษณีย์ที่นับวันได้, ค่าแรงขั้นต่ำ, ภาษี, super",
           "ใส่กฎใหม่ของวีซ่าปี 2/3: ลงทะเบียนรอคำเชิญ (เปิด 1 ธ.ค. 2026) และ 120 วันตั้งแต่ 1 มี.ค. 2027",
-          "ขยายเช็กลิสต์: ก่อนบิน (เอกสาร เงิน สุขภาพ ของที่ต้องเตรียม), วันเดินทาง, 2 สัปดาห์แรก, ระหว่างทำงาน, ใช้ชีวิตคนเดียว, ก่อนกลับ พร้อมคำอธิบายและลิงก์ทางการ"
+          "ขยายเช็กลิสต์: ก่อนบิน (เอกสาร เงิน สุขภาพ ของที่ต้องเตรียม), วันเดินทาง, 2 สัปดาห์แรก, ระหว่างทำงาน, ใช้ชีวิตคนเดียว, ก่อนกลับ พร้อมคำอธิบายและลิงก์ทางการ",
+          "ใบเซอร์ทุกใบ: เพิ่มส่วน \"เรียน/สอบที่ไหน\" (ออนไลน์/ห้องเรียน/เรียนสดผ่านวิดีโอ) พร้อมชื่อสถาบันและลิงก์รายชื่อทางการ"
         ]
       }
     ]
@@ -262,7 +263,30 @@
       "validity": "WA, QLD, SA, TAS ไม่หมดอายุ / ACT, NT ต่อทุก 3 ปี / NSW ทุก 5 ปี",
       "usi": true,
       "tip": "ถ้ายังไม่รู้จะไปรัฐไหน ทำแบบระดับชาติไว้ก่อน แล้วค่อยทำ NSW เพิ่มถ้าไปทำงานที่ NSW",
-      "link": "https://www.wa.gov.au/organisation/racing-gaming-and-liquor/registered-training-organisations"
+      "link": "https://www.wa.gov.au/organisation/racing-gaming-and-liquor/registered-training-organisations",
+      "official": {
+        "label": "รายชื่อสถาบันที่ WA รับรอง (Racing, Gaming & Liquor)",
+        "url": "https://www.wa.gov.au/organisation/racing-gaming-and-liquor/registered-training-organisations"
+      },
+      "how": [
+        {
+          "mode": "online",
+          "where": "th",
+          "text": "WA/QLD/SA/NT/ACT/TAS: เรียน SITHFAB021 ออนไลน์กับสถาบัน (RTO) ที่อยู่ในรายชื่อทางการ เช่น Express Online Training (อยู่ในรายชื่อของ WA)",
+          "link": "https://www.eot.edu.au/online-courses/RSA"
+        },
+        {
+          "mode": "online",
+          "where": "th",
+          "text": "QLD: ต้องเป็นหลักสูตร SITHFAB021 จาก RTO เท่านั้น รัฐบาล QLD เตือนว่าคอร์สออนไลน์หลายเจ้าไม่ผ่านเกณฑ์ของ QLD ให้เช็กก่อนจ่าย",
+          "link": "https://business.qld.gov.au/industries/hospitality-tourism-sport/liquor-gaming/liquor/training/rsa/certification"
+        },
+        {
+          "mode": "onsite",
+          "where": "au",
+          "text": "เรียนในห้องเรียนที่เพิร์ธ/บริสเบน/ดาร์วินกับ RTO หรือ TAFE ได้เช่นกัน"
+        }
+      ]
     },
     "rsa_nsw": {
       "name": "NSW RSA",
@@ -272,7 +296,24 @@
       "cost": "ประมาณ $40–150",
       "validity": "5 ปี",
       "usi": true,
-      "link": "https://www.nsw.gov.au/business-and-economy/liquor-and-gaming/training"
+      "link": "https://www.nsw.gov.au/business-and-economy/liquor-and-gaming/training",
+      "official": {
+        "label": "ค้นหาสถาบันที่ Liquor & Gaming NSW อนุมัติ",
+        "url": "https://www.nsw.gov.au/business-and-economy/liquor-and-gaming/training/find-a-training-provider"
+      },
+      "how": [
+        {
+          "mode": "online",
+          "where": "th",
+          "text": "เรียนออนไลน์ได้เฉพาะกับสถาบันที่ L&GNSW อนุมัติ เช่น 5 Star Hospitality Training (ออนไลน์), BarMax (ห้องเรียน+ออนไลน์) คอร์สจากเจ้าที่ไม่ได้รับอนุมัติจะเอาไปทำบัตร NSW Competency Card ไม่ได้"
+        },
+        {
+          "mode": "onsite",
+          "where": "au",
+          "text": "เรียนในห้องเรียนที่ซิดนีย์กับสถาบันในรายชื่อ เสร็จแล้วรับ NSW Competency Card ผ่าน Service NSW",
+          "link": "https://www.service.nsw.gov.au/referral/responsible-service-of-alcohol-rsa-training"
+        }
+      ]
     },
     "white_card": {
       "name": "White Card (CPCWHS1001)",
@@ -283,7 +324,30 @@
       "validity": "ไม่หมดอายุ (แต่ถ้าไม่ได้ทำงานก่อสร้าง 2 ปีติดกัน บางรัฐถือว่าใช้ไม่ได้)",
       "usi": true,
       "tip": "งาน FIFO หลายที่บังคับ ถ้าตั้งใจไปเพิร์ธ ทำหลังย้ายเข้าที่พักใน WA แล้ว",
-      "link": "https://www.safeworkaustralia.gov.au/safety-topic/industry-and-business/construction/general-construction-induction-training"
+      "link": "https://www.safeworkaustralia.gov.au/safety-topic/industry-and-business/construction/general-construction-induction-training",
+      "official": {
+        "label": "WorkSafe WA: Construction induction training",
+        "url": "https://worksafe.wa.gov.au/construction-induction-training"
+      },
+      "how": [
+        {
+          "mode": "online",
+          "where": "au",
+          "text": "WA: เรียนออนไลน์แบบเรียนเองได้ แต่เฉพาะคนที่อาศัยใน WA ต้องแสดงหลักฐานที่อยู่ตอนสมัคร และต้องอยู่ใน WA ตอนทำแบบประเมิน เช่น Eclipse Education, Express Online Training, Edway",
+          "link": "https://edway.edu.au/white-card-wa-online/"
+        },
+        {
+          "mode": "onsite",
+          "where": "au",
+          "text": "เพิร์ธ: ห้องเรียนประมาณ 6 ชม. เช่น Pinnacle Safety and Training, First Aid Pro (Perth CBD), South Regional TAFE",
+          "link": "https://www.pinnaclesafety.com.au/courses/induction-programs/white-card-training/wa"
+        },
+        {
+          "mode": "virtual",
+          "where": "au",
+          "text": "NSW/QLD: เรียนในห้องเรียน หรือเรียนสดผ่านวิดีโอ (Zoom) กับสถาบันที่รัฐอนุมัติ / VIC: ห้องเรียนเท่านั้น"
+        }
+      ]
     },
     "food_safety": {
       "name": "Food Safety Handler (SITXFSA005)",
@@ -293,7 +357,25 @@
       "cost": "ประมาณ $30–90",
       "validity": "ไม่หมดอายุ (นายจ้างบางที่อยากได้ใบที่ไม่เกิน 3–5 ปี)",
       "usi": true,
-      "link": "https://www.foodstandards.gov.au/business/food-safety/food-handler-basics"
+      "link": "https://www.foodstandards.gov.au/business/food-safety/food-handler-basics",
+      "official": {
+        "label": "FSANZ: ความรู้พื้นฐานผู้จับอาหาร",
+        "url": "https://www.foodstandards.gov.au/business/food-safety/food-handler-basics"
+      },
+      "how": [
+        {
+          "mode": "online",
+          "where": "th",
+          "text": "เรียนทฤษฎีออนไลน์ได้ แต่ใบ SITXFSA005 ที่รับรองระดับชาติต้องมีการประเมินภาคปฏิบัติในครัวจริงด้วย เช่น Eclipse Education ($39.95, ต้องมีผู้ควบคุมงานในครัวเซ็นรับรอง) ถ้าแค่อยากได้ความรู้ มีแบบไม่รับรองที่เรียนออนไลน์ล้วน ($19.95)",
+          "link": "https://www.eclipse.edu.au/food-handling.asp"
+        },
+        {
+          "mode": "online",
+          "where": "au",
+          "text": "สถาบันอื่นที่มีคอร์สออนไลน์: QHA (สมาคมโรงแรม QLD, ประมาณ $50), William Angliss Institute (ACT/NT/QLD/SA/TAS/WA)",
+          "link": "https://training.qha.org.au/?p=3483"
+        }
+      ]
     },
     "first_aid": {
       "name": "First Aid (HLTAID011) + CPR",
@@ -303,7 +385,31 @@
       "cost": "ประมาณ $90–150",
       "validity": "CPR ต่อทุก 1 ปี / First Aid ทุก 3 ปี",
       "usi": true,
-      "link": "https://training.gov.au/Training/Details/HLTAID011"
+      "link": "https://training.gov.au/Training/Details/HLTAID011",
+      "official": {
+        "label": "ค้นหาสถาบันที่สอน HLTAID011 (training.gov.au)",
+        "url": "https://training.gov.au/Training/Details/HLTAID011"
+      },
+      "how": [
+        {
+          "mode": "onsite",
+          "where": "au",
+          "text": "เพิร์ธ: St John WA มีศูนย์ที่ Perth CBD, Osborne Park, Joondalup, Kelmscott, Mandurah",
+          "link": "https://stjohnwa.com.au/workplace-first-aid"
+        },
+        {
+          "mode": "onsite",
+          "where": "au",
+          "text": "ซิดนีย์/NSW: St John NSW มีมากกว่า 40 จุด และมีแบบเรียนออนไลน์ 100% (ประมาณ $345)",
+          "link": "https://www.stjohnnsw.com.au/provide-first-aid-1-day"
+        },
+        {
+          "mode": "virtual",
+          "where": "au",
+          "text": "Red Cross: ห้องเรียนเสมือน ส่งหุ่นฝึก CPR ไปให้ที่บ้าน (ส่งเฉพาะในออส) ต้องจองล่วงหน้าอย่างน้อย 2 สัปดาห์",
+          "link": "https://firstaid.redcross.org.au/?p=1767"
+        }
+      ]
     },
     "driver": {
       "name": "ใบขับขี่",
@@ -313,16 +419,62 @@
       "cost": "ใบขับขี่สากลจากกรมขนส่งไทยราคาไม่แพง / สอบในออสหลายร้อยดอลลาร์",
       "validity": "ตามใบ",
       "tip": "ทำใบขับขี่สากลที่ไทยก่อนบิน และฝึกขับเลนซ้ายให้คล่อง",
-      "link": "https://austroads.gov.au/drivers-and-vehicles/overseas-drivers/visiting-drivers"
+      "link": "https://austroads.gov.au/drivers-and-vehicles/overseas-drivers/visiting-drivers",
+      "official": {
+        "label": "WA Department of Transport: ใบขับขี่ต่างประเทศ",
+        "url": "https://www.transport.wa.gov.au/licensing/transferring-your-overseas-licence.asp"
+      },
+      "how": [
+        {
+          "mode": "onsite",
+          "where": "th",
+          "text": "ใบขับขี่สากล (IDP) ทำที่สำนักงานขนส่งในไทย ใช้คู่กับใบขับขี่ไทยตัวจริง"
+        },
+        {
+          "mode": "onsite",
+          "where": "au",
+          "text": "WA: ผู้ที่มาทำงานชั่วคราวไม่ต้องเปลี่ยนเป็นใบขับขี่ WA แต่ถ้างาน FIFO ขอใบขับขี่ WA และประเทศที่ออกใบขับขี่ไม่อยู่ในรายชื่อที่ WA รับรอง ต้องสอบทฤษฎีและสอบขับ (PDA) ที่ศูนย์ของ Department of Transport และต้องมีคำแปลใบขับขี่อย่างเป็นทางการ",
+          "link": "https://www.transport.wa.gov.au/licensing/transfer-licence-from-non-recognised-country.asp"
+        },
+        {
+          "mode": "onsite",
+          "where": "au",
+          "text": "NSW/QLD: สอบกับ Service NSW / กรมขนส่ง QLD ตามกฎของแต่ละรัฐ",
+          "link": "https://austroads.gov.au/drivers-and-vehicles/overseas-drivers/visiting-drivers"
+        }
+      ]
     },
     "police": {
       "name": "National Police Check",
       "th": "ใบตรวจประวัติอาชญากรรม (ออสเตรเลีย)",
       "where": "au",
       "whereNote": "สมัครออนไลน์กับ AFP หรือผู้ให้บริการที่ได้รับอนุญาต ใช้เวลาไม่กี่วัน นายจ้างบางที่ขอใบรับรองความประพฤติจากไทยด้วย (ขอที่ สตช. ก่อนบินจะสะดวกกว่า)",
-      "cost": "ประมาณ $50–115",
+      "cost": "AFP ออนไลน์ $56 (ปี 2025-26)",
       "validity": "นายจ้างส่วนใหญ่ต้องการใบที่ออกไม่เกิน 3–6 เดือน",
-      "link": "https://www.afp.gov.au/our-services/national-police-checks"
+      "link": "https://www.afp.gov.au/our-services/national-police-checks",
+      "official": {
+        "label": "AFP National Police Check",
+        "url": "https://www.afp.gov.au/our-services/national-police-checks"
+      },
+      "how": [
+        {
+          "mode": "online",
+          "where": "au",
+          "text": "สมัครออนไลน์กับ AFP โดยตรง (ค่าธรรมเนียมปี 2025-26 $56) ใบแบบดิจิทัลส่งเข้าอีเมล ส่วนใหญ่ภายในไม่กี่วัน",
+          "link": "https://www.afp.gov.au/our-services/national-police-checks"
+        },
+        {
+          "mode": "online",
+          "where": "au",
+          "text": "หรือสมัครผ่านบริษัทที่ ACIC รับรอง (Accredited Bodies) นายจ้างบางที่ใช้ระบบของตัวเอง",
+          "link": "https://www.acic.gov.au/accredited-bodies"
+        },
+        {
+          "mode": "onsite",
+          "where": "th",
+          "text": "ใบรับรองความประพฤติจากไทย ขอที่กองทะเบียนประวัติอาชญากร สตช. ก่อนบิน"
+        }
+      ]
     },
     "medical": {
       "name": "Pre-employment medical + Drug & alcohol test",
@@ -332,7 +484,14 @@
       "cost": "ส่วนใหญ่บริษัทจ่าย",
       "validity": "ต่อบริษัท",
       "tip": "งดยาที่อาจทำให้ผลตรวจผิดพลาดก่อนตรวจ และแจ้งยาที่ทานประจำให้ผู้ตรวจทราบ",
-      "link": ""
+      "link": "",
+      "how": [
+        {
+          "mode": "onsite",
+          "where": "au",
+          "text": "บริษัทนัดคลินิกที่ทำสัญญาไว้ให้หลังผ่านสัมภาษณ์ ไม่ต้องจองเอง"
+        }
+      ]
     },
     "barista": {
       "name": "คอร์สบาริสต้า",
@@ -342,7 +501,19 @@
       "cost": "แล้วแต่สถาบันในไทย",
       "validity": "-",
       "tip": "ฝึกเมนูยอดฮิตของออส: flat white, long black, magic (เมลเบิร์น), piccolo และนมทางเลือก (oat, almond, soy)",
-      "link": ""
+      "link": "",
+      "how": [
+        {
+          "mode": "onsite",
+          "where": "th",
+          "text": "เรียนกับโรงเรียนสอนบาริสต้าในไทย เลือกคอร์สที่ได้ฝึกเครื่องชงจริงหลายชั่วโมง และฝึก latte art"
+        },
+        {
+          "mode": "onsite",
+          "where": "au",
+          "text": "ในออสมีคอร์สสั้น 1 วันกับ TAFE หรือโรงคั่วกาแฟ ใช้ฝึกเมนูแบบออส"
+        }
+      ]
     },
     "usi": {
       "name": "USI (Unique Student Identifier)",
@@ -351,7 +522,15 @@
       "whereNote": "สร้างได้หลังเดินทางถึงออสเตรเลียแล้วเท่านั้น (ใช้พาสปอร์ต+วีซ่า ฟรี 5 นาที) ลงเรียนออนไลน์จากไทยได้ แต่ใบเซอร์อาจออกให้หลังมี USI แล้ว ถามสถาบันก่อนจ่ายเงิน",
       "cost": "ฟรี",
       "validity": "ตลอดชีวิต",
-      "link": "https://www.usi.gov.au/students/international"
+      "link": "https://www.usi.gov.au/students/international",
+      "how": [
+        {
+          "mode": "online",
+          "where": "au",
+          "text": "สร้างที่ usi.gov.au หลังถึงออส ใช้พาสปอร์ตกับวีซ่า",
+          "link": "https://www.usi.gov.au/students/international"
+        }
+      ]
     },
     "tfn": {
       "name": "TFN (Tax File Number)",
@@ -360,7 +539,15 @@
       "whereNote": "สมัครออนไลน์ฟรีหลังถึงออสเตรเลีย ถ้าไม่ให้นายจ้าง จะโดนหักภาษีสูงมาก",
       "cost": "ฟรี",
       "validity": "ตลอดชีวิต",
-      "link": "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn"
+      "link": "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn",
+      "how": [
+        {
+          "mode": "online",
+          "where": "au",
+          "text": "สมัครที่เว็บ ATO (ฟรี) หลังถึงออส ATO ส่งเลขทางไปรษณีย์ภายในประมาณ 28 วัน",
+          "link": "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application"
+        }
+      ]
     }
   },
   "jobs": [

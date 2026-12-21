@@ -34,6 +34,9 @@ targeting FIFO hospitality and barista work, likely starting in Perth or Sydney.
 | `certs.usi` | usi.gov.au international students |
 | `certs.police` | afp.gov.au national police checks |
 
+## Where to study / sit tests (`certs.*.how`, `certs.*.official`)
+Each cert lists ways to do it: `mode` online|onsite|virtual, `where` th|au (can be done from Thailand or only in Australia), `text` (Thai), optional `link`. Re-check these against the official registers (L&GNSW provider finder, WA RGL RTO list, QLD OLGR, WorkSafe WA, St John, Red Cross, AFP). Update prices/rules only from those pages. Name a provider only if it appears on an official list or its own page confirms it delivers the unit.
+
 ## Rules
 - Do not rename or delete existing ids in `workTypes`, `certs`, `jobs`, `phases[].items` (saved user data refers to them). Add new ones instead.
 - Keep `schema: 1`. Links must be https.
