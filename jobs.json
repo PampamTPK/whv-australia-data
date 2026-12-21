@@ -12,8 +12,111 @@
       "Perth WA",
       "Sydney NSW",
       "Pilbara WA",
-      "Darwin NT"
-    ]
+      "Darwin NT",
+      "Cairns QLD",
+      "Townsville QLD"
+    ],
+    "priority": "ให้ความสำคัญกับประกาศที่รับ WHV ใน QLD และ NT ก่อน (WA ส่วนใหญ่ต้องการสิทธิทำงานแบบไม่จำกัด)"
   },
-  "items": []
+  "items": [],
+  "employers": [
+    {
+      "id": "sodexo",
+      "name": "Sodexo",
+      "whv": "yes",
+      "whvNote": "มีประกาศ FIFO Utility ที่ QLD ระบุว่ารับ Working Holiday Visa ถ้าวีซ่าเหลืออย่างน้อย 6 เดือน และมีเรื่องเล่าพนักงาน WHV ได้งานที่ Gove (NT)",
+      "bases": [
+        "QLD: Cairns, Rockhampton, Brisbane",
+        "NT: Gove",
+        "WA"
+      ],
+      "roster": "14:7 หรือ 2:1 กะละ 11 ชม.",
+      "roles": "Service Attendant (housekeeping/kitchen/hospitality), Utility, Industrial Cleaner",
+      "needs": [
+        "driver",
+        "medical"
+      ],
+      "prep": [
+        "วีซ่าต้องเหลืออย่างน้อย 6 เดือนตอนสมัคร",
+        "ใบขับขี่ QLD ช่วยได้ (ประกาศเขียนว่า preferred)",
+        "ดูรอบสัมภาษณ์กลุ่ม (interview day) ในประกาศ"
+      ],
+      "careers": "https://au.sodexo.com/careers/fifo-opportunities-with-sodexo.html",
+      "hiring": "often",
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "compass_ess",
+      "name": "Compass Group (ESS)",
+      "whv": "sometimes",
+      "whvNote": "ฝั่ง QLD/NT มีประกาศที่เปิดรับ Working Holiday (เช่น Mine Site Cleaner ที่ Townsville) แต่งานรอบเพิร์ธส่วนใหญ่ต้องเป็นคนที่อยู่ใน WA มีใบขับขี่ WA และสิทธิทำงานแบบไม่จำกัด",
+      "bases": [
+        "QLD: Townsville, Cairns, Brisbane, Sunshine Coast",
+        "NT: Darwin",
+        "WA: Perth (มักไม่รับ WHV)"
+      ],
+      "roster": "14:7 กะละ 10–11 ชม.",
+      "roles": "Hospitality Allrounder, Kitchen Hand, Housekeeping, Mine Site Cleaner",
+      "needs": [
+        "driver",
+        "police",
+        "medical",
+        "rsa"
+      ],
+      "prep": [
+        "อ่านเงื่อนไขสิทธิทำงานในแต่ละประกาศทุกครั้ง",
+        "มองหาประกาศจาก Townsville/Cairns/Darwin ที่เขียนว่า open to Working Holiday",
+        "National Police Check มักต้องใช้"
+      ],
+      "careers": "https://careers.compass-group.com.au/",
+      "hiring": "often",
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "civeo",
+      "name": "Civeo",
+      "whv": "12m",
+      "whvNote": "ประกาศมักเขียนว่าต้องมีสิทธิทำงานในออสอีก 12 เดือน (ไม่สปอนเซอร์) จึงต้องสมัครช่วงที่วีซ่ายังเหลือเกือบเต็มปี แคมป์ใน NSW ไม่นับวันต่อวีซ่า",
+      "bases": [
+        "WA: Perth, Karratha",
+        "QLD: Bowen Basin (Moranbah, Coppabella)",
+        "SA",
+        "NSW (ไม่นับวัน)"
+      ],
+      "roster": "14:7, 8:6, 7:7",
+      "roles": "Utility, Facilities Attendant, Housekeeping, Kitchen",
+      "needs": [
+        "medical"
+      ],
+      "prep": [
+        "สมัครเร็วหลังถึงออส เพราะต้องการวีซ่าเหลือ 12 เดือน",
+        "แคมป์ Karratha (WA) อยู่ในเขตที่นับวันต่อวีซ่า"
+      ],
+      "careers": "https://au.seek.com/civeo-jobs",
+      "hiring": "often",
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "cater_care",
+      "name": "Cater Care",
+      "whv": "unknown",
+      "whvNote": "ประกาศ FIFO ที่เห็นไม่ได้พูดถึงวีซ่า ต้องถามบริษัทก่อนสมัคร",
+      "bases": [
+        "WA: Perth",
+        "QLD"
+      ],
+      "roster": "กะ 10–11.5 ชม.",
+      "roles": "FIFO Housekeeper, Utility",
+      "needs": [
+        "medical"
+      ],
+      "prep": [
+        "ต้องผ่านตรวจสุขภาพก่อนเริ่มงาน",
+        "RSA และประสบการณ์ hospitality เป็นข้อดี (ไม่บังคับ)"
+      ],
+      "careers": "https://au.seek.com/cater-care-jobs",
+      "hiring": "often",
+      "lastChecked": "2026-12-21"
+    }
+  ]
 }

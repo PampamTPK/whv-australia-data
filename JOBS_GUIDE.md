@@ -4,6 +4,14 @@ Goal: keep `jobs.json` filled with **real, currently open** job ads that match t
 She is a Thai woman on a first Work and Holiday (subclass 462) visa (still in Thailand until she flies; she may arrive any time before Dec 2027).
 Her goals and cities are in `jobs.json → search` (goal ids match `data.json → jobs[].id`). Default: `fifo_hosp` (FIFO hospitality at mine villages, mostly flying out of Perth) and `barista` (Perth, Sydney, and places where hospitality counts for the 2nd visa such as Darwin / northern WA / Cairns).
 
+## Two parts of jobs.json
+- `employers` = long-term list of companies that hire often (never pruned). The owner uses it to prepare months ahead (licences, certs, timing).
+  Update it every run: refresh `whvNote`/`needs`/`bases` from ads you open, set `lastChecked`, and ADD a company when you have seen it hiring
+  hospitality roles that fit her goals more than once. `whv`: "yes" = an ad/official page says WHV accepted; "sometimes" = some ads yes, others need unrestricted rights;
+  "12m" = needs 12 months of work rights left; "unknown"; "no" = consistently citizen/PR/unrestricted only. Only write what ads or official pages show.
+- `items` = individual live ads (pruned after 21 days). Set `employer` to the matching employers id when there is one.
+  Prefer ads that accept WHV, especially in QLD and NT (see `search.priority`). Fresh ads matter: she wants to apply quickly, so always check for ads posted in the last few days.
+
 ## Steps
 1. `git pull`. Read `jobs.json`, `data.json` (jobs, certs, areas) and this guide.
 2. Remove listings that are closed: for existing items older than ~7 days, re-open the URL if practical; if the page says closed/expired/no longer available or 404s, delete the item.
@@ -13,14 +21,15 @@ Her goals and cities are in `jobs.json → search` (goal ids match `data.json �
    Search terms: "FIFO utility", "FIFO hospitality all-rounder", "mine site housekeeper", "village attendant", "kitchen hand FIFO", "barista" + city, "barista working holiday".
    Do not log in anywhere, do not submit applications, and open only a modest number of pages per run (be polite to sites).
 4. Add each matching, live ad as an item (aim for 5–15 new ones per run, quality over quantity). Skip ads that require Australian citizenship / permanent residency / "unrestricted" or "full" working rights with no WHV option, sponsorship, or a trade qualification she doesn't have (e.g. Cert III cook) — do not add those at all.
-5. `node jobs.mjs --prune` (removes listings older than `maxAgeDays` = 21 days by `posted`, or by `firstSeen` if no posted date), then it validates. Set `updated` to today. Commit `jobs.json` only: `git commit -m "jobs: YYYY-MM-DD"` and push to `main`.
-6. Finish with a short Thai summary: how many added/removed, and 2–3 standout ads (title, company, city, why it fits) with links.
+5. `node jobs.mjs --prune` (removes listings older than `maxAgeDays` = 21 days by `posted`, or by `firstSeen` if no posted date), then it validates. Set `updated` to today. Commit `jobs.json` only (items + employers): `git commit -m "jobs: YYYY-MM-DD"` and push to `main`.
+6. Finish with a short Thai summary (put any ad posted in the last 3 days that accepts WHV at the top, marked ด่วน): how many added/removed, and 2–3 standout ads (title, company, city, why it fits) with links.
 
 ## Item format
 ```json
 {
   "id": "seek-12345678",            // source + the ad's own id, or source + short slug; unique
   "goal": "fifo_hosp",              // one of data.json jobs ids
+  "employer": "sodexo",             // optional: id from employers
   "title": "FIFO Utility All-rounder",
   "company": "Compass Group (ESS)",
   "location": "Pilbara WA (fly out Perth)",

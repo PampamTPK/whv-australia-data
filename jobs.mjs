@@ -26,6 +26,16 @@ need(iso.test(j.updated), 'updated must be YYYY-MM-DD');
 need(Number.isInteger(j.maxAgeDays) && j.maxAgeDays > 0, 'maxAgeDays must be a positive integer');
 need(Array.isArray(j.items), 'items must be an array');
 const goals = new Set(d.jobs.map((x) => x.id));
+const empIds = new Set();
+for (const [n, e] of (j.employers || []).entries()) {
+  const tag = `employers[${n}] (${e.name || '?'})`;
+  for (const k of ['id', 'name', 'whv', 'whvNote', 'careers', 'lastChecked']) need(e[k], `${tag}: missing ${k}`);
+  need(['yes', 'sometimes', '12m', 'unknown', 'no'].includes(e.whv), `${tag}: whv must be yes|sometimes|12m|unknown|no`);
+  need(/^https:\/\//.test(e.careers || ''), `${tag}: careers must be https`);
+  need(iso.test(e.lastChecked || ''), `${tag}: lastChecked must be YYYY-MM-DD`);
+  (e.needs || []).forEach((c) => need(d.certs[c], `${tag}: unknown cert ${c}`));
+  need(!empIds.has(e.id), `${tag}: duplicate id`); empIds.add(e.id);
+}
 const seen = new Set();
 for (const [n, it] of (j.items || []).entries()) {
   const tag = `items[${n}] (${it.title || '?'})`;
@@ -36,6 +46,7 @@ for (const [n, it] of (j.items || []).entries()) {
   if (it.posted) need(iso.test(it.posted), `${tag}: posted must be YYYY-MM-DD`);
   need(['yes', 'no', 'unknown'].includes(it.whv), `${tag}: whv must be yes|no|unknown`);
   need(it.count2nd === true || it.count2nd === false || it.count2nd === null, `${tag}: count2nd must be true|false|null`);
+  if (it.employer) need(empIds.has(it.employer), `${tag}: employer "${it.employer}" not in employers`);
   need(!seen.has(it.url), `${tag}: duplicate url`); seen.add(it.url);
   need(!seen.has('id:' + it.id), `${tag}: duplicate id`); seen.add('id:' + it.id);
 }
