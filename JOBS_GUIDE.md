@@ -10,6 +10,8 @@ Her goals and cities are in `jobs.json → search` (goal ids match `data.json �
   hospitality roles that fit her goals more than once. `whv`: "yes" = an ad/official page says WHV accepted; "sometimes" = some ads yes, others need unrestricted rights;
   "12m" = needs 12 months of work rights left; "unknown"; "no" = consistently citizen/PR/unrestricted only. Only write what ads or official pages show.
 - `items` = individual live ads (pruned after 21 days). Set `employer` to the matching employers id when there is one.
+  Each employer has `goals` (job ids from data.json it hires for: fifo_hosp, barista, hosp_city, housekeeping, farm, construction — not only FIFO) and `workType` (data.json workTypes id used to judge its sites, e.g. hospitality, cultivation, construction).
+  When the owner's goals include non-FIFO jobs, also look for frequent employers in those fields.
   Each employer has `sites`: camps/villages/workplaces it hires for, as `{name, postcode}` (postcode of the site itself, never the fly-out city). Add sites you see in ads.
   If an ad or the company states a site doesn't count, add `{name, postcode: null, count: false, note}`. The app works out per-site "counts for 2nd-year visa".
   Prefer ads that accept WHV, especially in QLD and NT (see `search.priority`). Fresh ads matter: she wants to apply quickly, so always check for ads posted in the last few days.

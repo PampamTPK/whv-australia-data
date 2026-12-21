@@ -49,7 +49,12 @@
           "name": "Gove (Nhulunbuy) NT",
           "postcode": "0880"
         }
-      ]
+      ],
+      "goals": [
+        "fifo_hosp",
+        "housekeeping"
+      ],
+      "workType": "hospitality"
     },
     {
       "id": "compass_ess",
@@ -87,7 +92,12 @@
           "name": "หมู่บ้านพักแถว Karratha WA",
           "postcode": "6714"
         }
-      ]
+      ],
+      "goals": [
+        "fifo_hosp",
+        "housekeeping"
+      ],
+      "workType": "hospitality"
     },
     {
       "id": "civeo",
@@ -131,7 +141,12 @@
           "count": false,
           "note": "Civeo ระบุเองในประกาศว่าแคมป์ NSW ไม่นับวันต่อวีซ่า"
         }
-      ]
+      ],
+      "goals": [
+        "fifo_hosp",
+        "housekeeping"
+      ],
+      "workType": "hospitality"
     },
     {
       "id": "cater_care",
@@ -154,7 +169,135 @@
       "careers": "https://au.seek.com/cater-care-jobs",
       "hiring": "often",
       "lastChecked": "2026-12-21",
-      "sites": []
+      "sites": [],
+      "goals": [
+        "fifo_hosp",
+        "housekeeping"
+      ],
+      "workType": "hospitality"
+    },
+    {
+      "id": "voyages",
+      "name": "Voyages (Ayers Rock Resort, Uluru)",
+      "goals": [
+        "barista",
+        "hosp_city",
+        "housekeeping"
+      ],
+      "workType": "hospitality",
+      "whv": "yes",
+      "whvNote": "หน้า FAQ ของบริษัทบอกว่ารับคนที่มีประสบการณ์ hospitality และมีสิทธิทำงานในออสแล้ว (WHV มีสิทธิทำงาน) แต่ไม่ได้เขียนคำว่า WHV ตรงๆ มีที่พักพนักงานให้",
+      "bases": [
+        "NT: Yulara (Ayers Rock Resort)",
+        "QLD: Mossman Gorge"
+      ],
+      "roster": "กะปกติ อยู่ประจำที่รีสอร์ท",
+      "roles": "โรงแรม ร้านอาหาร คาเฟ่ บาร์ ทัวร์ ร้านค้า งานซ่อมบำรุง",
+      "needs": [
+        "rsa",
+        "food_safety"
+      ],
+      "prep": [
+        "ต้องมีประสบการณ์ hospitality มาก่อน",
+        "อยู่กลางทะเลทราย ห่างจาก Alice Springs ราว 450 กม. ต้องพร้อมอยู่ไกลเมือง",
+        "ทั้ง NT นับวันต่อวีซ่า"
+      ],
+      "careers": "https://voyages.com.au/careers/ayers-rock-resort",
+      "hiring": "often",
+      "lastChecked": "2026-12-21",
+      "sites": [
+        {
+          "name": "Ayers Rock Resort, Yulara NT",
+          "postcode": "0872"
+        }
+      ]
+    },
+    {
+      "id": "accor",
+      "name": "Accor (Novotel, Pullman, Mercure, ibis ฯลฯ)",
+      "goals": [
+        "housekeeping",
+        "hosp_city",
+        "barista"
+      ],
+      "workType": "hospitality",
+      "whv": "sometimes",
+      "whvNote": "แล้วแต่โรงแรม บางประกาศเขียนแค่ว่าต้องมีสิทธิทำงาน/วีซ่าที่ใช้ได้ บางโรงแรม (เช่น Sofitel Sydney Wentworth) ต้องมีสิทธิทำงานแบบเต็ม และมีประกาศที่ลงใน Backpacker Job Board ว่ารับ WHV",
+      "bases": [
+        "ทุกเมืองใหญ่",
+        "NT: Darwin",
+        "QLD: Cairns, Gold Coast, Brisbane"
+      ],
+      "roster": "casual / part-time / full-time",
+      "roles": "Room Attendant, Houseperson, Food & Beverage Attendant, Barista",
+      "needs": [
+        "rsa"
+      ],
+      "prep": [
+        "โรงแรมใน Darwin และ Cairns นับวันต่อวีซ่าได้ ในซิดนีย์/เพิร์ธไม่นับ",
+        "อ่านบรรทัดเรื่อง working rights ในแต่ละประกาศ"
+      ],
+      "careers": "https://careers.accor.com/",
+      "hiring": "often",
+      "lastChecked": "2026-12-21",
+      "sites": [
+        {
+          "name": "โรงแรมใน Darwin NT",
+          "postcode": "0800"
+        },
+        {
+          "name": "Novotel Cairns Oasis Resort",
+          "postcode": "4870"
+        },
+        {
+          "name": "โรงแรมในซิดนีย์",
+          "postcode": "2000"
+        }
+      ]
+    },
+    {
+      "id": "costa",
+      "name": "Costa Group",
+      "goals": [
+        "farm"
+      ],
+      "workType": "cultivation",
+      "whv": "yes",
+      "whvNote": "ประกาศงานฟาร์มของ Costa เขียนว่ารับคนที่มีสิทธิทำงานผ่าน Working Holiday Visa และบริษัทมีเรื่องเล่าพนักงาน WHV",
+      "bases": [
+        "VIC",
+        "NSW: Guyra",
+        "QLD",
+        "WA",
+        "SA",
+        "TAS: Sulphur Creek, Dunorlan"
+      ],
+      "roster": "ตามฤดูเก็บเกี่ยว",
+      "roles": "Harvester, Packer, งานในโรงเรือนกระจก",
+      "needs": [
+        "driver"
+      ],
+      "prep": [
+        "มักขอใบขับขี่และควรมีรถเอง",
+        "งานในโรงเรือนร้อนและชื้น"
+      ],
+      "careers": "https://costagroup.com.au/",
+      "hiring": "often",
+      "lastChecked": "2026-12-21",
+      "sites": [
+        {
+          "name": "Guyra NSW (โรงเรือน)",
+          "postcode": "2365"
+        },
+        {
+          "name": "Sulphur Creek TAS",
+          "postcode": "7316"
+        },
+        {
+          "name": "Dunorlan TAS",
+          "postcode": "7304"
+        }
+      ]
     }
   ]
 }

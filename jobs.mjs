@@ -34,6 +34,8 @@ for (const [n, e] of (j.employers || []).entries()) {
   need(/^https:\/\//.test(e.careers || ''), `${tag}: careers must be https`);
   need(iso.test(e.lastChecked || ''), `${tag}: lastChecked must be YYYY-MM-DD`);
   (e.needs || []).forEach((c) => need(d.certs[c], `${tag}: unknown cert ${c}`));
+  need(Array.isArray(e.goals) && e.goals.length && e.goals.every((g) => goals.has(g)), `${tag}: goals must list job ids from data.json`);
+  if (e.workType) need(d.workTypes.some((w) => w.id === e.workType), `${tag}: unknown workType ${e.workType}`);
   (e.sites || []).forEach((st, i) => { need(st.name, `${tag}: sites[${i}] needs name`); if (st.postcode) need(/^\d{4}$/.test(st.postcode), `${tag}: sites[${i}] postcode must be 4 digits`); else need(st.count === false || st.count === true, `${tag}: sites[${i}] without postcode needs count true/false`); });
   need(!empIds.has(e.id), `${tag}: duplicate id`); empIds.add(e.id);
 }
