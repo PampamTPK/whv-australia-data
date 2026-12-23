@@ -4,19 +4,49 @@
   "maxAgeDays": 21,
   "search": {
     "note": "เป้าหมายและเมืองที่ใช้ค้นงาน แก้ได้โดยบอก Claude",
-    "goals": [
+    "priorityGoals": [
       "fifo_hosp",
       "barista"
     ],
+    "goals": [
+      "fifo_hosp",
+      "barista",
+      "hosp_city",
+      "housekeeping",
+      "farm",
+      "construction",
+      "dido_bibo",
+      "cook",
+      "reception",
+      "tour",
+      "meat",
+      "fishing",
+      "trees",
+      "traffic",
+      "warehouse",
+      "cleaner",
+      "care",
+      "nanny",
+      "retail"
+    ],
     "cities": [
       "Perth WA",
-      "Sydney NSW",
       "Pilbara WA",
-      "Darwin NT",
+      "Broome WA",
+      "Sydney NSW",
+      "Melbourne VIC",
+      "Brisbane QLD",
+      "Gold Coast QLD",
       "Cairns QLD",
-      "Townsville QLD"
+      "Townsville QLD",
+      "Mackay / Bowen Basin QLD",
+      "Darwin NT",
+      "Alice Springs NT",
+      "Adelaide SA",
+      "Hobart TAS",
+      "regional farm areas (Griffith, Mildura, Bundaberg, Shepparton)"
     ],
-    "priority": "ให้ความสำคัญกับประกาศที่รับ WHV ใน QLD และ NT ก่อน (WA ส่วนใหญ่ต้องการสิทธิทำงานแบบไม่จำกัด)"
+    "priority": "ค้นทุกวัน ให้ความสำคัญกับ fifo_hosp และ barista ก่อน แล้วกระจายให้ครบทุกสายงาน เน้นประกาศที่รับ WHV และงานที่นับวันต่อวีซ่า (QLD, NT, northern WA)"
   },
   "items": [
     {
