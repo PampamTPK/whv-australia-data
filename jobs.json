@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "maxAgeDays": 21,
   "search": {
     "note": "เป้าหมายและเมืองที่ใช้ค้นงาน แก้ได้โดยบอก Claude",
@@ -49,6 +49,482 @@
     "priority": "ค้นทุกวัน ให้ความสำคัญกับ fifo_hosp และ barista ก่อน แล้วกระจายให้ครบทุกสายงาน เน้นประกาศที่รับ WHV และงานที่นับวันต่อวีซ่า (QLD, NT, northern WA)"
   },
   "items": [
+    {
+      "id": "compass-723190",
+      "goal": "fifo_hosp",
+      "employer": "compass_ess",
+      "title": "McArthur River - Hospitality Opportunities (Kitchenhands, Housekeepers, Tavern, Mine Site Cleaners)",
+      "company": "Compass Group (ESS)",
+      "location": "หมู่บ้านเหมือง McArthur River NT (บินจาก Darwin)",
+      "state": "NT",
+      "postcode": "0854",
+      "url": "https://careers.compass-group.com.au/jobs/mcarthur-river-hospitality-opportunities-darwin-nt-australia-043f2673-e34f-468c-8029-4d356783dd94",
+      "source": "Compass careers",
+      "pay": "Kitchenhands, Housekeepers, Tavern and Mine Site Cleaners 14:7 (11/hr), annualised wage of $91,804",
+      "roster": "14:7 กะละ 11 ชม. FIFO จาก Darwin",
+      "whv": "unknown",
+      "needs": [
+        "driver",
+        "police"
+      ],
+      "note": "งาน FIFO จริงจาก Darwin เงินดีมาก (~$91,804/ปี) เป็นประกาศรับสมัครล่วงหน้า (EOI) ต้องมีใบขับขี่ (ประกาศเขียน NT Only) และ police check ไม่ได้พูดถึงวีซ่า ควรถามเรื่อง WHV ก่อน NT นับวันต่อวีซ่า",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "compass-713987",
+      "goal": "fifo_hosp",
+      "employer": "compass_ess",
+      "title": "Utility Attendant (28 Villages)",
+      "company": "Compass Group (ESS)",
+      "location": "หมู่บ้านพักเหมือง WA (บินจาก Perth)",
+      "state": "WA",
+      "url": "https://careers.compass-group.com.au/jobs/utility-attendant-perth-wa-australia-93a8cf49-128e-46c1-9a5b-648ee0f8c40c",
+      "source": "Compass careers",
+      "roster": "2 weeks on / 1 week off FIFO กะสูงสุด 12 ชม. สลับกลางวัน/กลางคืน (หรือ casual)",
+      "whv": "unknown",
+      "needs": [
+        "police",
+        "medical",
+        "food_safety"
+      ],
+      "note": "ต้องอยู่ใน WA แล้วตอนสมัคร และมี Australian working rights (ไม่ได้เขียนว่า unrestricted) ใบขับขี่ WA เป็นข้อดี ไม่บอกชื่อแคมป์ จึงยังไม่รู้ว่านับวันไหม",
+      "firstSeen": "2026-12-23",
+      "count2nd": null
+    },
+    {
+      "id": "compass-hosp-allrounders-cq-surat",
+      "goal": "fifo_hosp",
+      "employer": "compass_ess",
+      "title": "Hospitality Allrounders - Central Queensland & Surat Basin",
+      "company": "Compass Group (ESS)",
+      "location": "แคมป์เหมือง Central QLD และ Surat Basin (FIFO/BIBO)",
+      "state": "QLD",
+      "url": "https://careers.compass-group.com.au/jobs/hospitality-allrounders-brisbane-brisbane-cbd-qld-australia-mackay-qld-central-surat-basin",
+      "source": "Compass careers",
+      "roster": "14/7 หรือ 9/5",
+      "whv": "unknown",
+      "needs": [],
+      "note": "งานรวมหลายแคมป์ ทำ housekeeping, F&B, ทำความสะอาด ต้องมีประสบการณ์ ไม่บอกค่าจ้างและวีซ่า ไม่ระบุแคมป์ จึงยังไม่รู้ว่านับวันไหม",
+      "firstSeen": "2026-12-23",
+      "count2nd": null
+    },
+    {
+      "id": "compass-702059",
+      "goal": "dido_bibo",
+      "employer": "compass_ess",
+      "title": "Casual Mine Site Cleaners",
+      "company": "Compass Group (ESS)",
+      "location": "เหมือง Central QLD (Middlemount, Moranbah, Moura ฯลฯ) ขับรถเข้า-ออก",
+      "state": "QLD",
+      "url": "https://careers.compass-group.com.au/jobs/casual-mine-site-cleaners-qld-central-qld-australia-mackay-moranbah-blackwater-collinsville-surat-basin-rockhampton-gladstone-emerald-middlemount-moura",
+      "source": "Compass careers",
+      "roster": "7 on / 7 off วันละ 11 ชม. casual",
+      "whv": "unknown",
+      "workType": "hospitality",
+      "needs": [
+        "driver",
+        "medical"
+      ],
+      "note": "DIDO ต้องมีใบขับขี่และรถของตัวเอง ต้องเคยทำความสะอาด เน้นคนในพื้นที่ ไม่บอกค่าจ้าง/วีซ่า หลายไซต์จึงไม่ใส่รหัสไปรษณีย์",
+      "firstSeen": "2026-12-23",
+      "count2nd": null
+    },
+    {
+      "id": "bjb-91309",
+      "goal": "barista",
+      "title": "Barista",
+      "company": "The Reef House Boutique Hotel and Spa",
+      "location": "Palm Cove (Cairns) QLD",
+      "state": "QLD",
+      "postcode": "4879",
+      "url": "https://backpackerjobboard.com.au/job/91309/barista-at-the-reef-house-boutique-hotel-and-spa",
+      "source": "Backpacker Job Board",
+      "pay": "Up to $30.00 per hour",
+      "roster": "Part-time / Casual",
+      "whv": "yes",
+      "needs": [],
+      "note": "เขียนชัดว่ารับ working holiday visa ต้องเป็นบาริสต้ามีประสบการณ์ ทำบาร์/ค็อกเทล/เสิร์ฟด้วย ประกาศลงนานแล้วแต่ยังเปิดรับ แถว Cairns นับวันต่อวีซ่า",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "bjb-116166",
+      "goal": "barista",
+      "title": "High Volume Barista // FOH Superstar",
+      "company": "Little Parliament",
+      "location": "Rainbow Beach QLD",
+      "state": "QLD",
+      "postcode": "4581",
+      "url": "https://www.backpackerjobboard.com.au/job/116166/high-volume-barista-foh-superstar-at-little-parliament/",
+      "source": "Backpacker Job Board",
+      "pay": "Mon–Fri $30.13/hr + 11.5% super; Sat $36.15/hr; Sun $42.18/hr",
+      "whv": "unknown",
+      "needs": [],
+      "note": "มีห้องพักส่วนตัวให้ ต้องอยู่อย่างน้อย 6 เดือน (12 เดือนดีกว่า) ต้องทำลาเต้อาร์ตเป็น สมัครโดยส่งรูปลาเต้อาร์ต ไม่ได้พูดถึงวีซ่า",
+      "firstSeen": "2026-12-23",
+      "count2nd": false
+    },
+    {
+      "id": "bjb-116350",
+      "goal": "barista",
+      "title": "Barista",
+      "company": "Opal Street Cafe",
+      "location": "Lightning Ridge NSW",
+      "state": "NSW",
+      "postcode": "2834",
+      "url": "https://www.backpackerjobboard.com.au/job/116350/barista-at-opal-street-cafe/",
+      "source": "Backpacker Job Board",
+      "pay": "Hospitality Award pay",
+      "roster": "38+ ชม./สัปดาห์",
+      "whv": "yes",
+      "needs": [
+        "rsa_nsw"
+      ],
+      "note": "รับ WHV เซ็น 88 วัน/6 เดือนได้ มีที่พัก แต่ต้องมีประสบการณ์บาริสต้า 2 ปี และ RSA ของ NSW",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "compass-709311",
+      "goal": "barista",
+      "employer": "compass_ess",
+      "title": "Barista (Chartwells)",
+      "company": "Compass Group (Chartwells)",
+      "location": "Darwin NT",
+      "state": "NT",
+      "postcode": "0800",
+      "url": "https://careers.compass-group.com.au/jobs/barista-darwin-nt-australia-0c189932-7bea-4d87-86c6-09a410b65655",
+      "source": "Compass careers",
+      "pay": "$26.71 / hour + 12% Super",
+      "roster": "จันทร์–ศุกร์ กลางวัน (มีงานอีเวนต์เพิ่ม) หยุดช่วงปิดเทอม",
+      "whv": "unknown",
+      "needs": [],
+      "note": "คาเฟ่ของ Chartwells ใน Darwin ต้องมีประสบการณ์บาริสต้า ค่าแรงค่อนข้างต่ำ ไม่พูดถึงวีซ่า NT นับวันต่อวีซ่า",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "eh-fitzroy-housekeeping-e4g01",
+      "goal": "housekeeping",
+      "employer": "fitzroy_island",
+      "title": "Housekeeping",
+      "company": "Fitzroy Island Resort",
+      "location": "Fitzroy Island (Cairns) QLD",
+      "state": "QLD",
+      "postcode": "4871",
+      "url": "https://employmenthero.com/jobs/position/fitzroy-island-investments-pty-ltd-housekeeping-e4g01",
+      "source": "Employment Hero",
+      "pay": "31 AUD – 40 AUD (Hour)",
+      "roster": "casual รวมวันหยุด",
+      "whv": "unknown",
+      "needs": [
+        "police"
+      ],
+      "note": "อยู่บนเกาะได้ (มีอาหาร) หรือเดินทางไปกลับ ต้องเคยทำแม่บ้าน/ทำความสะอาด ถ้าพักบนเกาะต้องมี police check ไม่พูดถึง WHV",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "eh-fitzroy-public-area-1wqw5",
+      "goal": "housekeeping",
+      "employer": "fitzroy_island",
+      "title": "Public Area Attendant",
+      "company": "Fitzroy Island Resort",
+      "location": "Fitzroy Island (Cairns) QLD",
+      "state": "QLD",
+      "postcode": "4871",
+      "url": "https://employmenthero.com/jobs/position/fitzroy-island-investments-pty-ltd-public-area-attendant-1wqw5/",
+      "source": "Employment Hero",
+      "pay": "$32.31 AUD – $45 AUD (Hour)",
+      "roster": "casual รวมวันหยุด",
+      "whv": "unknown",
+      "needs": [
+        "driver"
+      ],
+      "note": "ต้องอยู่บนเกาะ ต้องมีใบขับขี่ ทำความสะอาดพื้นที่ส่วนกลาง ไม่พูดถึง WHV",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "bjb-106804",
+      "goal": "reception",
+      "title": "Front Office Receptionist",
+      "company": "RAC Monkey Mia Dolphin Resort",
+      "location": "Monkey Mia WA",
+      "state": "WA",
+      "postcode": "6537",
+      "url": "https://backpackerjobboard.com.au/job/106804/front-office-receptionist-at-rac-monkey-mia-dolphin-resort",
+      "source": "Backpacker Job Board",
+      "roster": "on-call สูงสุด 3 ครั้ง/สัปดาห์ อยู่อย่างน้อย 6 เดือน",
+      "whv": "yes",
+      "needs": [],
+      "note": "พนักงานส่วนใหญ่เป็น WHV 417/462 ติดป้าย 2nd Year Visa Eligible อยู่ในหมู่บ้านพนักงาน ต้องมีประสบการณ์ front office",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "bjb-118245",
+      "goal": "reception",
+      "title": "Reception/Housekeeping",
+      "company": "Alice on Todd Apartments",
+      "location": "Alice Springs NT",
+      "state": "NT",
+      "postcode": "0870",
+      "url": "https://www.backpackerjobboard.com.au/job/118245/reception-housekeeping-at-alice-on-todd-apartments/",
+      "source": "Backpacker Job Board",
+      "roster": "casual สูงสุด 30 ชม./สัปดาห์",
+      "whv": "unknown",
+      "needs": [],
+      "note": "ทำทั้งต้อนรับและแม่บ้าน มีห้องในบ้านแชร์ให้เช่า มีสอนงาน NT นับวันต่อวีซ่า",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "bjb-110019",
+      "goal": "cook",
+      "title": "Kitchen Hand/Cook or Sous Chef",
+      "company": "Nebo Hotel",
+      "location": "Nebo QLD (Bowen Basin)",
+      "state": "QLD",
+      "postcode": "4742",
+      "url": "https://www.backpackerjobboard.com.au/job/110019/kitchen-hand-cook-or-sous-chef-at-nebo-hotel/",
+      "source": "Backpacker Job Board",
+      "roster": "ยืดหยุ่น",
+      "whv": "unknown",
+      "needs": [
+        "food_safety"
+      ],
+      "note": "ติดป้าย 2nd Year Visa Eligible มีห้องพัก $50/สัปดาห์ (คืนเงินถ้าอยู่ครบ 6 เดือน) ต้องเป็นผู้ช่วยครัวที่ทำอาหารเป็นและรู้ HACCP",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "bjb-115760",
+      "goal": "cook",
+      "title": "Kitchen Hand/Cook",
+      "company": "Dalwallinu Hotel",
+      "location": "Dalwallinu WA",
+      "state": "WA",
+      "postcode": "6609",
+      "url": "https://www.backpackerjobboard.com.au/job/115760/kitchen-hand-cook-at-dalwallinu-hotel/",
+      "source": "Backpacker Job Board",
+      "whv": "unknown",
+      "needs": [
+        "food_safety"
+      ],
+      "note": "มีที่พักและอาหารราคาถูก ต้องเคยทำครัว รู้เรื่อง food safety ไม่พูดถึงวีซ่า",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "bjb-116205",
+      "goal": "farm",
+      "title": "Seasonal Farm Work",
+      "company": "Barron Valley Hotel",
+      "location": "Atherton QLD",
+      "state": "QLD",
+      "postcode": "4883",
+      "url": "https://www.backpackerjobboard.com.au/job/116205/seasonal-farm-work-at-barron-valley-hotel/",
+      "source": "Backpacker Job Board",
+      "whv": "yes",
+      "needs": [],
+      "note": "ให้สิทธิ์คนที่ต้องการ 88 วันเต็ม มีรถรับส่งไปฟาร์มทุกวัน ต้องจ่ายค่าห้องรายสัปดาห์+มัดจำ ไม่บอกค่าแรง",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "bjb-117309",
+      "goal": "farm",
+      "title": "2026 Raspberry Picking Season - Now Hiring Pickers",
+      "company": "Recruitment.ave Labour Supply",
+      "location": "Coffs Harbour–Kempsey NSW",
+      "state": "NSW",
+      "postcode": "2450",
+      "url": "https://www.backpackerjobboard.com.au/job/117309/2026-raspberry-picking-season-now-hiring-pickers-at-recruitmentave-labour-supply/",
+      "source": "Backpacker Job Board",
+      "roster": "4–7 วัน/สัปดาห์ วันละ 4–9 ชม.",
+      "whv": "yes",
+      "needs": [],
+      "note": "เขียนว่านับวีซ่าปี 2 และ 3 ได้ ไม่ต้องมีประสบการณ์ มีรถรับส่ง ไม่บอกค่าแรง เป็นบริษัทจัดหางาน ควรเช็กให้ดี",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "bjb-106415",
+      "goal": "meat",
+      "employer": "thomas_foods",
+      "title": "Meat Processing Worker - Stawell, Victoria",
+      "company": "Thomas Foods International",
+      "location": "Stawell VIC",
+      "state": "VIC",
+      "postcode": "3380",
+      "url": "https://backpackerjobboard.com.au/job/106415/meat-processing-worker-stawell-victoria-at-thomas-foods-international-stawell",
+      "source": "Backpacker Job Board",
+      "pay": "Full-Time Hourly Rate: $25.09 - $32.79",
+      "roster": "38 ชม./สัปดาห์ จันทร์–ศุกร์",
+      "whv": "yes",
+      "needs": [],
+      "note": "นับวีซ่าปี 2/3 และรับรองเซ็นให้ (ทำอย่างน้อย 6 เดือน) ไม่ต้องมีประสบการณ์",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "bjb-116088",
+      "goal": "meat",
+      "employer": "regional_workforce",
+      "title": "Meat Processor/Labourer/Cleaning (eligible for Second and Third Working Holiday Visas)",
+      "company": "Regional Workforce Management",
+      "location": "Cooma NSW",
+      "state": "NSW",
+      "postcode": "2630",
+      "url": "https://www.backpackerjobboard.com.au/job/116088/meat-processor-labourer-cleaning-eligible-for-second-and-third-working-holiday-visas-at-regional-workforce-management/",
+      "source": "Backpacker Job Board",
+      "pay": "Pay Rate:30.48",
+      "roster": "จันทร์–ศุกร์ 6:00–15:00 (กะทำความสะอาด 15:50–23:56)",
+      "whv": "yes",
+      "needs": [
+        "qfever",
+        "driver"
+      ],
+      "note": "ต้องฉีดวัคซีน Q fever และมีรถเอง ไม่มีที่พัก นับวีซ่าปี 2/3",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "bjb-118130",
+      "goal": "meat",
+      "title": "Process Worker",
+      "company": "Primo Foods",
+      "location": "Wacol (Brisbane) QLD",
+      "state": "QLD",
+      "postcode": "4076",
+      "url": "https://www.backpackerjobboard.com.au/job/118130/process-worker-at-primo-foods/",
+      "source": "Backpacker Job Board",
+      "roster": "casual 38 ชม./สัปดาห์ กะเช้า 5–6 โมง หรือกะบ่าย",
+      "whv": "yes",
+      "needs": [],
+      "note": "เปิดรับ Working Holiday ติดป้าย 2nd Year Visa Eligible โรงงานแปรรูปอาหาร ยกของ 5–25 กก. ไม่บอกค่าแรง",
+      "firstSeen": "2026-12-23",
+      "count2nd": false
+    },
+    {
+      "id": "bjb-99090",
+      "goal": "fishing",
+      "title": "Fishing Hands/Deck Hands with experience in the Longline Fishing Industry",
+      "company": "Zolezzi Fisheries",
+      "location": "Cairns QLD",
+      "state": "QLD",
+      "postcode": "4870",
+      "url": "https://www.backpackerjobboard.com.au/job/99090/deckhand-commercial-tuna-longliner-at-zolezzi-fisheries/",
+      "source": "Backpacker Job Board",
+      "roster": "ออกเรือครั้งละ 5–8 วัน",
+      "whv": "yes",
+      "needs": [],
+      "note": "รับ working holiday แต่ต้องมีประสบการณ์เรือ longline มีตรวจสารเสพติด/แอลกอฮอล์ ไม่บอกค่าแรง",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "bjb-117878",
+      "goal": "traffic",
+      "title": "NT Category 2 Traffic Controllers",
+      "company": "Trafficwerx NT",
+      "location": "Winnellie (Darwin) NT",
+      "state": "NT",
+      "postcode": "0820",
+      "url": "https://www.backpackerjobboard.com.au/job/117878/nt-category-2-traffic-controllers-at-trafficwerx-nt/",
+      "source": "Backpacker Job Board",
+      "pay": "A36.26 – A79.78 per hour",
+      "whv": "yes",
+      "needs": [
+        "traffic",
+        "white_card",
+        "driver"
+      ],
+      "note": "เขียนว่าเหมาะกับ WHV ที่ต้องการวีซ่าปี 2/3 ต้องมีใบ traffic control ของ NT (หรือของรัฐอื่น+คอร์ส NT) White Card และใบขับขี่ออสเต็ม",
+      "firstSeen": "2026-12-23",
+      "count2nd": true
+    },
+    {
+      "id": "bjb-114192",
+      "goal": "construction",
+      "title": "Construction Labourers",
+      "company": "KMG",
+      "location": "Perth WA",
+      "state": "WA",
+      "postcode": "6017",
+      "url": "https://www.backpackerjobboard.com.au/job/114192/construction-labourers-at-kmg/",
+      "source": "Backpacker Job Board",
+      "pay": "Competitive hourly rates based on experience",
+      "whv": "yes",
+      "needs": [
+        "white_card"
+      ],
+      "note": "เหมาะกับแบ็กแพ็กเกอร์ บางไซต์นับ 88 วันได้ (ตัวงานใน Perth เองไม่นับ) ต้องมี White Card, PPE และรถไปไซต์",
+      "firstSeen": "2026-12-23",
+      "count2nd": false
+    },
+    {
+      "id": "bjb-119176",
+      "goal": "nanny",
+      "employer": "dream_nannies",
+      "title": "Fall In Love With Newcastle - Your Beachside Au Pair Adventure Starts Now!",
+      "company": "Dream Nannies (agency)",
+      "location": "Dudley (Newcastle) NSW",
+      "state": "NSW",
+      "postcode": "2290",
+      "url": "https://www.backpackerjobboard.com.au/job/119176/fall-in-love-with-newcastle-your-beachside-au-pair-adventure-starts-now-at-dream-nannies-nanny-and-au-pair-agency/",
+      "source": "Backpacker Job Board",
+      "pay": "Generous pocket money/ hourly rate, meals and accommodation provided",
+      "whv": "yes",
+      "needs": [
+        "wwcc",
+        "driver"
+      ],
+      "note": "เปิดรับ WHV ชัดเจน มีที่พัก อาหาร รถให้ใช้ ต้องมี WWCC (หรือ police check) ใบขับขี่ และ reference",
+      "firstSeen": "2026-12-23",
+      "count2nd": false
+    },
+    {
+      "id": "bjb-119170",
+      "goal": "nanny",
+      "employer": "dream_nannies",
+      "title": "Sydney Calling! Au Pair Needed In Balmain – Start ASAP",
+      "company": "Dream Nannies (agency)",
+      "location": "Balmain (Sydney) NSW",
+      "state": "NSW",
+      "postcode": "2041",
+      "url": "https://www.backpackerjobboard.com.au/job/119170/sydney-calling-au-pair-needed-in-balmain-start-asap-at-dream-nannies-nanny-and-au-pair-agency/",
+      "source": "Backpacker Job Board",
+      "pay": "accommodation and meals, weekly pocket money, end-of-stay bonus",
+      "roster": "3–6 เดือน ช่วงเช้า/บ่าย รับส่งโรงเรียน",
+      "whv": "unknown",
+      "needs": [],
+      "note": "ไม่ต้องขับรถ ได้ที่พัก อาหาร และค่าขนม (ไม่ใช่ค่าจ้างรายชั่วโมง) เขียนว่า \"open to international travellers on a suitable visa\" ไม่นับวันต่อวีซ่า",
+      "firstSeen": "2026-12-23",
+      "count2nd": false
+    },
+    {
+      "id": "bjb-116157",
+      "goal": "nanny",
+      "title": "Au Pair Required For Small Family - Visa Sign-off",
+      "company": "Castlereagh Cabinets",
+      "location": "Gilgandra NSW",
+      "state": "NSW",
+      "postcode": "2827",
+      "url": "https://www.backpackerjobboard.com.au/job/116157/au-pair-required-for-small-family-visa-sign-off-at-castlereagh-cabinets/",
+      "source": "Backpacker Job Board",
+      "pay": "around 24 per hour before tax",
+      "roster": "อย่างน้อย 48 ชม. ใน 6 วัน, 3–6 เดือน",
+      "whv": "yes",
+      "needs": [
+        "driver"
+      ],
+      "note": "เขียนว่านับต่อวีซ่าปีสองได้ แต่หักค่าห้อง $100 และค่ารถ $75 ต่อสัปดาห์ ต้องมีใบขับขี่และภาษาอังกฤษดี",
+      "firstSeen": "2026-12-23",
+      "count2nd": false
+    },
     {
       "id": "compass-710790",
       "goal": "fifo_hosp",
@@ -243,11 +719,12 @@
       "id": "compass_ess",
       "name": "Compass Group (ESS)",
       "whv": "sometimes",
-      "whvNote": "ฝั่ง QLD/NT เคยมีประกาศรับ Working Holiday (เช่น Mine Site Cleaner ที่ Townsville) แต่ประกาศ FIFO Utility จากดาร์วิน (ธ.ค. 2026) ต้องมี unrestricted work rights งานรอบเพิร์ธส่วนใหญ่ต้องอยู่ WA มีใบขับขี่ WA และสิทธิทำงานไม่จำกัด หมู่บ้าน BMA ที่ Moranbah ไม่ได้พูดถึงวีซ่า",
+      "whvNote": "ฝั่ง QLD/NT เคยมีประกาศรับ Working Holiday (เช่น Mine Site Cleaner ที่ Townsville) แต่ประกาศ FIFO Utility จากดาร์วิน (ธ.ค. 2026) ต้องมี unrestricted work rights งานรอบเพิร์ธส่วนใหญ่ต้องอยู่ WA มีใบขับขี่ WA และสิทธิทำงานไม่จำกัด หมู่บ้าน BMA ที่ Moranbah ไม่ได้พูดถึงวีซ่า (23 ธ.ค. 2026) ประกาศ McArthur River (NT, FIFO จาก Darwin) และ Mine Site Cleaners (Central QLD) ไม่ได้พูดถึงวีซ่า; Utility Attendant 28 Villages (Perth) ต้องอยู่ใน WA และมี Australian working rights",
       "bases": [
         "QLD: Townsville, Cairns, Brisbane, Sunshine Coast",
         "NT: Darwin",
-        "WA: Perth (มักไม่รับ WHV)"
+        "WA: Perth (มักไม่รับ WHV)",
+        "NT: McArthur River (FIFO จาก Darwin)"
       ],
       "roster": "14:7 กะละ 10–11 ชม.",
       "roles": "Hospitality Allrounder, Kitchen Hand, Housekeeping, Mine Site Cleaner",
@@ -264,7 +741,7 @@
       ],
       "careers": "https://careers.compass-group.com.au/",
       "hiring": "often",
-      "lastChecked": "2026-12-21",
+      "lastChecked": "2026-12-23",
       "sites": [
         {
           "name": "แคมป์เหมืองใน NT (บินจากดาร์วิน)",
@@ -278,6 +755,10 @@
         {
           "name": "BMA Villages, Moranbah QLD",
           "postcode": "4744"
+        },
+        {
+          "name": "McArthur River mine village NT",
+          "postcode": "0854"
         }
       ],
       "goals": [
@@ -357,7 +838,7 @@
       "id": "cater_care",
       "name": "Cater Care",
       "whv": "unknown",
-      "whvNote": "ประกาศ FIFO ที่เห็นไม่ได้พูดถึงวีซ่า ต้องถามบริษัทก่อนสมัคร",
+      "whvNote": "ประกาศ FIFO ส่วนใหญ่ไม่ได้พูดถึงวีซ่า แต่ประกาศ Utility All Rounder (Nyngan/Nymagee DIDO/FIFO) ที่เห็นใน Indeed เขียนว่าต้องเป็น Australian Citizen หรือ PR และบางประกาศรับเฉพาะคนในพื้นที่ (Cairns/Adelaide locals) ต้องถามก่อนสมัคร",
       "bases": [
         "WA: Perth",
         "QLD"
@@ -373,7 +854,7 @@
       ],
       "careers": "https://au.seek.com/cater-care-jobs",
       "hiring": "often",
-      "lastChecked": "2026-12-21",
+      "lastChecked": "2026-12-23",
       "sites": [],
       "goals": [
         "fifo_hosp",
@@ -508,7 +989,7 @@
       "id": "iss",
       "name": "ISS Facility Services",
       "whv": "unknown",
-      "whvNote": "ไม่เห็นประกาศไหนพูดถึง WHV หลายประกาศ (Townsville FIFO, DIDO Catering Central QLD, DIDO Utility casual) เขียนว่าต้องมี full/unrestricted work rights บางประกาศ (DIDO Utility All-Rounder) ไม่ได้ระบุ",
+      "whvNote": "ไม่เห็นประกาศไหนพูดถึง WHV หลายประกาศ (Townsville FIFO, DIDO Catering Central QLD, DIDO Utility casual) เขียนว่าต้องมี full/unrestricted work rights บางประกาศ (DIDO Utility All-Rounder) ไม่ได้ระบุ ประกาศ DIDO ที่ Woomera SA ต้องเป็นพลเมืองออสเตรเลีย (AGSVA clearance)",
       "bases": [
         "QLD: Townsville, Brisbane, Mackay, Rockhampton, Emerald",
         "WA: Perth"
@@ -528,7 +1009,7 @@
       ],
       "careers": "https://careers.au.issworld.com/",
       "hiring": "often",
-      "lastChecked": "2026-12-21",
+      "lastChecked": "2026-12-23",
       "sites": [
         {
           "name": "Dugald River (ใกล้ Cloncurry) QLD",
@@ -540,6 +1021,132 @@
         "housekeeping"
       ],
       "workType": "hospitality"
+    },
+    {
+      "id": "thomas_foods",
+      "name": "Thomas Foods International",
+      "goals": [
+        "meat"
+      ],
+      "workType": "cultivation",
+      "whv": "yes",
+      "whvNote": "ประกาศใน Backpacker Job Board (Stawell VIC) เขียนว่างานนับวีซ่าปี 2/3 และรับรองเซ็นวีซ่าเมื่อทำครบ 6 เดือน มีประกาศ entry level หลายโรงงาน (Stawell, Tamworth, Murray Bridge)",
+      "bases": [
+        "VIC: Stawell",
+        "NSW: Tamworth",
+        "SA"
+      ],
+      "roster": "38 ชม./สัปดาห์ จันทร์–ศุกร์",
+      "roles": "Meat Processing Worker / Entry Level Processing",
+      "needs": [],
+      "prep": [
+        "ไม่ต้องมีประสบการณ์",
+        "งานโรงเชือดหนักและเย็น ควรเตรียมร่างกาย"
+      ],
+      "careers": "https://backpackerjobboard.com.au/job/106415/meat-processing-worker-stawell-victoria-at-thomas-foods-international-stawell",
+      "hiring": "often",
+      "lastChecked": "2026-12-23",
+      "sites": [
+        {
+          "name": "Stawell VIC",
+          "postcode": "3380"
+        }
+      ]
+    },
+    {
+      "id": "regional_workforce",
+      "name": "Regional Workforce Management",
+      "goals": [
+        "meat"
+      ],
+      "workType": "cultivation",
+      "whv": "yes",
+      "whvNote": "ประกาศงานโรงงานเนื้อที่ Cooma NSW (ลงซ้ำหลายครั้ง) เขียนว่านับวีซ่า WHV ปี 2 และปี 3",
+      "bases": [
+        "NSW: Cooma"
+      ],
+      "roster": "จันทร์–ศุกร์ กะเช้าหรือกะทำความสะอาดตอนเย็น",
+      "roles": "Meat Processor, Labourer, Cleaner",
+      "needs": [
+        "qfever",
+        "driver"
+      ],
+      "prep": [
+        "ต้องฉีดวัคซีน Q fever",
+        "ต้องมีรถเอง ไม่มีที่พักให้"
+      ],
+      "careers": "https://www.backpackerjobboard.com.au/job/116088/meat-processor-labourer-cleaning-eligible-for-second-and-third-working-holiday-visas-at-regional-workforce-management/",
+      "hiring": "often",
+      "lastChecked": "2026-12-23",
+      "sites": [
+        {
+          "name": "Cooma NSW",
+          "postcode": "2630"
+        }
+      ]
+    },
+    {
+      "id": "dream_nannies",
+      "name": "Dream Nannies (Nanny & Au Pair Agency)",
+      "goals": [
+        "nanny"
+      ],
+      "workType": "care",
+      "whv": "yes",
+      "whvNote": "เอเจนซีลงประกาศ au pair บ่อยมากใน Backpacker Job Board ทั่วประเทศ (Sydney, Newcastle, Brisbane, Noosa, Perth, Rockhampton, VIC) บางประกาศเขียนว่า \"open to travelers on a WHV\" ส่วนใหญ่เขียนว่า \"suitable visa\" ส่วนใหญ่ได้ที่พัก อาหาร และค่าขนมแทนค่าจ้าง",
+      "bases": [
+        "NSW: Sydney, Newcastle",
+        "QLD: Brisbane, Noosa, Rockhampton",
+        "WA: Perth",
+        "VIC"
+      ],
+      "roster": "3–6 เดือนต่อครอบครัว",
+      "roles": "Au Pair / Nanny",
+      "needs": [
+        "wwcc",
+        "driver"
+      ],
+      "prep": [
+        "บางครอบครัวขอ WWCC หรือ police check และใบขับขี่",
+        "งานส่วนใหญ่อยู่เมืองใหญ่ ไม่นับวันต่อวีซ่า"
+      ],
+      "careers": "https://www.backpackerjobboard.com.au/job/119176/fall-in-love-with-newcastle-your-beachside-au-pair-adventure-starts-now-at-dream-nannies-nanny-and-au-pair-agency/",
+      "hiring": "often",
+      "lastChecked": "2026-12-23",
+      "sites": []
+    },
+    {
+      "id": "fitzroy_island",
+      "name": "Fitzroy Island Resort",
+      "goals": [
+        "housekeeping",
+        "hosp_city"
+      ],
+      "workType": "hospitality",
+      "whv": "unknown",
+      "whvNote": "ประกาศใน Employment Hero (ธ.ค. 2026) ไม่ได้พูดถึง WHV รีสอร์ทบอกว่ามีสิทธิจ้างผ่าน FNQ DAMA",
+      "bases": [
+        "QLD: Fitzroy Island (เรือจาก Cairns)"
+      ],
+      "roster": "casual รวมวันหยุด",
+      "roles": "Housekeeping, Public Area Attendant",
+      "needs": [
+        "police",
+        "driver"
+      ],
+      "prep": [
+        "ถ้าพักบนเกาะต้องมี police check",
+        "บางตำแหน่งต้องมีใบขับขี่"
+      ],
+      "careers": "https://employmenthero.com/jobs/position/fitzroy-island-investments-pty-ltd-housekeeping-e4g01",
+      "hiring": "often",
+      "lastChecked": "2026-12-23",
+      "sites": [
+        {
+          "name": "Fitzroy Island QLD",
+          "postcode": "4871"
+        }
+      ]
     }
   ]
 }
