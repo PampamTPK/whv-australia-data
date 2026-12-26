@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "maxAgeDays": 21,
   "search": {
     "note": "เป้าหมายและเมืองที่ใช้ค้นงาน แก้ได้โดยบอก Claude",
@@ -50,6 +50,104 @@
     "cadence": "อัปเดตทุกวัน"
   },
   "items": [
+    {
+      "id": "compass-716017",
+      "goal": "fifo_hosp",
+      "employer": "compass_ess",
+      "title": "Kitchenhands / Housekeeping Attendants - Karratha Based",
+      "company": "Compass Group (ESS)",
+      "location": "Karratha WA (ไซต์ห่างตัวเมือง ~6 กม.)",
+      "state": "WA",
+      "postcode": "6714",
+      "url": "https://careers.compass-group.com.au/jobs/kitchenhands-housekeeping-attendants-karratha-based-karratha-wa-australia",
+      "source": "Compass careers",
+      "pay": "$91,519 - $102,936 + 12% super + allowances (full time)",
+      "roster": "หลายแบบ กะกลางวัน/กลางคืน",
+      "whv": "unknown",
+      "count2nd": true,
+      "needs": [
+        "medical"
+      ],
+      "note": "ไม่ใช่ FIFO ต้องหาที่พักใน Karratha เอง (ไม่มีที่พักให้) ประกาศไม่พูดถึงวีซ่า ต้องผ่านตรวจสารเสพติด เริ่มงานได้ทันที Karratha นับวันวีซ่าปี 2 ได้",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "compass-704134",
+      "goal": "fifo_hosp",
+      "employer": "compass_ess",
+      "title": "Utility Attendant (FIFO จาก Sydney/Melbourne)",
+      "company": "Compass Group (ESS)",
+      "location": "NSW Regional (FIFO จาก Sydney หรือ Melbourne)",
+      "state": "NSW",
+      "url": "https://careers.compass-group.com.au/jobs/utility-attendant-nsw-regional-nsw-australia-melbourne-cbd-vic",
+      "source": "Compass careers",
+      "pay": "Competitive casual rates",
+      "roster": "swing rotations หลายแบบ",
+      "whv": "unknown",
+      "count2nd": null,
+      "needs": [
+        "driver",
+        "medical"
+      ],
+      "note": "ไม่ระบุไซต์และไม่พูดถึงวีซ่า ต้องมีประสบการณ์อย่างน้อย 1 ปี ใบขับขี่ออสเตรเลีย ตรวจสุขภาพ+สารเสพติด First Aid เป็นข้อได้เปรียบ",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "compass-702977",
+      "goal": "fifo_hosp",
+      "employer": "compass_ess",
+      "title": "Utility Attendant - Adelaide (FIFO)",
+      "company": "Compass Group (ESS)",
+      "location": "SA (FIFO จาก Adelaide)",
+      "state": "SA",
+      "url": "https://careers.compass-group.com.au/jobs/utility-attendant-adelaide-adelaide-sa-australia",
+      "source": "Compass careers",
+      "pay": "Competitive casual rates",
+      "roster": "swing rotations หลายแบบ",
+      "whv": "unknown",
+      "count2nd": null,
+      "needs": [
+        "driver",
+        "medical"
+      ],
+      "note": "ไม่ระบุไซต์และไม่พูดถึงวีซ่า ต้องมีประสบการณ์อย่างน้อย 1 ปี ใบขับขี่ออสเตรเลีย ตรวจสุขภาพ+สารเสพติด",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "eh-jamaica-blue-barista-njha7",
+      "goal": "barista",
+      "title": "Barista",
+      "company": "Jamaica Blue Cafe",
+      "location": "South Brisbane QLD",
+      "state": "QLD",
+      "postcode": "4101",
+      "url": "https://employmenthero.com/jobs/position/jamaica-blue-cafe-barista-njha7/",
+      "source": "Employment Hero",
+      "whv": "unknown",
+      "count2nd": false,
+      "needs": [
+        "barista"
+      ],
+      "note": "ฟูลไทม์ ต้องมีประสบการณ์บาริสต้าในคาเฟ่ ทำวันหยุดสุดสัปดาห์ได้ ไม่พูดถึงวีซ่า บริสเบนไม่นับวันวีซ่าปี 2",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "eh-brother-of-mine-kitchen-hand",
+      "goal": "hosp_city",
+      "title": "Kitchen Hand",
+      "company": "Brother of Mine",
+      "location": "Baldivis WA",
+      "state": "WA",
+      "postcode": "6171",
+      "url": "https://employmenthero.com/jobs/position/f9c25064-a110-4b45-b4c3-76fb057c8784",
+      "source": "Employment Hero",
+      "pay": "$22.61 – $24.87/hr",
+      "whv": "unknown",
+      "count2nd": false,
+      "needs": [],
+      "note": "งานชั่วคราวเต็มเวลา ล้างจาน/เครื่องล้างจาน เช้าและวันหยุด ไม่พูดถึงวีซ่า ไม่นับวันวีซ่าปี 2",
+      "firstSeen": "2026-12-26"
+    },
     {
       "id": "eh-allegiance-support-worker-qfgk4",
       "goal": "care",
@@ -860,6 +958,27 @@
       "firstSeen": "2026-12-24"
     },
     {
+      "id": "bjb-125840",
+      "goal": "farm",
+      "title": "Macadamia Quality Testing (Lab Assistant)",
+      "company": "Macadamia Lab",
+      "location": "Bundaberg QLD",
+      "state": "QLD",
+      "postcode": "4670",
+      "url": "https://www.backpackerjobboard.com.au/job/125840/macadamia-quality-testing-great-job-opportunity-and-great-accommodation-offer-2nd-3rd-year-visa-at-macadamia-lab/",
+      "source": "Backpacker Job Board",
+      "posted": "2026-12-24",
+      "pay": "$33.05/hr + 12% super (casual)",
+      "roster": "จ-ศ 8:00–16:00 ปลาย ก.พ.–ปลาย ก.ย. 2027",
+      "whv": "yes",
+      "count2nd": true,
+      "needs": [
+        "driver"
+      ],
+      "note": "เขียนว่า 2nd/3rd Year WHV: YES ต้องมีรถเองและไม่สูบบุหรี่ ใช้ Excel ได้ มีที่พักให้เช่า $170–240/สัปดาห์",
+      "firstSeen": "2026-12-26"
+    },
+    {
       "id": "compass-723190",
       "goal": "fifo_hosp",
       "employer": "compass_ess",
@@ -1336,6 +1455,86 @@
       "count2nd": false
     },
     {
+      "id": "bjb-125817",
+      "goal": "hosp_city",
+      "title": "Bar Attendant / All-rounder – Cloncurry (เริ่มกลาง ม.ค. 2027)",
+      "company": "MLKA Hospitality Recruitment",
+      "employer": "mlka",
+      "location": "Cloncurry QLD",
+      "state": "QLD",
+      "postcode": "4824",
+      "url": "https://www.backpackerjobboard.com.au/job/125817/bar-attendant-all-rounder-cloncurry-outback-queensland-mid-january-2027-commencement-4097170-at-mlka-hospitality-recruitment/",
+      "source": "Backpacker Job Board",
+      "posted": "2026-12-23",
+      "pay": "$34.96/hr จ-ศ, $41.96 ส, $48.95 อา (casual)",
+      "whv": "yes",
+      "count2nd": true,
+      "needs": [
+        "rsa"
+      ],
+      "note": "ติดป้าย 2nd Year Visa Eligible ห้องพักบนโรงแรม $100/สัปดาห์ อาหารลด 50% ต้องมีประสบการณ์บาร์ (essential) RSA+RSG สอบก่อนเริ่มได้ อย่างน้อย 6 เดือน",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "bjb-125820",
+      "goal": "housekeeping",
+      "title": "Housekeeper – Cape York – Remote Coastal Far North Queensland",
+      "company": "MLKA Hospitality Recruitment",
+      "employer": "mlka",
+      "location": "Cape York QLD (ชายฝั่ง ห่างไกล)",
+      "state": "QLD",
+      "url": "https://www.backpackerjobboard.com.au/job/125820/housekeeper-cape-york-remote-coastal-far-north-queensland-4103331-at-mlka-hospitality-recruitment/",
+      "source": "Backpacker Job Board",
+      "posted": "2026-12-23",
+      "pay": "$33.85/hr จ-ศ, $40.62 ส, $47.39 อา",
+      "whv": "yes",
+      "count2nd": null,
+      "needs": [
+        "driver"
+      ],
+      "note": "ติดป้าย 2nd Year Visa Eligible เริ่มปลาย ธ.ค./ต้น ม.ค. ที่พัก $100/สัปดาห์ ต้องมีประสบการณ์แม่บ้าน ใบขับขี่ และ reference",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "bjb-125816",
+      "goal": "retail",
+      "title": "Bottleshop Attendant – Coastal Far North Queensland",
+      "company": "MLKA Hospitality Recruitment",
+      "employer": "mlka",
+      "location": "ชายฝั่ง Far North QLD",
+      "state": "QLD",
+      "url": "https://www.backpackerjobboard.com.au/job/125816/bottleshop-attendant-coastal-far-north-queensland-4086983-at-mlka-hospitality-recruitment/",
+      "source": "Backpacker Job Board",
+      "posted": "2026-12-23",
+      "pay": "$33.85/hr จ-ศ, $40.62 ส, $47.39 อา (casual)",
+      "whv": "yes",
+      "count2nd": null,
+      "needs": [
+        "rsa"
+      ],
+      "note": "ติดป้าย 2nd Year Visa Eligible เริ่มทันที ห้องส่วนตัว $78/สัปดาห์ มีอาหารเย็น ต้องมี RSA QLD และประสบการณ์ร้านเหล้า/ขายปลีก",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "bjb-125814",
+      "goal": "farm",
+      "title": "Lemon Picking – 25 Positions Available | Bundaberg",
+      "company": "Grosvenor Backpackers",
+      "location": "Bundaberg QLD",
+      "state": "QLD",
+      "postcode": "4670",
+      "url": "https://www.backpackerjobboard.com.au/job/125814/%f0%9f%8d-lemon-picking-25-positions-available-bundaberg-qld-at-grosvenor-backpackers/",
+      "source": "Backpacker Job Board",
+      "posted": "2026-12-22",
+      "pay": "$33/hr",
+      "roster": "~8 ชม./วัน 6 วัน/สัปดาห์ 5–6 สัปดาห์ เริ่มสัปดาห์ 4 ม.ค. 2027",
+      "whv": "yes",
+      "count2nd": true,
+      "needs": [],
+      "note": "ติดป้าย 2nd Year Visa Eligible ต้องพักที่ Grosvenor Backpackers (มีรถรับส่งฟรี) ตรวจแอลกอฮอล์/สารเสพติดวันแรก",
+      "firstSeen": "2026-12-26"
+    },
+    {
       "id": "compass-710790",
       "goal": "fifo_hosp",
       "employer": "compass_ess",
@@ -1420,6 +1619,40 @@
       "note": "ร้านอาหารหรูกลางแจ้งบนเนินทราย มีที่พักราคาลด อาหาร และค่าย้ายสูงสุด $700 ต้องมี RSA ประกาศไม่บอกค่าจ้าง/วันที่ลง"
     },
     {
+      "id": "bjb-125793",
+      "goal": "farm",
+      "title": "Mango Pickers & Packers",
+      "company": "FL & LF Pozzebon",
+      "location": "Dimbulah QLD (แถบ Cairns)",
+      "state": "QLD",
+      "postcode": "4872",
+      "url": "https://www.backpackerjobboard.com.au/job/125793/mango-pickers-and-packers-at-fl-and-lf-pozzebon/",
+      "source": "Backpacker Job Board",
+      "posted": "2026-12-20",
+      "whv": "yes",
+      "count2nd": true,
+      "needs": [],
+      "note": "ติดป้าย 2nd Year Visa Eligible คาดว่าเริ่ม 20 ม.ค. 2027 มีที่พักพื้นฐานในฟาร์ม ไม่ระบุค่าจ้าง ต้องพูดอังกฤษได้",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "bjb-125771",
+      "goal": "cook",
+      "title": "Cook",
+      "company": "The Longreach Tavern",
+      "location": "Longreach QLD",
+      "state": "QLD",
+      "postcode": "4730",
+      "url": "https://www.backpackerjobboard.com.au/job/125771/cook-at-the-longreach-tavern/",
+      "source": "Backpacker Job Board",
+      "posted": "2026-12-18",
+      "whv": "yes",
+      "count2nd": true,
+      "needs": [],
+      "note": "ติดป้าย 2nd Year Visa Eligible มีที่พักให้ ต้องมีประสบการณ์ครัวเชิงพาณิชย์ ทำเย็นและวันหยุดได้",
+      "firstSeen": "2026-12-26"
+    },
+    {
       "id": "fifocareers-civeo-rockhampton-ac-jan2027",
       "goal": "fifo_hosp",
       "employer": "civeo",
@@ -1463,6 +1696,138 @@
         "medical"
       ],
       "note": "ปิดรับ 4 ม.ค. 2027 เที่ยง ต้องมีสิทธิทำงานในออสอย่างน้อย 8 เดือน ไม่มี FIFO ถ้าบินมาจากไทยต้องไปพักแถว Mackay ก่อน postcode ใช้ Coppabella ตามที่ประกาศลงไว้"
+    },
+    {
+      "id": "bjb-125721",
+      "goal": "farm",
+      "title": "Labourer (windmills / water infrastructure on cattle stations)",
+      "company": "Muston Rural Contractors Pty Ltd",
+      "location": "Mount Martin QLD (แถบ Mackay)",
+      "state": "QLD",
+      "postcode": "4754",
+      "url": "https://www.backpackerjobboard.com.au/job/125721/labourer-at-muston-rural-contractors-pty-ltd/",
+      "source": "Backpacker Job Board",
+      "posted": "2026-12-16",
+      "pay": "$33.20/hr",
+      "whv": "yes",
+      "count2nd": true,
+      "needs": [
+        "driver"
+      ],
+      "note": "ติดป้าย 2nd Year Visa Eligible เริ่ม 4 ม.ค. 2027 อย่างน้อย 6 เดือน มีที่พัก+อาหารตอนไปทำงานนอกพื้นที่ ต้องมีใบขับขี่เกียร์ธรรมดาและทำงานที่สูงได้",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "bjb-125736",
+      "goal": "cook",
+      "title": "Chef/ Experienced Cook",
+      "company": "POW Hotel Proserpine",
+      "location": "Proserpine QLD",
+      "state": "QLD",
+      "postcode": "4800",
+      "url": "https://www.backpackerjobboard.com.au/job/125736/chef-experienced-cook-at-pow-hotel-proserpine/",
+      "source": "Backpacker Job Board",
+      "posted": "2026-12-16",
+      "whv": "yes",
+      "count2nd": true,
+      "needs": [],
+      "note": "ติดป้าย 2nd Year Visa Eligible รับเชฟหรือคนครัวที่มีประสบการณ์ ไม่ระบุค่าจ้าง/ที่พัก",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "bjb-125715",
+      "goal": "cleaner",
+      "title": "Cleaner",
+      "company": "Renee's Eco Cleaners",
+      "location": "Whitsundays QLD",
+      "state": "QLD",
+      "postcode": "4802",
+      "url": "https://www.backpackerjobboard.com.au/job/125715/cleaner-at-renees-eco-cleaners/",
+      "source": "Backpacker Job Board",
+      "posted": "2026-12-16",
+      "roster": "3–4 วัน/สัปดาห์",
+      "whv": "yes",
+      "count2nd": false,
+      "needs": [],
+      "note": "ติดป้าย 2nd Year Visa Eligible ทำความสะอาดบ้านและ bond clean ไม่ระบุค่าจ้าง (งานทำความสะอาดบ้านอาจไม่นับวันวีซ่า ตรวจในแอพ)",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "bjb-125681",
+      "goal": "hosp_city",
+      "title": "Hospitality All Rounder - 2nd & 3rd Year Visa Sign Off",
+      "company": "The Mayfair Emerald",
+      "location": "Emerald QLD",
+      "state": "QLD",
+      "postcode": "4720",
+      "url": "https://www.backpackerjobboard.com.au/job/125681/hospitality-all-rounder-2nd-and-3rd-year-visa-sign-off-at-the-mayfair-emerald/",
+      "source": "Backpacker Job Board",
+      "posted": "2026-12-15",
+      "pay": "Award pay",
+      "roster": "35–40 ชม./สัปดาห์",
+      "whv": "yes",
+      "count2nd": true,
+      "needs": [],
+      "note": "เขียนว่าเซ็นวันวีซ่า 88 วัน/6 เดือนได้ มีที่พักใกล้ร้าน ไม่ต้องมีประสบการณ์ ต้องพูดอังกฤษได้คล่อง",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "bjb-125652",
+      "goal": "hosp_city",
+      "title": "Bartender (The Capricorn Hotel)",
+      "company": "Ak River side",
+      "location": "Blackwater QLD",
+      "state": "QLD",
+      "postcode": "4717",
+      "url": "https://www.backpackerjobboard.com.au/job/125652/bartender-at-ak-river-side/",
+      "source": "Backpacker Job Board",
+      "posted": "2026-12-14",
+      "pay": "ตาม Hospitality Award",
+      "roster": "casual ~38 ชม./สัปดาห์ อย่างน้อย 6 เดือน",
+      "whv": "yes",
+      "count2nd": true,
+      "needs": [
+        "rsa"
+      ],
+      "note": "Backpackers are encouraged to apply มีที่พักให้ ต้องมี RSA QLD และประสบการณ์บาร์ Blackwater นับวันวีซ่าปี 2",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "bjb-125632",
+      "goal": "construction",
+      "title": "Roofing Labourers Wanted – Brisbane & Sunshine Coast",
+      "company": "BKonstruct",
+      "location": "Sunshine Coast / Brisbane QLD",
+      "state": "QLD",
+      "postcode": "4558",
+      "url": "https://www.backpackerjobboard.com.au/job/125632/roofing-labourers-wanted-brisbane-and-sunshine-coast-start-asap-at-bkonstruct/",
+      "source": "Backpacker Job Board",
+      "posted": "2026-12-13",
+      "pay": "$35–$40/hr",
+      "roster": "จ-ศ เริ่มเช้า",
+      "whv": "yes",
+      "count2nd": true,
+      "needs": [
+        "white_card"
+      ],
+      "note": "เขียนว่า WHV welcome งานบน Sunshine Coast นับ 88 วันได้ (บริสเบนไม่นับ) ไม่ต้องมีประสบการณ์ ต้องมี White Card รองเท้าเซฟตี้ ทำงานที่สูงได้",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "freehire-atwork-fifo-utility",
+      "goal": "fifo_hosp",
+      "title": "FIFO Utility",
+      "company": "atwork",
+      "location": "WA (สำนักงาน Applecross, ไม่ระบุไซต์)",
+      "state": "WA",
+      "url": "https://freehire.me/jobs/fifo-utility-atwork-jzz3ctv6",
+      "source": "Workforce Australia (ผ่าน freehire)",
+      "posted": "2026-12-10",
+      "whv": "unknown",
+      "count2nd": null,
+      "needs": [],
+      "note": "งานครัว/ล้างจาน ทำความสะอาดห้องพัก ทำความสะอาดเหมือง tavern ร้านค้า คอฟฟี่ช็อปในหมู่บ้าน ไม่ระบุค่าจ้าง โรสเตอร์ หรือเรื่องวีซ่า รับสมัครถึง 10 มี.ค. 2027",
+      "firstSeen": "2026-12-26"
     },
     {
       "id": "fifocareers-civeo-general-assistant-kitchen",
@@ -1529,7 +1894,7 @@
       "id": "compass_ess",
       "name": "Compass Group (ESS)",
       "whv": "sometimes",
-      "whvNote": "ฝั่ง QLD/NT เคยมีประกาศรับ Working Holiday (เช่น Mine Site Cleaner ที่ Townsville) แต่ประกาศ FIFO Utility จากดาร์วิน (ธ.ค. 2026) ต้องมี unrestricted work rights งานรอบเพิร์ธส่วนใหญ่ต้องอยู่ WA มีใบขับขี่ WA และสิทธิทำงานไม่จำกัด หมู่บ้าน BMA ที่ Moranbah ไม่ได้พูดถึงวีซ่า (23 ธ.ค. 2026) ประกาศ McArthur River (NT, FIFO จาก Darwin) และ Mine Site Cleaners (Central QLD) ไม่ได้พูดถึงวีซ่า; Utility Attendant 28 Villages (Perth) ต้องอยู่ใน WA และมี Australian working rights; ประกาศ Hospitality - All Levels QLD (เริ่ม ม.ค.–ก.พ. 2027) เขียนแค่ต้องแสดงสิทธิทำงาน ส่วน Utility Attendant 28 Villages บางประกาศเขียน unrestricted ชัดเจน (24 ธ.ค. 2026); 25 ธ.ค. 2026: ประกาศ EVA Copper (ใกล้ Cloncurry, FIFO จาก Townsville/Brisbane), Groote Eylandt (FIFO จาก Cairns/Darwin), FIFO Kitchen Hand (Miles) และ Hospitality Allrounders Brisbane ไม่พูดถึงวีซ่า ส่วน NT Attendant Utility ต้องอาศัยอยู่ในดาร์วินอยู่แล้ว และ Karratha Locals รับเฉพาะคนในพื้นที่ (ไม่มีที่พัก) บาริสต้าสาย Eurest ส่วนใหญ่ไม่พูดถึงวีซ่า แต่ Restaurant Associates ที่ Perth ต้องมี full working rights",
+      "whvNote": "ฝั่ง QLD/NT เคยมีประกาศรับ Working Holiday (เช่น Mine Site Cleaner ที่ Townsville) แต่ประกาศ FIFO Utility จากดาร์วิน (ธ.ค. 2026) ต้องมี unrestricted work rights งานรอบเพิร์ธส่วนใหญ่ต้องอยู่ WA มีใบขับขี่ WA และสิทธิทำงานไม่จำกัด หมู่บ้าน BMA ที่ Moranbah ไม่ได้พูดถึงวีซ่า (23 ธ.ค. 2026) ประกาศ McArthur River (NT, FIFO จาก Darwin) และ Mine Site Cleaners (Central QLD) ไม่ได้พูดถึงวีซ่า; Utility Attendant 28 Villages (Perth) ต้องอยู่ใน WA และมี Australian working rights; ประกาศ Hospitality - All Levels QLD (เริ่ม ม.ค.–ก.พ. 2027) เขียนแค่ต้องแสดงสิทธิทำงาน ส่วน Utility Attendant 28 Villages บางประกาศเขียน unrestricted ชัดเจน (24 ธ.ค. 2026); 25 ธ.ค. 2026: ประกาศ EVA Copper (ใกล้ Cloncurry, FIFO จาก Townsville/Brisbane), Groote Eylandt (FIFO จาก Cairns/Darwin), FIFO Kitchen Hand (Miles) และ Hospitality Allrounders Brisbane ไม่พูดถึงวีซ่า ส่วน NT Attendant Utility ต้องอาศัยอยู่ในดาร์วินอยู่แล้ว และ Karratha Locals รับเฉพาะคนในพื้นที่ (ไม่มีที่พัก) บาริสต้าสาย Eurest ส่วนใหญ่ไม่พูดถึงวีซ่า แต่ Restaurant Associates ที่ Perth ต้องมี full working rights; 26 ธ.ค. 2026: SA FIFO Minesite Cleaners/Catering/Tavern (Adelaide/Roxby Downs) ต้องอาศัยใน SA และมี full work rights, Hospitality and Cleaning Professionals FIFO (Perth) ต้องอยู่ WA และมี full work rights, Utility Attendant (NSW Regional/Melbourne และ Adelaide) และ Kitchenhands/Housekeeping Karratha (ต้องหาที่พักเอง) ไม่พูดถึงวีซ่า",
       "bases": [
         "QLD: Townsville, Cairns, Brisbane, Sunshine Coast",
         "NT: Darwin",
@@ -1538,7 +1903,8 @@
         "SA: Roxby Downs (DIDO)",
         "QLD: EVA Copper ใกล้ Cloncurry (FIFO จาก Townsville/Brisbane)",
         "NT: Groote Eylandt (FIFO จาก Cairns/Darwin)",
-        "QLD: Miles (FIFO จาก Brisbane/DIDO จาก Toowoomba)"
+        "QLD: Miles (FIFO จาก Brisbane/DIDO จาก Toowoomba)",
+        "NSW: ไซต์ภูมิภาค (FIFO จาก Sydney/Melbourne)"
       ],
       "roster": "14:7 กะละ 10–11 ชม.",
       "roles": "Hospitality Allrounder, Kitchen Hand, Housekeeping, Mine Site Cleaner",
@@ -1555,7 +1921,7 @@
       ],
       "careers": "https://careers.compass-group.com.au/",
       "hiring": "often",
-      "lastChecked": "2026-12-25",
+      "lastChecked": "2026-12-26",
       "sites": [
         {
           "name": "แคมป์เหมืองใน NT (บินจากดาร์วิน)",
@@ -2038,6 +2404,69 @@
           "postcode": "0852"
         }
       ]
+    },
+    {
+      "id": "mlka",
+      "name": "MLKA Hospitality Recruitment",
+      "whv": "yes",
+      "whvNote": "เอเจนซี่จัดหางานโรงแรม/ผับในชนบท QLD ประกาศบน Backpacker Job Board (23 ธ.ค. 2026: Housekeeper Cape York, Bar Attendant Cloncurry, Bottleshop Attendant ชายฝั่ง FNQ) ติดป้าย 2nd Year Visa Eligible ทุกประกาศ มักมีที่พักราคาถูก ($78–100/สัปดาห์)",
+      "bases": [
+        "QLD: Cloncurry",
+        "QLD: Cape York / ชายฝั่ง Far North QLD"
+      ],
+      "roles": "Housekeeper, Bar Attendant/All-rounder, Bottleshop Attendant",
+      "needs": [
+        "rsa",
+        "driver"
+      ],
+      "prep": [
+        "มักต้องการประสบการณ์งานบาร์/แม่บ้านและ reference",
+        "เตรียม RSA (และ RSG สำหรับงานบาร์ที่มีเกม)",
+        "ส่วนใหญ่อยากได้คนทำอย่างน้อย 6 เดือน"
+      ],
+      "careers": "https://www.backpackerjobboard.com.au/job/125817/bar-attendant-all-rounder-cloncurry-outback-queensland-mid-january-2027-commencement-4097170-at-mlka-hospitality-recruitment/",
+      "hiring": "often",
+      "lastChecked": "2026-12-26",
+      "sites": [
+        {
+          "name": "โรงแรมใน Cloncurry QLD",
+          "postcode": "4824"
+        }
+      ],
+      "goals": [
+        "hosp_city",
+        "housekeeping",
+        "retail"
+      ],
+      "workType": "hospitality"
+    },
+    {
+      "id": "australian_camp_services",
+      "name": "Australian Camp Services",
+      "whv": "no",
+      "whvNote": "ประกาศ FIFO Utility บน Employment Hero (NSW และ FIFO จาก Adelaide, ธ.ค. 2026) เขียนว่าต้องเป็น Australian Citizen หรือมี full working rights ไม่พูดถึง WHV",
+      "bases": [
+        "NSW",
+        "SA: FIFO จาก Adelaide"
+      ],
+      "roster": "2/1 วันละ 11 ชม. มีที่พักและอาหาร",
+      "roles": "FIFO Utility (แม่บ้าน/ครัว)",
+      "needs": [
+        "driver",
+        "white_card",
+        "rsa",
+        "food_safety",
+        "police",
+        "medical"
+      ],
+      "careers": "https://employmenthero.com/jobs/position/australian-camp-services-fifo-utility-jy2ey/",
+      "hiring": "often",
+      "lastChecked": "2026-12-26",
+      "sites": [],
+      "goals": [
+        "fifo_hosp"
+      ],
+      "workType": "hospitality"
     }
   ]
 }
